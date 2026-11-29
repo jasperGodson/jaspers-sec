@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-28T23:33:13.695546+00:00",
+ "updated": "2026-11-29T06:58:29.478240+00:00",
  "sources": [
   {
    "id": "kev",
@@ -59,6 +59,258 @@
   }
  ],
  "items": [
+  {
+   "title": "CVE-2026-138345 (CVSS 7.1)",
+   "cve": "CVE-2026-138345",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-138345",
+   "date": "2026-11-29T06:17:52.567",
+   "summary": "Y Soft SAFEQ Cloud PC Client for Windows before 2026.09.03.4, when installed or reinstalled with the /USESERVICEACCOUNT or /RESETCONFIG option, assigns overly permissive permissions to its local data folder under C:\\ProgramData, granting all local users read and write access. On multi-user systems s",
+   "kind": "vuln",
+   "tags": [
+    "NVD",
+    "CVSS 7.1"
+   ],
+   "source": "nvd",
+   "source_name": "NVD high severity"
+  },
+  {
+   "title": "CVE-2026-138199 (CVSS 9.9)",
+   "cve": "CVE-2026-138199",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-138199",
+   "date": "2026-11-29T06:17:52.367",
+   "summary": "A vulnerability was found in D-Link DIR-629 1.03.B01 CN. This affects the function dhcps4start of the file /etc/services/DHCPS/dhcpserver.php of the component DHCP Server. The manipulation of the argument domain results in os command injection. The attack may be performed from remote. The exploit ha",
+   "kind": "vuln",
+   "tags": [
+    "NVD",
+    "CVSS 9.9"
+   ],
+   "source": "nvd",
+   "source_name": "NVD high severity"
+  },
+  {
+   "title": "CVE-2026-138341 (CVSS 7.0)",
+   "cve": "CVE-2026-138341",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-138341",
+   "date": "2026-11-29T05:18:12.593",
+   "summary": "In KDE Smb4K before 4.0.7, the mount helper allows mounting shares with an SMB protocol version before 2.1 (e.g., version 1). NOTE: this issue exists because of an incomplete fix for CVE-2025-66003.",
+   "kind": "vuln",
+   "tags": [
+    "NVD",
+    "CVSS 7.0"
+   ],
+   "source": "nvd",
+   "source_name": "NVD high severity"
+  },
+  {
+   "title": "CVE-2026-138166 (CVSS 7.3)",
+   "cve": "CVE-2026-138166",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-138166",
+   "date": "2026-11-29T05:18:09.797",
+   "summary": "A vulnerability has been found in wxiaoqi Spring-Cloud-Platform up to 3.0. Affected by this vulnerability is the function RsaKeyHelper.generateKey of the file ace-modules/ace-admin/src/main/resources/application.yml of the component JWT Authentication. The manipulation of the argument rsa-secret lea",
+   "kind": "vuln",
+   "tags": [
+    "NVD",
+    "CVSS 7.3"
+   ],
+   "source": "nvd",
+   "source_name": "NVD high severity"
+  },
+  {
+   "title": "CVE-2026-138165 (CVSS 10.0)",
+   "cve": "CVE-2026-138165",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-138165",
+   "date": "2026-11-29T05:18:07.430",
+   "summary": "A flaw has been found in D-Link R15 up to 1.22. Affected is an unknown function of the file /flupl/nodered of the component Upload Handler. Executing a manipulation of the argument filename can lead to os command injection. The attack may be performed from remote. The exploit has been published and ",
+   "kind": "vuln",
+   "tags": [
+    "NVD",
+    "CVSS 10.0"
+   ],
+   "source": "nvd",
+   "source_name": "NVD high severity"
+  },
+  {
+   "title": "CVE-2026-138113 (CVSS 7.3)",
+   "cve": "CVE-2026-138113",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-138113",
+   "date": "2026-11-29T05:18:02.397",
+   "summary": "A flaw has been found in metadist synaplan up to 5.6.6. This vulnerability affects the function getUserIdFromRequest of the file backend/src/Controller/LegacyApiController.php of the component Legacy Api PHP WordPress-compatibility Endpoint. Executing a manipulation of the argument user_id can lead ",
+   "kind": "vuln",
+   "tags": [
+    "NVD",
+    "CVSS 7.3"
+   ],
+   "source": "nvd",
+   "source_name": "NVD high severity"
+  },
+  {
+   "title": "CVE-2026-138112 (CVSS 7.3)",
+   "cve": "CVE-2026-138112",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-138112",
+   "date": "2026-11-29T04:17:10.573",
+   "summary": "A vulnerability was detected in metadist synaplan up to 5.6.6. This affects the function createApiKey of the file backend/src/Controller/LegacyApiController.php of the component Legacy API Endpoint. Performing a manipulation results in missing authorization. It is possible to initiate the attack rem",
+   "kind": "vuln",
+   "tags": [
+    "NVD",
+    "CVSS 7.3"
+   ],
+   "source": "nvd",
+   "source_name": "NVD high severity"
+  },
+  {
+   "title": "CVE-2026-138111 (CVSS 7.3)",
+   "cve": "CVE-2026-138111",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-138111",
+   "date": "2026-11-29T04:17:10.397",
+   "summary": "A security vulnerability has been detected in Armur-Ai Pentest-Swarm-AI up to 0.3.7. Affected by this issue is the function executeWithVars of the file internal/agent/exploit/executor.go of the component Exploit Executor. Such manipulation leads to improper authorization. The attack may be performed",
+   "kind": "vuln",
+   "tags": [
+    "NVD",
+    "CVSS 7.3"
+   ],
+   "source": "nvd",
+   "source_name": "NVD high severity"
+  },
+  {
+   "title": "CVE-2026-138109 (CVSS 7.3)",
+   "cve": "CVE-2026-138109",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-138109",
+   "date": "2026-11-29T04:17:09.113",
+   "summary": "A security flaw has been discovered in davenardella snap7 up to 1.4.3. Affected is the function TS7Worker::PerformFunctionWrite of the file src/core/s7_server.cpp of the component S7 Server WriteVar Request Handler. The manipulation of the argument ItemsCount results in stack-based buffer overflow. ",
+   "kind": "vuln",
+   "tags": [
+    "NVD",
+    "CVSS 7.3"
+   ],
+   "source": "nvd",
+   "source_name": "NVD high severity"
+  },
+  {
+   "title": "CVE-2026-138105 (CVSS 7.3)",
+   "cve": "CVE-2026-138105",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-138105",
+   "date": "2026-11-29T03:17:05.210",
+   "summary": "A vulnerability has been found in ssssssss-team magic-api 2.2.2. The affected element is an unknown function of the file /magic/web/datasource/jdbc/test of the component Datasource JDBC Test Endpoint. Such manipulation of the argument driverClassName leads to code injection. The attack can be launch",
+   "kind": "vuln",
+   "tags": [
+    "NVD",
+    "CVSS 7.3"
+   ],
+   "source": "nvd",
+   "source_name": "NVD high severity"
+  },
+  {
+   "title": "CVE-2026-138103 (CVSS 7.3)",
+   "cve": "CVE-2026-138103",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-138103",
+   "date": "2026-11-29T02:18:08.467",
+   "summary": "A vulnerability was detected in ssssssss-team magic-api up to 2.2.2. This issue affects the function saveFile of the file MagicResourceController.java of the component magic-api-core resource save API. The manipulation results in code injection. It is possible to launch the attack remotely. The expl",
+   "kind": "vuln",
+   "tags": [
+    "NVD",
+    "CVSS 7.3"
+   ],
+   "source": "nvd",
+   "source_name": "NVD high severity"
+  },
+  {
+   "title": "CVE-2026-138102 (CVSS 9.9)",
+   "cve": "CVE-2026-138102",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-138102",
+   "date": "2026-11-29T02:18:08.273",
+   "summary": "A security vulnerability has been detected in D-Link DIR-620S 4.0.2. This vulnerability affects unknown code of the file /usr/sbin/anweb of the component Diagnostic Handler. The manipulation of the argument I leads to os command injection. It is possible to initiate the attack remotely. The exploit ",
+   "kind": "vuln",
+   "tags": [
+    "NVD",
+    "CVSS 9.9"
+   ],
+   "source": "nvd",
+   "source_name": "NVD high severity"
+  },
+  {
+   "title": "CVE-2026-138100 (CVSS 7.3)",
+   "cve": "CVE-2026-138100",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-138100",
+   "date": "2026-11-29T01:16:58.240",
+   "summary": "A security flaw has been discovered in MassGen up to 0.1.97. Affected by this issue is the function __init__ of the file massgen/filesystem_manager/_filesystem_manager.py. Performing a manipulation results in protection mechanism failure. The attack is possible to be carried out remotely. The exploi",
+   "kind": "vuln",
+   "tags": [
+    "NVD",
+    "CVSS 7.3"
+   ],
+   "source": "nvd",
+   "source_name": "NVD high severity"
+  },
+  {
+   "title": "CVE-2026-138099 (CVSS 7.5)",
+   "cve": "CVE-2026-138099",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-138099",
+   "date": "2026-11-29T01:16:58.043",
+   "summary": "A vulnerability was identified in Tenda AC10U 1.18.6. Affected by this vulnerability is the function readUsb of the component ATE Service. Such manipulation leads to out-of-bounds write. The attack can be executed remotely. The exploit is publicly available and might be used.",
+   "kind": "vuln",
+   "tags": [
+    "NVD",
+    "CVSS 7.5"
+   ],
+   "source": "nvd",
+   "source_name": "NVD high severity"
+  },
+  {
+   "title": "CVE-2026-138098 (CVSS 7.3)",
+   "cve": "CVE-2026-138098",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-138098",
+   "date": "2026-11-29T01:16:57.850",
+   "summary": "A vulnerability was determined in weison-tech yii2-cms up to 1.0.2. Affected is an unknown function of the file protected/core/config/common.php of the component RBAC Authorization. This manipulation causes improper authorization. Remote exploitation of the attack is possible.",
+   "kind": "vuln",
+   "tags": [
+    "NVD",
+    "CVSS 7.3"
+   ],
+   "source": "nvd",
+   "source_name": "NVD high severity"
+  },
+  {
+   "title": "CVE-2026-138097 (CVSS 7.3)",
+   "cve": "CVE-2026-138097",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-138097",
+   "date": "2026-11-29T01:16:57.650",
+   "summary": "A vulnerability was found in weison-tech yii2-cms up to 1.0.2. This impacts the function isActive of the file AccessControl.php of the component RBAC Admin Module. The manipulation results in missing authorization. The attack may be launched remotely.",
+   "kind": "vuln",
+   "tags": [
+    "NVD",
+    "CVSS 7.3"
+   ],
+   "source": "nvd",
+   "source_name": "NVD high severity"
+  },
+  {
+   "title": "CVE-2026-138096 (CVSS 7.3)",
+   "cve": "CVE-2026-138096",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-138096",
+   "date": "2026-11-29T00:16:58.660",
+   "summary": "A vulnerability has been found in weison-tech yii2-cms up to 1.0.2. This affects an unknown function of the file protected/core/config/web.php of the component Admin Auto-Login Identity Cookie. The manipulation leads to improper authentication. The attack may be initiated remotely.",
+   "kind": "vuln",
+   "tags": [
+    "NVD",
+    "CVSS 7.3"
+   ],
+   "source": "nvd",
+   "source_name": "NVD high severity"
+  },
+  {
+   "title": "CVE-2026-138093 (CVSS 7.3)",
+   "cve": "CVE-2026-138093",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-138093",
+   "date": "2026-11-29T00:16:58.283",
+   "summary": "A weakness has been identified in alexander-torosh yona-cms up to 0.5.0. This issue affects the function loginAction of the file app/modules/Admin/Controller/IndexController.php of the component Admin Login Endpoint. This manipulation causes sql injection. It is possible to initiate the attack remot",
+   "kind": "vuln",
+   "tags": [
+    "NVD",
+    "CVSS 7.3"
+   ],
+   "source": "nvd",
+   "source_name": "NVD high severity"
+  },
   {
    "title": "CVE-2026-138091 (CVSS 10.0)",
    "cve": "CVE-2026-138091",
@@ -398,188 +650,6 @@
    "source_name": "NVD high severity"
   },
   {
-   "title": "CVE-2026-138119 (CVSS 8.8)",
-   "cve": "CVE-2026-138119",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-138119",
-   "date": "2026-11-28T02:17:33.497",
-   "summary": "Kestra before 1.3.36 contains a reflected cross-site scripting vulnerability that allows unauthenticated attackers to execute JavaScript by injecting HTML into the executions page sort parameter. Attackers can lure logged-in users to a crafted link whose invalid sort value is rendered unsanitized in",
-   "kind": "vuln",
-   "tags": [
-    "NVD",
-    "CVSS 8.8"
-   ],
-   "source": "nvd",
-   "source_name": "NVD high severity"
-  },
-  {
-   "title": "CVE-2026-138118 (CVSS 7.8)",
-   "cve": "CVE-2026-138118",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-138118",
-   "date": "2026-11-28T02:17:33.327",
-   "summary": "HyperSpy from 1.4.0 before 2.6.0 contains an insecure deserialization vulnerability that allows attackers to execute arbitrary Python code by supplying crafted stored-model data in .hspy or .zspy files. Attackers can embed a malicious pickle payload in a component's _class_dump or a 'fn'-flagged _wh",
-   "kind": "vuln",
-   "tags": [
-    "NVD",
-    "CVSS 7.8"
-   ],
-   "source": "nvd",
-   "source_name": "NVD high severity"
-  },
-  {
-   "title": "CVE-2026-138117 (CVSS 7.8)",
-   "cve": "CVE-2026-138117",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-138117",
-   "date": "2026-11-28T02:17:33.150",
-   "summary": "HyperSpy from 1.2.0 before 2.6.0 contains a code execution vulnerability that allows attackers to run Python code by embedding malicious expression strings evaluated with sympy.sympify(). Attackers can craft .hspy or .zspy files with malicious axis, Expression component, or twin function expressions",
-   "kind": "vuln",
-   "tags": [
-    "NVD",
-    "CVSS 7.8"
-   ],
-   "source": "nvd",
-   "source_name": "NVD high severity"
-  },
-  {
-   "title": "CVE-2026-138004 (CVSS 10.0)",
-   "cve": "CVE-2026-138004",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-138004",
-   "date": "2026-11-27T23:16:36.390",
-   "summary": "A security vulnerability has been detected in TRENDnet TEW-751DR and TEW-733GR 1.03B01. Affected is the function soapcgi_main of the file /soap.cgi of the component UPnP Igd Control Endpoint. Such manipulation of the argument service leads to os command injection. The attack may be performed from re",
-   "kind": "vuln",
-   "tags": [
-    "NVD",
-    "CVSS 10.0"
-   ],
-   "source": "nvd",
-   "source_name": "NVD high severity"
-  },
-  {
-   "title": "CVE-2026-138003 (CVSS 9.0)",
-   "cve": "CVE-2026-138003",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-138003",
-   "date": "2026-11-27T22:17:54.837",
-   "summary": "A weakness has been identified in TRENDnet TEW-751DR 1.03B01. This impacts the function FUN_0040ed90 of the file wfadev.cgi of the component UPnP/WFA. This manipulation of the argument SOAPAction causes stack-based buffer overflow. The attack is possible to be carried out remotely. A high degree of ",
-   "kind": "vuln",
-   "tags": [
-    "NVD",
-    "CVSS 9.0"
-   ],
-   "source": "nvd",
-   "source_name": "NVD high severity"
-  },
-  {
-   "title": "CVE-2026-137974 (CVSS 7.0)",
-   "cve": "CVE-2026-137974",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-137974",
-   "date": "2026-11-27T21:17:14.770",
-   "summary": "A flaw was found in tuned. This vulnerability allows local privilege escalation because the spindown-disk profile script does not properly validate filesystem mount sources before executing remount operations with root privileges. A local user capable of creating user-space filesystems can craft a m",
-   "kind": "vuln",
-   "tags": [
-    "NVD",
-    "CVSS 7.0"
-   ],
-   "source": "nvd",
-   "source_name": "NVD high severity"
-  },
-  {
-   "title": "CVE-2026-137941 (CVSS 7.8)",
-   "cve": "CVE-2026-137941",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-137941",
-   "date": "2026-11-27T21:17:14.603",
-   "summary": "A flaw was found in GIMP. The Levels configuration setter does not validate the channel enum before using it to index fixed-size per-channel arrays. A crafted XCF file with a non-destructive Levels filter can set an out-of-range channel (LUMINANCE or RGB), causing a heap out-of-bounds read and write",
-   "kind": "vuln",
-   "tags": [
-    "NVD",
-    "CVSS 7.8"
-   ],
-   "source": "nvd",
-   "source_name": "NVD high severity"
-  },
-  {
-   "title": "CVE-2026-138034 (CVSS 7.5)",
-   "cve": "CVE-2026-138034",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-138034",
-   "date": "2026-11-27T20:18:19.317",
-   "summary": "bigcommerce-api-mcp before 1.0.1 contains a missing authentication vulnerability that allows remote unauthenticated attackers to invoke MCP tools because the /sse and /messages routes skip the authenticateRequest middleware. Attackers can open /sse to obtain a session id and POST JSON-RPC tool calls",
-   "kind": "vuln",
-   "tags": [
-    "NVD",
-    "CVSS 7.5"
-   ],
-   "source": "nvd",
-   "source_name": "NVD high severity"
-  },
-  {
-   "title": "CVE-2026-138028 (CVSS 7.5)",
-   "cve": "CVE-2026-138028",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-138028",
-   "date": "2026-11-27T20:18:18.337",
-   "summary": "Bagel (bagel-mcp) before 2.5.5 contains an argument injection vulnerability in RsyncFilesToLocalDirectory that allows attackers to inject rsync options because only --quiet and --log-format values are rejected. Attackers who influence the LLM through prompt-injected content can trigger run_pipeline ",
-   "kind": "vuln",
-   "tags": [
-    "NVD",
-    "CVSS 7.5"
-   ],
-   "source": "nvd",
-   "source_name": "NVD high severity"
-  },
-  {
-   "title": "CVE-2026-138027 (CVSS 7.5)",
-   "cve": "CVE-2026-138027",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-138027",
-   "date": "2026-11-27T20:18:18.177",
-   "summary": "Bagel (bagel-mcp) before 2.5.5 exposes unsandboxed DuckDB SQL execution through the read-only annotated query_messages MCP tool, allowing file access and network requests. Attackers who prompt-inject the driving LLM via recorded logs or topics can invoke read_csv_auto, COPY TO, or httpfs to read and",
-   "kind": "vuln",
-   "tags": [
-    "NVD",
-    "CVSS 7.5"
-   ],
-   "source": "nvd",
-   "source_name": "NVD high severity"
-  },
-  {
-   "title": "CVE-2026-138026 (CVSS 7.3)",
-   "cve": "CVE-2026-138026",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-138026",
-   "date": "2026-11-27T20:18:17.927",
-   "summary": "Crypto APIs MCP server packages (@cryptoapis-io/mcp-*) before 0.4.0, mcp-blockchain-events, mcp-blockchain-fees, mcp-broadcast and mcp-prepare-transactions before 0.5.0, and mcp-aml before 0.2.0 contain a missing authentication vulnerability that allows unauthenticated network attackers to invoke to",
-   "kind": "vuln",
-   "tags": [
-    "NVD",
-    "CVSS 7.3"
-   ],
-   "source": "nvd",
-   "source_name": "NVD high severity"
-  },
-  {
-   "title": "CVE-2026-137898 (CVSS 7.3)",
-   "cve": "CVE-2026-137898",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-137898",
-   "date": "2026-11-27T20:18:17.753",
-   "summary": "A flaw was found in pam. When built with libeconf and an unconfigured vendor directory, the pam_econf configuration handler misinterprets the search path, causing it to look for configuration files in a relative directory within the current working directory. A local attacker can exploit this by pla",
-   "kind": "vuln",
-   "tags": [
-    "NVD",
-    "CVSS 7.3"
-   ],
-   "source": "nvd",
-   "source_name": "NVD high severity"
-  },
-  {
-   "title": "CVE-2026-131776 (CVSS 7.1)",
-   "cve": "CVE-2026-131776",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-131776",
-   "date": "2026-11-27T20:18:16.523",
-   "summary": "Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting') vulnerability in Hai Zheng / Lite Speed Cache LiteSpeed Cache litespeed-cache allows Stored XSS.This issue affects LiteSpeed Cache: from n/a through 7.9.3.",
-   "kind": "vuln",
-   "tags": [
-    "NVD",
-    "CVSS 7.1"
-   ],
-   "source": "nvd",
-   "source_name": "NVD high severity"
-  },
-  {
    "title": "pCloud confirms password manager hack after suspicious login alerts",
    "url": "https://www.bleepingcomputer.com/news/security/pcloud-confirms-password-manager-hack-after-suspicious-login-alerts/",
    "date": "2026-11-27T19:26:04+00:00",
@@ -588,76 +658,6 @@
    "tags": [],
    "source": "bleeping",
    "source_name": "BleepingComputer"
-  },
-  {
-   "title": "CVE-2026-136117 (CVSS 7.1)",
-   "cve": "CVE-2026-136117",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-136117",
-   "date": "2026-11-27T19:17:00.060",
-   "summary": "Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting') vulnerability in Solid Plugins, LLC Solid Affiliate solid-affiliate allows Stored XSS.This issue affects Solid Affiliate: from n/a through 3.3.0.",
-   "kind": "vuln",
-   "tags": [
-    "NVD",
-    "CVSS 7.1"
-   ],
-   "source": "nvd",
-   "source_name": "NVD high severity"
-  },
-  {
-   "title": "CVE-2026-136116 (CVSS 7.1)",
-   "cve": "CVE-2026-136116",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-136116",
-   "date": "2026-11-27T19:16:59.900",
-   "summary": "Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting') vulnerability in Solid Plugins, LLC Solid Affiliate solid-affiliate allows Reflected XSS.This issue affects Solid Affiliate: from n/a through 3.3.0.",
-   "kind": "vuln",
-   "tags": [
-    "NVD",
-    "CVSS 7.1"
-   ],
-   "source": "nvd",
-   "source_name": "NVD high severity"
-  },
-  {
-   "title": "CVE-2026-136115 (CVSS 9.8)",
-   "cve": "CVE-2026-136115",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-136115",
-   "date": "2026-11-27T19:16:59.730",
-   "summary": "Incorrect Privilege Assignment vulnerability in expresstechsoftware MemberPress Discord Addon expresstechsoftwares-memberpress-discord-add-on allows Privilege Escalation.This issue affects MemberPress Discord Addon: from n/a through 1.1.5.",
-   "kind": "vuln",
-   "tags": [
-    "NVD",
-    "CVSS 9.8"
-   ],
-   "source": "nvd",
-   "source_name": "NVD high severity"
-  },
-  {
-   "title": "CVE-2026-136114 (CVSS 7.1)",
-   "cve": "CVE-2026-136114",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-136114",
-   "date": "2026-11-27T19:16:59.490",
-   "summary": "Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting') vulnerability in e4jvikwp VikBooking Hotel Booking Engine & PMS vikbooking allows Stored XSS.This issue affects VikBooking Hotel Booking Engine & PMS: from n/a through 1.8.22.",
-   "kind": "vuln",
-   "tags": [
-    "NVD",
-    "CVSS 7.1"
-   ],
-   "source": "nvd",
-   "source_name": "NVD high severity"
-  },
-  {
-   "title": "CVE-2026-136113 (CVSS 9.3)",
-   "cve": "CVE-2026-136113",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-136113",
-   "date": "2026-11-27T19:16:59.340",
-   "summary": "Improper Neutralization of Special Elements used in an SQL Command ('SQL Injection') vulnerability in Hello Clever Pty Hello Clever Gateway for WooCommerce cleverpay-gateway allows SQL Injection.This issue affects Hello Clever Gateway for WooCommerce: from n/a through 1.8.4.",
-   "kind": "vuln",
-   "tags": [
-    "NVD",
-    "CVSS 9.3"
-   ],
-   "source": "nvd",
-   "source_name": "NVD high severity"
   },
   {
    "title": "New Boston Scientific data breach exposes personal, medical info",
