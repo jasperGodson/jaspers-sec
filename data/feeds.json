@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29T17:37:35.022240+00:00",
+ "updated": "2026-11-29T23:55:21.900734+00:00",
  "sources": [
   {
    "id": "kev",
@@ -59,6 +59,202 @@
   }
  ],
  "items": [
+  {
+   "title": "CVE-2026-138445 (CVSS 9.9)",
+   "cve": "CVE-2026-138445",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-138445",
+   "date": "2026-11-29T23:17:01.870",
+   "summary": "Umami through 3.5.0 contains an sql injection vulnerability that allows share token holders or authenticated users to inject SQL by supplying a crafted prefix field in Reports API object filters. Attackers can send crafted filters to /api/reports/ endpoints, which getFilterQuery concatenates unquote",
+   "kind": "vuln",
+   "tags": [
+    "NVD",
+    "CVSS 9.9"
+   ],
+   "source": "nvd",
+   "source_name": "NVD high severity"
+  },
+  {
+   "title": "CVE-2026-138444 (CVSS 7.8)",
+   "cve": "CVE-2026-138444",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-138444",
+   "date": "2026-11-29T23:17:01.717",
+   "summary": "CHGNet through 0.4.2 contains an insecure deserialization vulnerability that allows attackers to execute code because CHGNet.from_file() calls torch.load() with weights_only=False. Attackers can supply a crafted .pth.tar model file containing a pickle __reduce__ gadget to execute code with the privi",
+   "kind": "vuln",
+   "tags": [
+    "NVD",
+    "CVSS 7.8"
+   ],
+   "source": "nvd",
+   "source_name": "NVD high severity"
+  },
+  {
+   "title": "CVE-2026-138332 (CVSS 7.3)",
+   "cve": "CVE-2026-138332",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-138332",
+   "date": "2026-11-29T23:17:01.340",
+   "summary": "A weakness has been identified in xlang-ai OpenAgents up to ff2e46440699af1324eb25655b622c4a131265bb. The impacted element is the function run_program_local of the file real_agents/data_agent/evaluation/python_evaluator.py of the component Data Agent. Executing a manipulation can lead to code inject",
+   "kind": "vuln",
+   "tags": [
+    "NVD",
+    "CVSS 7.3"
+   ],
+   "source": "nvd",
+   "source_name": "NVD high severity"
+  },
+  {
+   "title": "CVE-2026-138331 (CVSS 7.3)",
+   "cve": "CVE-2026-138331",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-138331",
+   "date": "2026-11-29T23:17:01.123",
+   "summary": "A security flaw has been discovered in GopeedLab Gopeed up to 2.0.0-beta.3. The affected element is the function DoProxy of the file pkg/rest/api.go of the component Web Proxy Endpoint. Performing a manipulation of the argument X-Target-Uri results in server-side request forgery. The attack may be i",
+   "kind": "vuln",
+   "tags": [
+    "NVD",
+    "CVSS 7.3"
+   ],
+   "source": "nvd",
+   "source_name": "NVD high severity"
+  },
+  {
+   "title": "CVE-2026-138311 (CVSS 7.5)",
+   "cve": "CVE-2026-138311",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-138311",
+   "date": "2026-11-29T21:17:02.387",
+   "summary": "A weakness has been identified in RT-Thread 5.3.0. This impacts the function get_rx_value64_of of the file components/dfs/dfs_v1/filesystems/9pfs/dfs_9pfs.c of the component 9PFS Filesystem Driver. This manipulation causes incorrect type conversion. Remote exploitation of the attack is possible. Pat",
+   "kind": "vuln",
+   "tags": [
+    "NVD",
+    "CVSS 7.5"
+   ],
+   "source": "nvd",
+   "source_name": "NVD high severity"
+  },
+  {
+   "title": "CVE-2026-130477 (CVSS 8.8)",
+   "cve": "CVE-2026-130477",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-130477",
+   "date": "2026-11-29T21:17:02.033",
+   "summary": "In the kernel's user-mode object management, unref_check() in kernel/userspace/userspace.c frees a dynamically allocated kernel object as soon as its permission bitmap becomes empty. It does not check the object type or whether the kernel still uses the object. k_thread_create() keeps pointers to a ",
+   "kind": "vuln",
+   "tags": [
+    "NVD",
+    "CVSS 8.8"
+   ],
+   "source": "nvd",
+   "source_name": "NVD high severity"
+  },
+  {
+   "title": "CVE-2026-105415 (CVSS 7.0)",
+   "cve": "CVE-2026-105415",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-105415",
+   "date": "2026-11-29T21:17:01.883",
+   "summary": "The Espressif MCPWM PWM driver (drivers/pwm/pwm_mc_esp32.c) indexed its per-channel configuration array config->channel_config[] with the caller-supplied channel_idx in mcpwm_esp32_set_cycles() without any bounds check; the existing if (!channel) test can never fail. The driver then wrote channel->f",
+   "kind": "vuln",
+   "tags": [
+    "NVD",
+    "CVSS 7.0"
+   ],
+   "source": "nvd",
+   "source_name": "NVD high severity"
+  },
+  {
+   "title": "CVE-2026-104378 (CVSS 8.8)",
+   "cve": "CVE-2026-104378",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-104378",
+   "date": "2026-11-29T21:17:01.310",
+   "summary": "The Synopsys DesignWare I3C controller driver (drivers/i3c/i3c_dw.c) builds one command descriptor per target when issuing a direct CCC in dw_i3c_do_ccc(). It stored payload->targets.num_targets in xfer->ncmds and filled xfer->cmds[i] for every target without checking the count against the size of t",
+   "kind": "vuln",
+   "tags": [
+    "NVD",
+    "CVSS 8.8"
+   ],
+   "source": "nvd",
+   "source_name": "NVD high severity"
+  },
+  {
+   "title": "CVE-2026-104376 (CVSS 7.7)",
+   "cve": "CVE-2026-104376",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-104376",
+   "date": "2026-11-29T21:17:01.013",
+   "summary": "The kernel object core framework (kernel/obj_core.c) linked every participating kernel object (semaphores, mutexes, message queues, stacks, pipes, events, and so on) into a per-type singly linked list through a sys_snode_t embedded in the object itself. k_obj_core_link() appended the object with sys",
+   "kind": "vuln",
+   "tags": [
+    "NVD",
+    "CVSS 7.7"
+   ],
+   "source": "nvd",
+   "source_name": "NVD high severity"
+  },
+  {
+   "title": "CVE-2026-138309 (CVSS 7.3)",
+   "cve": "CVE-2026-138309",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-138309",
+   "date": "2026-11-29T20:16:58.420",
+   "summary": "A vulnerability was identified in lettoz libnodave up to 0.8.5. The impacted element is the function _daveSetupReceivedPDU of the file nodave.c of the component S7 Response PDU Handler. The manipulation leads to out-of-bounds read. The attack may be initiated remotely. The exploit is publicly availa",
+   "kind": "vuln",
+   "tags": [
+    "NVD",
+    "CVSS 7.3"
+   ],
+   "source": "nvd",
+   "source_name": "NVD high severity"
+  },
+  {
+   "title": "CVE-2026-138406 (CVSS 7.3)",
+   "cve": "CVE-2026-138406",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-138406",
+   "date": "2026-11-29T19:17:02.237",
+   "summary": "psqlODBC uses pgenlist.dll, which is installed with the driver, for MSDTC enlistment. It loads the DLL the first time an application enlists. On builds made with Visual C++ 14 or later, it loaded the DLL by name, not by its path. Windows then searched the application's directory, the current directo",
+   "kind": "vuln",
+   "tags": [
+    "NVD",
+    "CVSS 7.3"
+   ],
+   "source": "nvd",
+   "source_name": "NVD high severity"
+  },
+  {
+   "title": "CVE-2026-138306 (CVSS 7.3)",
+   "cve": "CVE-2026-138306",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-138306",
+   "date": "2026-11-29T19:17:01.397",
+   "summary": "A flaw has been found in Youzan ZanProxy up to 5.1.0. This vulnerability affects the function Add of the file src/core/manager/controller/plugin.ts of the component Plugin Installation. This manipulation of the argument registry causes missing authentication. It is possible to initiate the attack re",
+   "kind": "vuln",
+   "tags": [
+    "NVD",
+    "CVSS 7.3"
+   ],
+   "source": "nvd",
+   "source_name": "NVD high severity"
+  },
+  {
+   "title": "CVE-2026-138408 (CVSS 7.7)",
+   "cve": "CVE-2026-138408",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-138408",
+   "date": "2026-11-29T18:17:08.923",
+   "summary": "In Forgejo before 15.0.12 and 16.x and 17.x before 17.0.2, email_verified can be spoofed, sometimes leading to account takeover in external services that rely on Forgejo for authentication. It allows an authenticated user to set an unverified secondary email address as their primary email address wh",
+   "kind": "vuln",
+   "tags": [
+    "NVD",
+    "CVSS 7.7"
+   ],
+   "source": "nvd",
+   "source_name": "NVD high severity"
+  },
+  {
+   "title": "CVE-2026-138290 (CVSS 10.0)",
+   "cve": "CVE-2026-138290",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-138290",
+   "date": "2026-11-29T18:17:07.420",
+   "summary": "A vulnerability was determined in D-Link DSL-2640B 3.0.6.0.41. Affected is the function scoutflt/scinflt of the component IP Filter. Executing a manipulation of the argument srcAddr can lead to os command injection. The attack may be launched remotely. The exploit has been publicly disclosed and may",
+   "kind": "vuln",
+   "tags": [
+    "NVD",
+    "CVSS 10.0"
+   ],
+   "source": "nvd",
+   "source_name": "NVD high severity"
+  },
   {
    "title": "CVE-2026-138289 (CVSS 9.9)",
    "cve": "CVE-2026-138289",
@@ -439,202 +635,6 @@
    "tags": [
     "NVD",
     "CVSS 7.3"
-   ],
-   "source": "nvd",
-   "source_name": "NVD high severity"
-  },
-  {
-   "title": "CVE-2026-138345 (CVSS 7.1)",
-   "cve": "CVE-2026-138345",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-138345",
-   "date": "2026-11-29T06:17:52.567",
-   "summary": "Y Soft SAFEQ Cloud PC Client for Windows before 2026.09.03.4, when installed or reinstalled with the /USESERVICEACCOUNT or /RESETCONFIG option, assigns overly permissive permissions to its local data folder under C:\\ProgramData, granting all local users read and write access. On multi-user systems s",
-   "kind": "vuln",
-   "tags": [
-    "NVD",
-    "CVSS 7.1"
-   ],
-   "source": "nvd",
-   "source_name": "NVD high severity"
-  },
-  {
-   "title": "CVE-2026-138199 (CVSS 9.9)",
-   "cve": "CVE-2026-138199",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-138199",
-   "date": "2026-11-29T06:17:52.367",
-   "summary": "A vulnerability was found in D-Link DIR-629 1.03.B01 CN. This affects the function dhcps4start of the file /etc/services/DHCPS/dhcpserver.php of the component DHCP Server. The manipulation of the argument domain results in os command injection. The attack may be performed from remote. The exploit ha",
-   "kind": "vuln",
-   "tags": [
-    "NVD",
-    "CVSS 9.9"
-   ],
-   "source": "nvd",
-   "source_name": "NVD high severity"
-  },
-  {
-   "title": "CVE-2026-138341 (CVSS 7.0)",
-   "cve": "CVE-2026-138341",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-138341",
-   "date": "2026-11-29T05:18:12.593",
-   "summary": "In KDE Smb4K before 4.0.7, the mount helper allows mounting shares with an SMB protocol version before 2.1 (e.g., version 1). NOTE: this issue exists because of an incomplete fix for CVE-2025-66003.",
-   "kind": "vuln",
-   "tags": [
-    "NVD",
-    "CVSS 7.0"
-   ],
-   "source": "nvd",
-   "source_name": "NVD high severity"
-  },
-  {
-   "title": "CVE-2026-138166 (CVSS 7.3)",
-   "cve": "CVE-2026-138166",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-138166",
-   "date": "2026-11-29T05:18:09.797",
-   "summary": "A vulnerability has been found in wxiaoqi Spring-Cloud-Platform up to 3.0. Affected by this vulnerability is the function RsaKeyHelper.generateKey of the file ace-modules/ace-admin/src/main/resources/application.yml of the component JWT Authentication. The manipulation of the argument rsa-secret lea",
-   "kind": "vuln",
-   "tags": [
-    "NVD",
-    "CVSS 7.3"
-   ],
-   "source": "nvd",
-   "source_name": "NVD high severity"
-  },
-  {
-   "title": "CVE-2026-138165 (CVSS 10.0)",
-   "cve": "CVE-2026-138165",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-138165",
-   "date": "2026-11-29T05:18:07.430",
-   "summary": "A flaw has been found in D-Link R15 up to 1.22. Affected is an unknown function of the file /flupl/nodered of the component Upload Handler. Executing a manipulation of the argument filename can lead to os command injection. The attack may be performed from remote. The exploit has been published and ",
-   "kind": "vuln",
-   "tags": [
-    "NVD",
-    "CVSS 10.0"
-   ],
-   "source": "nvd",
-   "source_name": "NVD high severity"
-  },
-  {
-   "title": "CVE-2026-138113 (CVSS 7.3)",
-   "cve": "CVE-2026-138113",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-138113",
-   "date": "2026-11-29T05:18:02.397",
-   "summary": "A flaw has been found in metadist synaplan up to 5.6.6. This vulnerability affects the function getUserIdFromRequest of the file backend/src/Controller/LegacyApiController.php of the component Legacy Api PHP WordPress-compatibility Endpoint. Executing a manipulation of the argument user_id can lead ",
-   "kind": "vuln",
-   "tags": [
-    "NVD",
-    "CVSS 7.3"
-   ],
-   "source": "nvd",
-   "source_name": "NVD high severity"
-  },
-  {
-   "title": "CVE-2026-138112 (CVSS 7.3)",
-   "cve": "CVE-2026-138112",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-138112",
-   "date": "2026-11-29T04:17:10.573",
-   "summary": "A vulnerability was detected in metadist synaplan up to 5.6.6. This affects the function createApiKey of the file backend/src/Controller/LegacyApiController.php of the component Legacy API Endpoint. Performing a manipulation results in missing authorization. It is possible to initiate the attack rem",
-   "kind": "vuln",
-   "tags": [
-    "NVD",
-    "CVSS 7.3"
-   ],
-   "source": "nvd",
-   "source_name": "NVD high severity"
-  },
-  {
-   "title": "CVE-2026-138111 (CVSS 7.3)",
-   "cve": "CVE-2026-138111",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-138111",
-   "date": "2026-11-29T04:17:10.397",
-   "summary": "A security vulnerability has been detected in Armur-Ai Pentest-Swarm-AI up to 0.3.7. Affected by this issue is the function executeWithVars of the file internal/agent/exploit/executor.go of the component Exploit Executor. Such manipulation leads to improper authorization. The attack may be performed",
-   "kind": "vuln",
-   "tags": [
-    "NVD",
-    "CVSS 7.3"
-   ],
-   "source": "nvd",
-   "source_name": "NVD high severity"
-  },
-  {
-   "title": "CVE-2026-138109 (CVSS 7.3)",
-   "cve": "CVE-2026-138109",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-138109",
-   "date": "2026-11-29T04:17:09.113",
-   "summary": "A security flaw has been discovered in davenardella snap7 up to 1.4.3. Affected is the function TS7Worker::PerformFunctionWrite of the file src/core/s7_server.cpp of the component S7 Server WriteVar Request Handler. The manipulation of the argument ItemsCount results in stack-based buffer overflow. ",
-   "kind": "vuln",
-   "tags": [
-    "NVD",
-    "CVSS 7.3"
-   ],
-   "source": "nvd",
-   "source_name": "NVD high severity"
-  },
-  {
-   "title": "CVE-2026-138105 (CVSS 7.3)",
-   "cve": "CVE-2026-138105",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-138105",
-   "date": "2026-11-29T03:17:05.210",
-   "summary": "A vulnerability has been found in ssssssss-team magic-api 2.2.2. The affected element is an unknown function of the file /magic/web/datasource/jdbc/test of the component Datasource JDBC Test Endpoint. Such manipulation of the argument driverClassName leads to code injection. The attack can be launch",
-   "kind": "vuln",
-   "tags": [
-    "NVD",
-    "CVSS 7.3"
-   ],
-   "source": "nvd",
-   "source_name": "NVD high severity"
-  },
-  {
-   "title": "CVE-2026-138103 (CVSS 7.3)",
-   "cve": "CVE-2026-138103",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-138103",
-   "date": "2026-11-29T02:18:08.467",
-   "summary": "A vulnerability was detected in ssssssss-team magic-api up to 2.2.2. This issue affects the function saveFile of the file MagicResourceController.java of the component magic-api-core resource save API. The manipulation results in code injection. It is possible to launch the attack remotely. The expl",
-   "kind": "vuln",
-   "tags": [
-    "NVD",
-    "CVSS 7.3"
-   ],
-   "source": "nvd",
-   "source_name": "NVD high severity"
-  },
-  {
-   "title": "CVE-2026-138102 (CVSS 9.9)",
-   "cve": "CVE-2026-138102",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-138102",
-   "date": "2026-11-29T02:18:08.273",
-   "summary": "A security vulnerability has been detected in D-Link DIR-620S 4.0.2. This vulnerability affects unknown code of the file /usr/sbin/anweb of the component Diagnostic Handler. The manipulation of the argument I leads to os command injection. It is possible to initiate the attack remotely. The exploit ",
-   "kind": "vuln",
-   "tags": [
-    "NVD",
-    "CVSS 9.9"
-   ],
-   "source": "nvd",
-   "source_name": "NVD high severity"
-  },
-  {
-   "title": "CVE-2026-138100 (CVSS 7.3)",
-   "cve": "CVE-2026-138100",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-138100",
-   "date": "2026-11-29T01:16:58.240",
-   "summary": "A security flaw has been discovered in MassGen up to 0.1.97. Affected by this issue is the function __init__ of the file massgen/filesystem_manager/_filesystem_manager.py. Performing a manipulation results in protection mechanism failure. The attack is possible to be carried out remotely. The exploi",
-   "kind": "vuln",
-   "tags": [
-    "NVD",
-    "CVSS 7.3"
-   ],
-   "source": "nvd",
-   "source_name": "NVD high severity"
-  },
-  {
-   "title": "CVE-2026-138099 (CVSS 7.5)",
-   "cve": "CVE-2026-138099",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-138099",
-   "date": "2026-11-29T01:16:58.043",
-   "summary": "A vulnerability was identified in Tenda AC10U 1.18.6. Affected by this vulnerability is the function readUsb of the component ATE Service. Such manipulation leads to out-of-bounds write. The attack can be executed remotely. The exploit is publicly available and might be used.",
-   "kind": "vuln",
-   "tags": [
-    "NVD",
-    "CVSS 7.5"
    ],
    "source": "nvd",
    "source_name": "NVD high severity"
