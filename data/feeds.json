@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T20:38:58.321386+00:00",
+ "updated": "2026-12-05T02:50:24.078220+00:00",
  "sources": [
   {
    "id": "kev",
@@ -60,39 +60,39 @@
  ],
  "items": [
   {
-   "title": "CVE-2026-92728 (CVSS 8.1)",
-   "cve": "CVE-2026-92728",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-92728",
-   "date": "2026-12-04T20:19:43.973",
-   "summary": "A heap out-of-bounds write flaw was found in GRUB2's DNS response parser. In recv_hook() (grub-core/net/dns.c), the address array is allocated from the DNS answer count (ancount), but A/AAAA appends across CNAME-triggered reparses do not check that capacity. The power-of-two CNAME cycle detector can",
+   "title": "CVE-2026-144497 (CVSS 7.5)",
+   "cve": "CVE-2026-144497",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-144497",
+   "date": "2026-12-05T01:16:40.707",
+   "summary": "Chaptarr before 0.9.999 contains an authentication bypass vulnerability that allows remote attackers to access the UI by exploiting missing HTTP Host header validation when local-address authentication is disabled. Attackers can lure a local user to a DNS rebinding page and read /initialize.json for",
    "kind": "vuln",
    "tags": [
     "NVD",
-    "CVSS 8.1"
+    "CVSS 7.5"
    ],
    "source": "nvd",
    "source_name": "NVD high severity"
   },
   {
-   "title": "CVE-2026-77471 (CVSS 8.8)",
-   "cve": "CVE-2026-77471",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-77471",
-   "date": "2026-12-04T20:19:43.263",
-   "summary": "shell-chain is a PQVM-native, post-quantum blockchain. Prior to version 0.27.1, the finality vote aggregation did not consistently bind every accepted vote to the complete signed target metadata. An inconsistent attestation for an existing block hash could contribute weight to a different target, wh",
+   "title": "CVE-2026-135761 (CVSS 8.6)",
+   "cve": "CVE-2026-135761",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-135761",
+   "date": "2026-12-04T23:16:50.600",
+   "summary": "A relative path traversal vulnerability in Revenera FlexNet Publisher lmadmin versions 11.19.10 and prior allows a remote authenticated administrator to start arbitrary processes as the lmadmin service account. This vulnerability can be chained with CVE-2026-19572.",
    "kind": "vuln",
    "tags": [
     "NVD",
-    "CVSS 8.8"
+    "CVSS 8.6"
    ],
    "source": "nvd",
    "source_name": "NVD high severity"
   },
   {
-   "title": "CVE-2026-64886 (CVSS 8.3)",
-   "cve": "CVE-2026-64886",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-64886",
-   "date": "2026-12-04T20:19:42.497",
-   "summary": "The UtilMethods.getURL() method, which is exposed to Velocity templates as $UtilMethods, did not restrict the URL scheme or the destination host and returned the response body into the rendered page. In dotCMS versions before 26.08.12-01, 25.07.10 LTS before v18, and all 24.12.27 LTS and 24.04.24 LT",
+   "title": "CVE-2026-118326 (CVSS 8.3)",
+   "cve": "CVE-2026-118326",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-118326",
+   "date": "2026-12-04T23:16:50.127",
+   "summary": "Improper limitation of a pathname to a restricted directory in attendance photo upload workflow in ZKTeco BioTime Pro versions before 2.0.2 allows remote attackers to execute arbitrary code as NT AUTHORITY\\SYSTEM via path traversal to overwrite arbitrary executables or configuration files",
    "kind": "vuln",
    "tags": [
     "NVD",
@@ -102,11 +102,399 @@
    "source_name": "NVD high severity"
   },
   {
-   "title": "CVE-2026-64885 (CVSS 7.6)",
-   "cve": "CVE-2026-64885",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-64885",
-   "date": "2026-12-04T20:19:42.377",
-   "summary": "Missing authorization in the log tail REST endpoint (TailLogResource, GET /api/v1/logs/{fileName}/_tail) in dotCMS versions before 26.10.20-01 (25.07.10 LTS before v21) allows any authenticated back-end user, without the CMS Administrator role or access to the Maintenance tool, to stream server log ",
+   "title": "CVE-2026-118325 (CVSS 9.3)",
+   "cve": "CVE-2026-118325",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-118325",
+   "date": "2026-12-04T23:16:49.997",
+   "summary": "Hard-coded cryptographic key and initialization vector in password reset token validation in ZKTeco BioTime Pro versions before 2.0.2 allows attackers to obtain BioTime Pro administrative access via reading sensitive constants within an executable followed by authentication bypass",
+   "kind": "vuln",
+   "tags": [
+    "NVD",
+    "CVSS 9.3"
+   ],
+   "source": "nvd",
+   "source_name": "NVD high severity"
+  },
+  {
+   "title": "CVE-2026-118324 (CVSS 8.7)",
+   "cve": "CVE-2026-118324",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-118324",
+   "date": "2026-12-04T23:16:49.873",
+   "summary": "Generation of predictable numbers or identifiers in Django secret key generation in ZKTeco BioTime versions before 2.0.2 allows remote attackers to gain BioTime Pro administrative access via session credential falsification through forging",
+   "kind": "vuln",
+   "tags": [
+    "NVD",
+    "CVSS 8.7"
+   ],
+   "source": "nvd",
+   "source_name": "NVD high severity"
+  },
+  {
+   "title": "CVE-2026-118323 (CVSS 9.3)",
+   "cve": "CVE-2026-118323",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-118323",
+   "date": "2026-12-04T23:16:49.740",
+   "summary": "Improper neutralization of special elements used in an OS command in language-management endpoint in ZKTeco BioTime Pro versions before 2.0.2 allows remote unauthenticated attackers to execute arbitrary code via OS command injection",
+   "kind": "vuln",
+   "tags": [
+    "NVD",
+    "CVSS 9.3"
+   ],
+   "source": "nvd",
+   "source_name": "NVD high severity"
+  },
+  {
+   "title": "CVE-2026-108367 (CVSS 8.5)",
+   "cve": "CVE-2026-108367",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-108367",
+   "date": "2026-12-04T23:16:47.583",
+   "summary": "Potential local privilege escalation vulnerabilities have been identified in the Fortemedia APO Control Service included in Realtek Audio Driver packages for some HP PC products.",
+   "kind": "vuln",
+   "tags": [
+    "NVD",
+    "CVSS 8.5"
+   ],
+   "source": "nvd",
+   "source_name": "NVD high severity"
+  },
+  {
+   "title": "CVE-2026-145372 (CVSS 7.7)",
+   "cve": "CVE-2026-145372",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145372",
+   "date": "2026-12-04T22:18:19.377",
+   "summary": "Istio is an open platform to connect, manage, and secure microservices. From 1.30.0 until 1.30.9, 1.31.5, and 1.32.1, when Kubernetes Gateway API support is disabled (PILOT_ENABLE_GATEWAY_API=false), istiod calls methods on an uninitialized Gateway API controller without a nil check, causing a nil p",
+   "kind": "vuln",
+   "tags": [
+    "NVD",
+    "CVSS 7.7"
+   ],
+   "source": "nvd",
+   "source_name": "NVD high severity"
+  },
+  {
+   "title": "CVE-2026-145371 (CVSS 7.7)",
+   "cve": "CVE-2026-145371",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145371",
+   "date": "2026-12-04T22:18:19.133",
+   "summary": "Istio is an open platform to connect, manage, and secure microservices. From 1.30.0 until 1.30.9, 1.31.5, and 1.32.1, in ambient mode, a DNS or DNS_ROUND_ROBIN ServiceEntry attached to a waypoint can resolve to no endpoints. buildCluster then returns nil for the resulting STRICT_DNS or LOGICAL_DNS c",
+   "kind": "vuln",
+   "tags": [
+    "NVD",
+    "CVSS 7.7"
+   ],
+   "source": "nvd",
+   "source_name": "NVD high severity"
+  },
+  {
+   "title": "CVE-2026-145370 (CVSS 7.7)",
+   "cve": "CVE-2026-145370",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145370",
+   "date": "2026-12-04T22:18:18.927",
+   "summary": "Istio is an open platform to connect, manage, and secure microservices. Prior to 1.30.9, 1.31.5, and 1.32.1, getRemoteContentWithRetry in pilot/pkg/model/jwks_resolver.go used unbounded io.ReadAll before HTTP status or JWKS validation for remote JWKS and OpenID discovery responses. A principal able ",
+   "kind": "vuln",
+   "tags": [
+    "NVD",
+    "CVSS 7.7"
+   ],
+   "source": "nvd",
+   "source_name": "NVD high severity"
+  },
+  {
+   "title": "CVE-2026-145368 (CVSS 7.7)",
+   "cve": "CVE-2026-145368",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145368",
+   "date": "2026-12-04T22:18:18.550",
+   "summary": "Istio is an open platform to connect, manage, and secure microservices. From 1.30.0 until 1.30.9, 1.31.5, and 1.32.1, an xDS NACK with error_detail for a resource type that the stream never subscribed to causes Proxy.UpdateWatchedResource to invoke its update closure with a nil WatchedResource. The ",
+   "kind": "vuln",
+   "tags": [
+    "NVD",
+    "CVSS 7.7"
+   ],
+   "source": "nvd",
+   "source_name": "NVD high severity"
+  },
+  {
+   "title": "CVE-2026-145367 (CVSS 7.7)",
+   "cve": "CVE-2026-145367",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145367",
+   "date": "2026-12-04T22:18:18.373",
+   "summary": "Istio is an open platform to connect, manage, and secure microservices. From 1.30.0 until 1.30.9, 1.31.5, and 1.32.1, in ambient mode, a DNS or DNS_ROUND_ROBIN ServiceEntry attached to a waypoint can resolve to no endpoints. buildCluster then returns nil for the resulting STRICT_DNS or LOGICAL_DNS c",
+   "kind": "vuln",
+   "tags": [
+    "NVD",
+    "CVSS 7.7"
+   ],
+   "source": "nvd",
+   "source_name": "NVD high severity"
+  },
+  {
+   "title": "CVE-2026-145366 (CVSS 8.2)",
+   "cve": "CVE-2026-145366",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145366",
+   "date": "2026-12-04T22:18:18.193",
+   "summary": "Istio is an open platform to connect, manage, and secure microservices. From 1.30.0 until 1.30.9, 1.31.5, and 1.32.1, ExtractIDsFromSAN in security/pkg/pki/util/san.go matched GeneralName tag number 6 without checking the ASN.1 class or constructed bit and treated unmapped tags as DNS identities. Wi",
+   "kind": "vuln",
+   "tags": [
+    "NVD",
+    "CVSS 8.2"
+   ],
+   "source": "nvd",
+   "source_name": "NVD high severity"
+  },
+  {
+   "title": "CVE-2026-145364 (CVSS 8.2)",
+   "cve": "CVE-2026-145364",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145364",
+   "date": "2026-12-04T22:18:17.807",
+   "summary": "Istio is an open platform to connect, manage, and secure microservices. From 1.30.0 until 1.30.8 and 1.31.4, an operator-precedence error in convertPeerAuthentication() in pilot/pkg/serviceregistry/ambient/authorization.go omitted the workload-policy-unset guard from the mesh-level STRICT check. Whe",
+   "kind": "vuln",
+   "tags": [
+    "NVD",
+    "CVSS 8.2"
+   ],
+   "source": "nvd",
+   "source_name": "NVD high severity"
+  },
+  {
+   "title": "CVE-2026-145360 (CVSS 7.4)",
+   "cve": "CVE-2026-145360",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145360",
+   "date": "2026-12-04T22:18:17.273",
+   "summary": "bb-browser 0.12.0 through 0.14.2 contains a missing authentication vulnerability that allows remote attackers to invoke browser commands by reaching the Pinix hub when Hub mode registers the 'browser' clip with tokenProtected false. Attackers can invoke eval, cookies, stream.start, or open with file",
+   "kind": "vuln",
+   "tags": [
+    "NVD",
+    "CVSS 7.4"
+   ],
+   "source": "nvd",
+   "source_name": "NVD high severity"
+  },
+  {
+   "title": "CVE-2026-145359 (CVSS 8.1)",
+   "cve": "CVE-2026-145359",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145359",
+   "date": "2026-12-04T22:18:17.097",
+   "summary": "MCPJungle 0.1.11 through 0.4.7 contains a missing authentication vulnerability in the POST /init endpoint that allows unauthenticated attackers to initialize uninitialized enterprise-mode servers. Attackers can obtain the admin access token or switch to development mode to disable authentication, th",
+   "kind": "vuln",
+   "tags": [
+    "NVD",
+    "CVSS 8.1"
+   ],
+   "source": "nvd",
+   "source_name": "NVD high severity"
+  },
+  {
+   "title": "CVE-2026-145355 (CVSS 7.1)",
+   "cve": "CVE-2026-145355",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145355",
+   "date": "2026-12-04T22:18:16.297",
+   "summary": "Turso AgentFS 0.4.0 through 0.6.4 contains a path traversal vulnerability that allows NFS clients to escape the overlay base directory by supplying absolute or '../' filenames in LOOKUP requests. Attackers reaching the unauthenticated NFS listener can read and enumerate host files, including the Age",
+   "kind": "vuln",
+   "tags": [
+    "NVD",
+    "CVSS 7.1"
+   ],
+   "source": "nvd",
+   "source_name": "NVD high severity"
+  },
+  {
+   "title": "CVE-2026-135760 (CVSS 8.6)",
+   "cve": "CVE-2026-135760",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-135760",
+   "date": "2026-12-04T22:18:12.443",
+   "summary": "External control of a file path in Revenera FlexNet Publisher lmadmin versions 11.19.10 and prior allows a remote authenticated administrator to inject a Log4j FileAppender path through the system configuration endpoint. When the service restarts, it creates an arbitrary file, such as an executable ",
+   "kind": "vuln",
+   "tags": [
+    "NVD",
+    "CVSS 8.6"
+   ],
+   "source": "nvd",
+   "source_name": "NVD high severity"
+  },
+  {
+   "title": "CVE-2026-135759 (CVSS 7.0)",
+   "cve": "CVE-2026-135759",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-135759",
+   "date": "2026-12-04T22:18:12.323",
+   "summary": "A directory traversal vulnerability in the importLicense function of Revenera FlexNet Publisher lmadmin versions 11.19.10 and prior allows a remote authenticated administrator to write arbitrary files outside the intended directory through a crafted VENDOR line in an imported license file. This vuln",
+   "kind": "vuln",
+   "tags": [
+    "NVD",
+    "CVSS 7.0"
+   ],
+   "source": "nvd",
+   "source_name": "NVD high severity"
+  },
+  {
+   "title": "G.SKILL website hacked to distribute malware in software downloads",
+   "url": "https://www.bleepingcomputer.com/news/security/gskill-website-hacked-to-distribute-malware-in-software-downloads/",
+   "date": "2026-12-04T21:56:42+00:00",
+   "summary": "The official website of computer accessory manufacturer G.SKILL has been hacked, and threat actors have modified software download links to distribute malware that acts as a backdoor on Windows devices. [...]",
+   "kind": "news",
+   "tags": [],
+   "source": "bleeping",
+   "source_name": "BleepingComputer"
+  },
+  {
+   "title": "CVE-2026-145240 (CVSS 7.4)",
+   "cve": "CVE-2026-145240",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145240",
+   "date": "2026-12-04T21:17:57.930",
+   "summary": "Istio is an open platform to connect, manage, and secure microservices. From 1.30.0 until 1.30.8 and 1.31.4, sidecar TPROXY mode placed the RELATED,ESTABLISHED conntrack fast path in ISTIO_INBOUND before redirection to Envoy port 15006. Reusing the same source IP and port for a new connection to the",
+   "kind": "vuln",
+   "tags": [
+    "NVD",
+    "CVSS 7.4"
+   ],
+   "source": "nvd",
+   "source_name": "NVD high severity"
+  },
+  {
+   "title": "CVE-2026-145238 (CVSS 7.7)",
+   "cve": "CVE-2026-145238",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145238",
+   "date": "2026-12-04T21:17:57.373",
+   "summary": "Istio is an open platform to connect, manage, and secure microservices. From 1.30.0 until 1.30.8 and 1.31.4, parseAndValidateDebugRequest in pilot/pkg/xds/debuggen.go ignored errors from url.Parse for an istio.io/debug XDS resource name and dereferenced a nil URL. A malformed name such as %zz sent o",
+   "kind": "vuln",
+   "tags": [
+    "NVD",
+    "CVSS 7.7"
+   ],
+   "source": "nvd",
+   "source_name": "NVD high severity"
+  },
+  {
+   "title": "CVE-2026-144886 (CVSS 7.3)",
+   "cve": "CVE-2026-144886",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-144886",
+   "date": "2026-12-04T21:17:56.707",
+   "summary": "A security flaw has been discovered in Kinkando Dormitory-Management-System fec1a4d56880483124294772e42369cb319ae99b/4a1e43cc62ec46d92e1380ce2d3baed1a4a24955. This affects the function checkValid of the file validate/register.php of the component Registration. The manipulation of the argument Userna",
+   "kind": "vuln",
+   "tags": [
+    "NVD",
+    "CVSS 7.3"
+   ],
+   "source": "nvd",
+   "source_name": "NVD high severity"
+  },
+  {
+   "title": "CVE-2026-144885 (CVSS 7.3)",
+   "cve": "CVE-2026-144885",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-144885",
+   "date": "2026-12-04T21:17:56.430",
+   "summary": "A vulnerability was identified in SourceCodester Secured E-Voting System 1.0. The impacted element is an unknown function of the file voter_signup.php of the component Voter Registration. The manipulation of the argument user_image leads to unrestricted upload. The attack is possible to be carried o",
+   "kind": "vuln",
+   "tags": [
+    "NVD",
+    "CVSS 7.3"
+   ],
+   "source": "nvd",
+   "source_name": "NVD high severity"
+  },
+  {
+   "title": "CVE-2026-144884 (CVSS 10.0)",
+   "cve": "CVE-2026-144884",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-144884",
+   "date": "2026-12-04T21:17:56.150",
+   "summary": "A vulnerability was determined in D-Link DIR-505 1.10B02. The affected element is the function get_input_entries of the file webfile_cgi.cgi of the component Web UI. Executing a manipulation can lead to stack-based buffer overflow. The attack can be executed remotely. The exploit has been publicly d",
+   "kind": "vuln",
+   "tags": [
+    "NVD",
+    "CVSS 10.0"
+   ],
+   "source": "nvd",
+   "source_name": "NVD high severity"
+  },
+  {
+   "title": "CVE-2026-144420 (CVSS 7.7)",
+   "cve": "CVE-2026-144420",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-144420",
+   "date": "2026-12-04T21:17:55.333",
+   "summary": "Istio is an open platform to connect, manage, and secure microservices. From 1.29.0 until 1.29.9, 1.30.6, and 1.31.2, in ambient mode, RegisterEdsShim uses krt.FetchOne on the ServicesByAddress index to resolve an IP-addressed waypoint owner. A tenant-controlled ServiceEntry.spec.addresses value equ",
+   "kind": "vuln",
+   "tags": [
+    "NVD",
+    "CVSS 7.7"
+   ],
+   "source": "nvd",
+   "source_name": "NVD high severity"
+  },
+  {
+   "title": "CVE-2026-144419 (CVSS 7.4)",
+   "cve": "CVE-2026-144419",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-144419",
+   "date": "2026-12-04T21:17:55.137",
+   "summary": "Istio is an open platform to connect, manage, and secure microservices. From 1.29.0 until 1.29.9, 1.30.6, and 1.31.2, AuthorizationPolicy rules using methods in DENY policies or notMethods in ALLOW policies compile to a case-sensitive :method matcher. An HTTP/2 request can change only the method cas",
+   "kind": "vuln",
+   "tags": [
+    "NVD",
+    "CVSS 7.4"
+   ],
+   "source": "nvd",
+   "source_name": "NVD high severity"
+  },
+  {
+   "title": "CVE-2026-132116 (CVSS 8.5)",
+   "cve": "CVE-2026-132116",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-132116",
+   "date": "2026-12-04T21:17:53.493",
+   "summary": "SQL injection in the Integrity Checker conflict-fix logic (POST /api/integrity/_fixconflictsfromremote and the role, content type, folder and site integrity checkers) in dotCMS Enterprise versions before 26.11.17-01 allows a caller holding either an administrator API token or a configured push publi",
+   "kind": "vuln",
+   "tags": [
+    "NVD",
+    "CVSS 8.5"
+   ],
+   "source": "nvd",
+   "source_name": "NVD high severity"
+  },
+  {
+   "title": "CVE-2026-132115 (CVSS 8.6)",
+   "cve": "CVE-2026-132115",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-132115",
+   "date": "2026-12-04T21:17:53.370",
+   "summary": "Missing authorization in legacy DWR role management methods (RoleAjax: addNewRole, updateRole, deleteRole, lockRole, unlockRole and addNewLayout) in dotCMS versions before 26.11.17-01 allows any authenticated back-end user with access to the Users portlet, without being an administrator, to create, ",
+   "kind": "vuln",
+   "tags": [
+    "NVD",
+    "CVSS 8.6"
+   ],
+   "source": "nvd",
+   "source_name": "NVD high severity"
+  },
+  {
+   "title": "CVE-2026-132111 (CVSS 7.7)",
+   "cve": "CVE-2026-132111",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-132111",
+   "date": "2026-12-04T21:17:52.883",
+   "summary": "Improper authentication in the legacy login path (LoginFactory.doLogin) in dotCMS versions before 26.11.11-01 allows any authenticated user, including a front-end user, to sign in as another account, including a CMS Administrator, with any password on installations configured with the LDAP pre-authe",
+   "kind": "vuln",
+   "tags": [
+    "NVD",
+    "CVSS 7.7"
+   ],
+   "source": "nvd",
+   "source_name": "NVD high severity"
+  },
+  {
+   "title": "CVE-2026-132110 (CVSS 7.1)",
+   "cve": "CVE-2026-132110",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-132110",
+   "date": "2026-12-04T21:17:52.763",
+   "summary": "Improper authorization in the Scripting Developer check of the restricted Velocity view tools ($dotsecrets, $sql, $xslttool and the SQL method of $macro) in dotCMS versions before 26.11.10-02 allows any authenticated back-end user who can author Velocity code (templates, containers, widgets or files",
+   "kind": "vuln",
+   "tags": [
+    "NVD",
+    "CVSS 7.1"
+   ],
+   "source": "nvd",
+   "source_name": "NVD high severity"
+  },
+  {
+   "title": "CVE-2026-132109 (CVSS 7.6)",
+   "cve": "CVE-2026-132109",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-132109",
+   "date": "2026-12-04T21:17:52.643",
+   "summary": "Incorrect authorization in the binary exporter servlet (BinaryExporterServlet, /contentAsset) and in legacy content editing code (the ContentletAjax DWR methods cancelContentEdit and saveContent, and ViewContentletAction) in dotCMS versions before 26.11.10-02 allows an authenticated back-end user wh",
    "kind": "vuln",
    "tags": [
     "NVD",
@@ -116,151 +504,11 @@
    "source_name": "NVD high severity"
   },
   {
-   "title": "CVE-2026-64884 (CVSS 9.4)",
-   "cve": "CVE-2026-64884",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-64884",
-   "date": "2026-12-04T20:19:42.260",
-   "summary": "An incomplete restricted-class check in the Velocity template sandbox (SecureIntrospectorImpl) in dotCMS versions before 26.09.23-01 (25.07.10 LTS before v21) allows an authenticated back-end user who can run Velocity scripts, without administrator rights, to call methods on file-system, I/O stream ",
-   "kind": "vuln",
-   "tags": [
-    "NVD",
-    "CVSS 9.4"
-   ],
-   "source": "nvd",
-   "source_name": "NVD high severity"
-  },
-  {
-   "title": "CVE-2026-64883 (CVSS 9.4)",
-   "cve": "CVE-2026-64883",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-64883",
-   "date": "2026-12-04T20:19:42.147",
-   "summary": "Path traversal in the WebDAV interface (DotWebdavHelper and the WebDAV temporary-file COPY and MOVE handling) in dotCMS versions before 26.10.19-01 (25.07.10 LTS before v21) allows any authenticated user, including a front-end-only account, to read and write files outside the WebDAV temporary direct",
-   "kind": "vuln",
-   "tags": [
-    "NVD",
-    "CVSS 9.4"
-   ],
-   "source": "nvd",
-   "source_name": "NVD high severity"
-  },
-  {
-   "title": "CVE-2026-145314 (CVSS 7.2)",
-   "cve": "CVE-2026-145314",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145314",
-   "date": "2026-12-04T20:19:40.307",
-   "summary": "A heap out-of-bounds write exists in the MPEG-1/2 video decoder (libavcodec/mpeg12dec.c) in FFmpeg before 6.1.7, 7.1.6, 8.0.4, 8.1.4, 9.0.3, and 9.1. When slice threading is enabled (the ffmpeg command-line default on multi-core hosts), a slice-decoding job queued while the decoder parses a codec's ",
-   "kind": "vuln",
-   "tags": [
-    "NVD",
-    "CVSS 7.2"
-   ],
-   "source": "nvd",
-   "source_name": "NVD high severity"
-  },
-  {
-   "title": "CVE-2026-145259 (CVSS 8.1)",
-   "cve": "CVE-2026-145259",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145259",
-   "date": "2026-12-04T20:19:31.497",
-   "summary": "RayLabsHQ gitea-mirror before 3.57.0 contains a missing authorization vulnerability in /api/auth/sso/register that allows any authenticated user to register a domain-verified OIDC provider for another user's email domain. Attackers operating that OIDC provider can assert a victim's email to take ove",
-   "kind": "vuln",
-   "tags": [
-    "NVD",
-    "CVSS 8.1"
-   ],
-   "source": "nvd",
-   "source_name": "NVD high severity"
-  },
-  {
-   "title": "CVE-2026-144817 (CVSS 7.5)",
-   "cve": "CVE-2026-144817",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-144817",
-   "date": "2026-12-04T20:19:22.023",
-   "summary": "A vulnerability was found in EZVIZ CS-C2C and CS-C6c 5.3. Affected by this vulnerability is an unknown functionality of the component RTSP Service. The manipulation results in resource consumption. The attack may be performed from remote. The exploit has been made public and could be used. The vendo",
-   "kind": "vuln",
-   "tags": [
-    "NVD",
-    "CVSS 7.5"
-   ],
-   "source": "nvd",
-   "source_name": "NVD high severity"
-  },
-  {
-   "title": "CVE-2026-144815 (CVSS 7.5)",
-   "cve": "CVE-2026-144815",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-144815",
-   "date": "2026-12-04T20:19:21.460",
-   "summary": "A flaw has been found in EZVIZ CS-C2C and CS-C6c 5.3. This impacts an unknown function of the component RTSP Service. Executing a manipulation can lead to resource consumption. The attack can be executed remotely. The exploit has been published and may be used. The vendor was contacted early about t",
-   "kind": "vuln",
-   "tags": [
-    "NVD",
-    "CVSS 7.5"
-   ],
-   "source": "nvd",
-   "source_name": "NVD high severity"
-  },
-  {
-   "title": "CVE-2026-144813 (CVSS 7.5)",
-   "cve": "CVE-2026-144813",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-144813",
-   "date": "2026-12-04T20:19:20.913",
-   "summary": "A flaw has been found in Shenzhen Xiaopai Technology LC2310-CSD53 1.00.18. This affects an unknown part of the component RTSP Service. Executing a manipulation can lead to denial of service. The attack may be performed from remote. The exploit has been published and may be used. The vendor was conta",
-   "kind": "vuln",
-   "tags": [
-    "NVD",
-    "CVSS 7.5"
-   ],
-   "source": "nvd",
-   "source_name": "NVD high severity"
-  },
-  {
-   "title": "CVE-2026-120105 (CVSS 8.7)",
-   "cve": "CVE-2026-120105",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-120105",
-   "date": "2026-12-04T20:19:16.953",
-   "summary": "Improper neutralization of special characters in the content search query builder (ESContentletAPIImpl permission filtering) in dotCMS through 26.10.29-01 allows a caller to craft a Lucene query that turns the permission clause dotCMS appends to every non-administrator search into an optional clause",
-   "kind": "vuln",
-   "tags": [
-    "NVD",
-    "CVSS 8.7"
-   ],
-   "source": "nvd",
-   "source_name": "NVD high severity"
-  },
-  {
-   "title": "CVE-2026-120104 (CVSS 8.7)",
-   "cve": "CVE-2026-120104",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-120104",
-   "date": "2026-12-04T20:19:16.823",
-   "summary": "Improper authorization in the deprecated content relationships REST endpoint (/api/v1/contentrelationships) in dotCMS through 26.10.28-02 allows any caller who can read a contentlet to retrieve the full field values of every contentlet related to it, including related content the caller has no READ ",
-   "kind": "vuln",
-   "tags": [
-    "NVD",
-    "CVSS 8.7"
-   ],
-   "source": "nvd",
-   "source_name": "NVD high severity"
-  },
-  {
-   "title": "CVE-2026-120103 (CVSS 8.7)",
-   "cve": "CVE-2026-120103",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-120103",
-   "date": "2026-12-04T20:19:16.670",
-   "summary": "Improper authorization in the Logout As REST endpoint (/api/v1/users/logoutas), combined with insufficient restrictions on the session attributes that Velocity code can write, in dotCMS versions before 26.10.28-02 allows an authenticated backend user who can author Velocity that renders in their own",
-   "kind": "vuln",
-   "tags": [
-    "NVD",
-    "CVSS 8.7"
-   ],
-   "source": "nvd",
-   "source_name": "NVD high severity"
-  },
-  {
-   "title": "CVE-2026-120102 (CVSS 7.1)",
-   "cve": "CVE-2026-120102",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-120102",
-   "date": "2026-12-04T20:19:16.543",
-   "summary": "Improper path restriction in the module loader of the server-side JavaScript engine (/api/js) in dotCMS 24.03.01 through 26.10.26-02 allows an authenticated backend user who can author server-side JavaScript, either with the Scripting Developer role or with permission to publish script files under a",
+   "title": "CVE-2026-132101 (CVSS 7.1)",
+   "cve": "CVE-2026-132101",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-132101",
+   "date": "2026-12-04T21:17:52.040",
+   "summary": "Missing authorization in content creation (ESContentletAPIImpl.checkPermission) and in the Variants REST API (/api/v1/variants) in dotCMS versions before 26.11.17-01 allows a back-end user who holds WRITE permission on a content type to create content, including file assets, on any site or folder of",
    "kind": "vuln",
    "tags": [
     "NVD",
@@ -270,39 +518,11 @@
    "source_name": "NVD high severity"
   },
   {
-   "title": "CVE-2026-120101 (CVSS 7.2)",
-   "cve": "CVE-2026-120101",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-120101",
-   "date": "2026-12-04T20:19:16.427",
-   "summary": "Missing authorization in the legacy portlet action layer in dotCMS versions before 26.10.29-01 allows an authenticated backend user who has access to any single tool to run the actions of legacy administrative screens they have not been granted, such as scheduled jobs, languages, maintenance, sites,",
-   "kind": "vuln",
-   "tags": [
-    "NVD",
-    "CVSS 7.2"
-   ],
-   "source": "nvd",
-   "source_name": "NVD high severity"
-  },
-  {
-   "title": "CVE-2026-120100 (CVSS 7.2)",
-   "cve": "CVE-2026-120100",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-120100",
-   "date": "2026-12-04T20:19:16.310",
-   "summary": "Improper authorization in the Site Search AJAX action in dotCMS versions before 26.10.29-01 allows an authenticated backend user who has access only to the Site Search tool, and not to the Maintenance tool, to run content index management commands, including creating, deleting, clearing, closing and",
-   "kind": "vuln",
-   "tags": [
-    "NVD",
-    "CVSS 7.2"
-   ],
-   "source": "nvd",
-   "source_name": "NVD high severity"
-  },
-  {
-   "title": "CVE-2026-120099 (CVSS 8.7)",
-   "cve": "CVE-2026-120099",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-120099",
-   "date": "2026-12-04T20:19:16.193",
-   "summary": "Improper authorization in the Rules engine in dotCMS versions before 26.10.29-01 allows an authenticated backend user who can author rules on a site or page to add rule actions that set the session or request attributes dotCMS uses to identify the signed-in user, so that requests to the site, includ",
+   "title": "CVE-2026-132098 (CVSS 8.7)",
+   "cve": "CVE-2026-132098",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-132098",
+   "date": "2026-12-04T21:17:51.800",
+   "summary": "Deserialization of untrusted data in the XStream reader used for push publishing bundles (XStreamHandler) in dotCMS versions before 26.11.06-03 allows a back-end user who can upload bundles (Publishing Queue access), or a sender holding a push publishing endpoint credential, to have the server rebui",
    "kind": "vuln",
    "tags": [
     "NVD",
@@ -312,67 +532,53 @@
    "source_name": "NVD high severity"
   },
   {
-   "title": "CVE-2026-120098 (CVSS 8.6)",
-   "cve": "CVE-2026-120098",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-120098",
-   "date": "2026-12-04T20:19:16.077",
-   "summary": "Improper authorization in the Login As feature (/api/v1/users/loginas) in dotCMS versions before 26.10.28-03 allows an authenticated backend user who holds the Login As role, but is not an administrator, to impersonate an Administrator or CMS Administrator account and gain full administrative access",
+   "title": "CVE-2026-130019 (CVSS 8.7)",
+   "cve": "CVE-2026-130019",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-130019",
+   "date": "2026-12-04T21:17:51.130",
+   "summary": "When a table is loaded or committed, Polaris read the table metadata file from the table's own storage and used the location and the write.data.path / write.metadata.path values it contained, without comparing them to the locations recorded for the table in Polaris. A commit then persisted these val",
    "kind": "vuln",
    "tags": [
     "NVD",
-    "CVSS 8.6"
+    "CVSS 8.7"
    ],
    "source": "nvd",
    "source_name": "NVD high severity"
   },
   {
-   "title": "CVE-2026-120097 (CVSS 8.3)",
-   "cve": "CVE-2026-120097",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-120097",
-   "date": "2026-12-04T20:19:15.960",
-   "summary": "Insufficient restrictions on Velocity view tools during content field rendering in dotCMS versions through 26.10.29-01 allow an authenticated backend user who can create and publish content to place Velocity in a content field that, whenever the content is rendered for any visitor (including anonymo",
+   "title": "CVE-2026-129974 (CVSS 7.7)",
+   "cve": "CVE-2026-129974",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-129974",
+   "date": "2026-12-04T21:17:49.763",
+   "summary": "When a table was renamed into a different namespace, Polaris did not validate the table's stored locations against the destination namespace, as it does when a table is created: neither the catalog's allowed locations, nor the namespace boundary (unless ALLOW_UNSTRUCTURED_TABLE_LOCATION is enabled),",
    "kind": "vuln",
    "tags": [
     "NVD",
-    "CVSS 8.3"
+    "CVSS 7.7"
    ],
    "source": "nvd",
    "source_name": "NVD high severity"
   },
   {
-   "title": "CVE-2026-120094 (CVSS 8.6)",
-   "cve": "CVE-2026-120094",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-120094",
-   "date": "2026-12-04T20:19:15.610",
-   "summary": "Improper authorization in the dotAI embeddings endpoint (POST /api/v1/ai/embeddings) in dotCMS before 26.10.23-02 allows any authenticated backend user, without administrator or Scripting Developer rights, to submit a Velocity template that the server evaluates as the system user with the full set o",
+   "title": "CVE-2026-126114 (CVSS 8.2)",
+   "cve": "CVE-2026-126114",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-126114",
+   "date": "2026-12-04T21:17:48.760",
+   "summary": "Use of a shared cache containing sensitive information in the content REST API in dotCMS through 26.11.03-01 allows later readers of a contentlet to receive the related content that an earlier, more privileged user loaded for it. When a user read content with related content included (GET /api/v1/co",
    "kind": "vuln",
    "tags": [
     "NVD",
-    "CVSS 8.6"
+    "CVSS 8.2"
    ],
    "source": "nvd",
    "source_name": "NVD high severity"
   },
   {
-   "title": "CVE-2026-120093 (CVSS 8.6)",
-   "cve": "CVE-2026-120093",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-120093",
-   "date": "2026-12-04T20:19:15.487",
-   "summary": "Improper privilege management in the Velocity viewtools $cmsuser, $contents, $categories and $config in dotCMS before 26.10.28-02 allows a backend user with the Scripting Developer role (for example through /api/vtl/dynamic), or any user allowed to author Velocity code that the server renders, to lo",
-   "kind": "vuln",
-   "tags": [
-    "NVD",
-    "CVSS 8.6"
-   ],
-   "source": "nvd",
-   "source_name": "NVD high severity"
-  },
-  {
-   "title": "CVE-2026-120088 (CVSS 7.1)",
-   "cve": "CVE-2026-120088",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-120088",
-   "date": "2026-12-04T20:19:15.090",
-   "summary": "Missing authorization in the Roles & Tools DWR methods RoleAjax.saveRolePermission, saveRoleLayouts, updateLayout and deleteLayout in dotCMS before 26.10.29-01 allows a backend user who is not a CMS Administrator but has access to the Roles & Tools portlet to change the permissions any role holds on",
+   "title": "CVE-2026-126113 (CVSS 7.1)",
+   "cve": "CVE-2026-126113",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-126113",
+   "date": "2026-12-04T21:17:48.640",
+   "summary": "Improper privilege management in the Job Scheduler in dotCMS allows a back-end user who can save scheduled jobs to schedule the built-in content import job, which then imported the user's CSV file as the system user. The user can create and publish content in content types and sites they have no per",
    "kind": "vuln",
    "tags": [
     "NVD",
@@ -382,81 +588,25 @@
    "source_name": "NVD high severity"
   },
   {
-   "title": "CVE-2026-11705 (CVSS 8.8)",
-   "cve": "CVE-2026-11705",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-11705",
-   "date": "2026-12-04T20:19:14.870",
-   "summary": "On affected platforms running Arista EOS with Streaming Telemetry Agent (TerminAttr) configured to run as TerminAttrRW, system data may be modified via a crafted set of packets.",
+   "title": "CVE-2026-126111 (CVSS 9.0)",
+   "cve": "CVE-2026-126111",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-126111",
+   "date": "2026-12-04T21:17:48.510",
+   "summary": "Missing secure processing in the XSLT transformer of the Velocity $xslttool view tool in dotCMS allows a back-end user who can author Velocity code that is allowed to call the tool (the Scripting Developer role, with scripting enabled through ENABLE_SCRIPTING) to call Java methods from an XSLT style",
    "kind": "vuln",
    "tags": [
     "NVD",
-    "CVSS 8.8"
+    "CVSS 9.0"
    ],
    "source": "nvd",
    "source_name": "NVD high severity"
   },
   {
-   "title": "CVE-2026-116974 (CVSS 8.3)",
-   "cve": "CVE-2026-116974",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-116974",
-   "date": "2026-12-04T20:19:14.447",
-   "summary": "The GraphQL response cache for /api/v1/graphql in dotCMS before 26.10.23-02 (25.07.10 LTS before v23) stored responses under a key built only from the request body or a client-supplied cache key, without the caller's identity or request context, and looked entries up before authentication. An unauth",
-   "kind": "vuln",
-   "tags": [
-    "NVD",
-    "CVSS 8.3"
-   ],
-   "source": "nvd",
-   "source_name": "NVD high severity"
-  },
-  {
-   "title": "CVE-2026-116973 (CVSS 8.7)",
-   "cve": "CVE-2026-116973",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-116973",
-   "date": "2026-12-04T20:19:14.333",
-   "summary": "Improper authorization in the push-publishing bundle upload endpoints (POST /api/bundle, POST /api/bundle/sync and the legacy Publishing Queue upload) and in the receiver's plugin deployment handler in dotCMS before 26.10.23-01 (25.07.10 LTS before v23) allows any authenticated backend user, includi",
-   "kind": "vuln",
-   "tags": [
-    "NVD",
-    "CVSS 8.7"
-   ],
-   "source": "nvd",
-   "source_name": "NVD high severity"
-  },
-  {
-   "title": "CVE-2026-116971 (CVSS 7.1)",
-   "cve": "CVE-2026-116971",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-116971",
-   "date": "2026-12-04T20:19:14.217",
-   "summary": "Missing authorization in the Apps configuration API (AppsAPI and the /api/v1/apps REST endpoints) in dotCMS versions before 26.10.22-01, and 25.07.10 LTS before v23, allows a non-administrator back-end user who has been given the Apps tool to create, overwrite or delete app configuration and secrets",
-   "kind": "vuln",
-   "tags": [
-    "NVD",
-    "CVSS 7.1"
-   ],
-   "source": "nvd",
-   "source_name": "NVD high severity"
-  },
-  {
-   "title": "CVE-2026-115992 (CVSS 8.7)",
-   "cve": "CVE-2026-115992",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-115992",
-   "date": "2026-12-04T20:19:14.097",
-   "summary": "Improper authorization in user role management (the UserAjax.updateUserRoles DWR method used by the Users tool, and the POST and PUT /api/v1/users REST endpoints) in dotCMS versions before 26.10.23-02, and 25.07.10 LTS before v23, allows a non-administrator back-end user who has been given the Users",
-   "kind": "vuln",
-   "tags": [
-    "NVD",
-    "CVSS 8.7"
-   ],
-   "source": "nvd",
-   "source_name": "NVD high severity"
-  },
-  {
-   "title": "CVE-2026-115991 (CVSS 9.2)",
-   "cve": "CVE-2026-115991",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-115991",
-   "date": "2026-12-04T20:19:13.980",
-   "summary": "Exposure of sensitive information in the content lock-check endpoints (PUT /api/content/canLock and GET /api/v1/content/_canlock) in dotCMS versions before 26.10.23-02, and 25.07.10 LTS before v23, allows anyone who can read a piece of content, including anonymous visitors under the default configur",
+   "title": "CVE-2026-126106 (CVSS 9.2)",
+   "cve": "CVE-2026-126106",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-126106",
+   "date": "2026-12-04T21:17:48.013",
+   "summary": "An authentication bypass in the native password check (LoginFactory.passwordMatch) in dotCMS versions before 26.11.09-01 allowed a login to succeed when the supplied password equalled the account's stored password value, for any account whose stored value was not in the current secure hash format. A",
    "kind": "vuln",
    "tags": [
     "NVD",
@@ -466,155 +616,15 @@
    "source_name": "NVD high severity"
   },
   {
-   "title": "CVE-2026-115986 (CVSS 7.2)",
-   "cve": "CVE-2026-115986",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-115986",
-   "date": "2026-12-04T20:19:13.280",
-   "summary": "Missing authorization in the folder move operation (FolderAPI.move) in dotCMS versions before 26.10.22-01, and 25.07.10 LTS before v23, allows an authenticated back-end user who has only Read permission on a folder, plus Add Children permission on another folder or site, to move that folder and ever",
-   "kind": "vuln",
-   "tags": [
-    "NVD",
-    "CVSS 7.2"
-   ],
-   "source": "nvd",
-   "source_name": "NVD high severity"
-  },
-  {
-   "title": "CVE-2026-115985 (CVSS 7.1)",
-   "cve": "CVE-2026-115985",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-115985",
-   "date": "2026-12-04T20:19:13.140",
-   "summary": "Missing authorization in several legacy DWR methods in dotCMS versions prior to 26.10.22-01, and 25.07.10 LTS prior to v23, allows any authenticated back-end user, including one with no portlets, to run maintenance and configuration operations that the REST API restricts. The most serious, CMSMainte",
+   "title": "CVE-2026-126105 (CVSS 7.1)",
+   "cve": "CVE-2026-126105",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-126105",
+   "date": "2026-12-04T21:17:47.890",
+   "summary": "Incorrect authorization in the legacy category edit action (EditCategoryAction, delete command) in dotCMS versions through 26.10.29-01, including the 25.07.10 LTS line, allows an authenticated back-end user who holds only READ permission on a category to remove that category's individual permissions",
    "kind": "vuln",
    "tags": [
     "NVD",
     "CVSS 7.1"
-   ],
-   "source": "nvd",
-   "source_name": "NVD high severity"
-  },
-  {
-   "title": "CVE-2026-115984 (CVSS 7.1)",
-   "cve": "CVE-2026-115984",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-115984",
-   "date": "2026-12-04T20:19:13.020",
-   "summary": "Missing or incorrect authorization checks in several legacy Struts actions in dotCMS allow an authenticated back-end user who holds a single portlet to perform actions that belong to other portlets: run the maintenance search and replace across content, containers, templates, field values and links ",
-   "kind": "vuln",
-   "tags": [
-    "NVD",
-    "CVSS 7.1"
-   ],
-   "source": "nvd",
-   "source_name": "NVD high severity"
-  },
-  {
-   "title": "CVE-2026-115979 (CVSS 7.4)",
-   "cve": "CVE-2026-115979",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-115979",
-   "date": "2026-12-04T20:19:12.903",
-   "summary": "Insertion of sensitive information into a log file in the push publishing receiver in dotCMS versions prior to 26.10.22-01, and 25.07.10 LTS prior to v23, causes both the expected and the presented endpoint key credential to be written to the application log at INFO level on every push publishing re",
-   "kind": "vuln",
-   "tags": [
-    "NVD",
-    "CVSS 7.4"
-   ],
-   "source": "nvd",
-   "source_name": "NVD high severity"
-  },
-  {
-   "title": "CVE-2026-115978 (CVSS 7.4)",
-   "cve": "CVE-2026-115978",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-115978",
-   "date": "2026-12-04T20:19:12.790",
-   "summary": "Insertion of sensitive information into a log file in the push publishing receiver (for example POST /api/bundlePublisher/publish) in dotCMS versions prior to 26.10.20-01, and 25.07.10 LTS prior to v23, causes the complete Authorization header of inbound push publishing requests, including a valid J",
-   "kind": "vuln",
-   "tags": [
-    "NVD",
-    "CVSS 7.4"
-   ],
-   "source": "nvd",
-   "source_name": "NVD high severity"
-  },
-  {
-   "title": "CVE-2026-115977 (CVSS 9.2)",
-   "cve": "CVE-2026-115977",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-115977",
-   "date": "2026-12-04T20:19:12.673",
-   "summary": "Improper verification of SAML responses in the bundled dotSAML plugin in dotCMS versions prior to 26.10.22-01, and 25.07.10 LTS prior to v24, allows an unauthenticated remote attacker to sign in as any user, including an administrator, on sites where SAML authentication is configured. The SAML app's",
-   "kind": "vuln",
-   "tags": [
-    "NVD",
-    "CVSS 9.2"
-   ],
-   "source": "nvd",
-   "source_name": "NVD high severity"
-  },
-  {
-   "title": "CVE-2026-115976 (CVSS 7.1)",
-   "cve": "CVE-2026-115976",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-115976",
-   "date": "2026-12-04T20:19:12.553",
-   "summary": "Improper neutralization of SQL in the container \"Sort contentlets by\" setting in dotCMS versions prior to 26.10.22-01, and 25.07.10 LTS prior to v23, allows an authenticated back-end user who can edit a container, without administrator rights, to store a value that dotCMS later inserts unvalidated i",
-   "kind": "vuln",
-   "tags": [
-    "NVD",
-    "CVSS 7.1"
-   ],
-   "source": "nvd",
-   "source_name": "NVD high severity"
-  },
-  {
-   "title": "CVE-2026-115527 (CVSS 7.1)",
-   "cve": "CVE-2026-115527",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-115527",
-   "date": "2026-12-04T20:19:12.277",
-   "summary": "Improper neutralization of SQL input in the Accessibility Checker (the POST /api/v1/achecker/_validate REST endpoint and the legacy ACheckerDWR.validate DWR method behind the content editor's accessibility check) in dotCMS versions prior to 26.10.21-01, and 25.07.10 LTS prior to v23, allows any auth",
-   "kind": "vuln",
-   "tags": [
-    "NVD",
-    "CVSS 7.1"
-   ],
-   "source": "nvd",
-   "source_name": "NVD high severity"
-  },
-  {
-   "title": "CVE-2026-115526 (CVSS 7.2)",
-   "cve": "CVE-2026-115526",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-115526",
-   "date": "2026-12-04T20:19:12.160",
-   "summary": "Missing authorization in the legacy DWR PermissionAjax methods resetAssetPermissions and saveAssetPermissions in dotCMS versions before 26.10.19-01 (25.07.10 LTS before v23) allows any authenticated back-end user, including one with no tool access, to delete all individual and inheritable permission",
-   "kind": "vuln",
-   "tags": [
-    "NVD",
-    "CVSS 7.2"
-   ],
-   "source": "nvd",
-   "source_name": "NVD high severity"
-  },
-  {
-   "title": "CVE-2026-115525 (CVSS 7.1)",
-   "cve": "CVE-2026-115525",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-115525",
-   "date": "2026-12-04T20:19:12.047",
-   "summary": "Improper authorization in the legacy bulk workflow action handler (WfTaskAjax.executeActions, used by the Workflow Tasks screen) in dotCMS versions before 26.10.22-01 (25.07.10 LTS before v23) ran bulk workflow actions as the system user instead of the requesting user, so workflow and content permis",
-   "kind": "vuln",
-   "tags": [
-    "NVD",
-    "CVSS 7.1"
-   ],
-   "source": "nvd",
-   "source_name": "NVD high severity"
-  },
-  {
-   "title": "CVE-2026-115524 (CVSS 8.6)",
-   "cve": "CVE-2026-115524",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-115524",
-   "date": "2026-12-04T20:19:11.927",
-   "summary": "Path traversal in the push-publish bundle receiver (BundlePublisherResource, /api/bundlePublisher/publish) in dotCMS versions from at least 4.1.0 up to 26.10.13-01 (25.07.10 LTS before v22) allows a sender holding valid push-publishing credentials to write files outside the bundle directory on the r",
-   "kind": "vuln",
-   "tags": [
-    "NVD",
-    "CVSS 8.6"
    ],
    "source": "nvd",
    "source_name": "NVD high severity"
@@ -940,16 +950,6 @@
    "tags": [],
    "source": "thn",
    "source_name": "The Hacker News"
-  },
-  {
-   "title": "How Attackers Are Adapting ClickFix Into Longer Attack Chains",
-   "url": "https://www.bleepingcomputer.com/news/security/how-attackers-are-adapting-clickfix-into-longer-attack-chains/",
-   "date": "2026-12-03T15:01:11+00:00",
-   "summary": "ClickFix is no longer just a script download. See how attackers use it for malvertising lures, lateral movement, and RATS, and how to break the chain. [...]",
-   "kind": "news",
-   "tags": [],
-   "source": "bleeping",
-   "source_name": "BleepingComputer"
   },
   {
    "title": "Lunex Stealer Targets European Hospitality Firms With Fake Google Translate Extension",
