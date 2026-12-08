@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T04:11:21.433182+00:00",
+ "updated": "2026-12-08T18:01:41.762317+00:00",
  "sources": [
   {
    "id": "kev",
@@ -60,67 +60,67 @@
  ],
  "items": [
   {
-   "title": "CVE-2026-146733 (CVSS 9.1)",
-   "cve": "CVE-2026-146733",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-146733",
-   "date": "2026-12-08T03:17:59.413",
-   "summary": "A vulnerability has been found in D-Link DCS-931L up to 1.13.0. This vulnerability affects the function setSystemUserModify of the component alphapd. Such manipulation of the argument AdminID leads to os command injection. It is possible to launch the attack remotely. The exploit has been disclosed ",
+   "title": "CVE-2026-93887 (CVSS 9.3)",
+   "cve": "CVE-2026-93887",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-93887",
+   "date": "2026-12-08T17:17:43.430",
+   "summary": "A heap overflow vulnerability in Fireware OS's IKEv2 EAP-MSCHAPv2 authentication process allows a remote, unauthenticated attacker to execute arbitrary code by sending specially crafted network traffic.",
    "kind": "vuln",
    "tags": [
     "NVD",
-    "CVSS 9.1"
+    "CVSS 9.3"
    ],
    "source": "nvd",
    "source_name": "NVD high severity"
   },
   {
-   "title": "CVE-2026-142372 (CVSS 9.1)",
-   "cve": "CVE-2026-142372",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-142372",
-   "date": "2026-12-08T03:17:58.710",
-   "summary": "Authentication Bypass by Primary Weakness vulnerability in team-alembic ash_authentication allows an attacker who controls an identity provider account to be signed in as another local user.\n\nAshAuthentication.Strategy.OAuth2.UserResolver.resolve/3 decides which account an OAuth2 or OIDC sign-in bel",
+   "title": "CVE-2026-85283 (CVSS 10.0)",
+   "cve": "CVE-2026-85283",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-85283",
+   "date": "2026-12-08T17:17:43.103",
+   "summary": "Enclave is a secure JavaScript sandbox designed for safe AI agent code execution. Prior to 2.15.0, sanitizeValue in libs/core/src/value-sanitizer.ts handled an array returned by sandboxed code by calling .map() on the untrusted value with a callback from the host realm. A script could return a Proxy",
    "kind": "vuln",
    "tags": [
     "NVD",
-    "CVSS 9.1"
+    "CVSS 10.0"
    ],
    "source": "nvd",
    "source_name": "NVD high severity"
   },
   {
-   "title": "CVE-2026-89132 (CVSS 7.5)",
-   "cve": "CVE-2026-89132",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-89132",
-   "date": "2026-12-08T02:18:52.717",
-   "summary": "SAP SNC does not sufficiently validate incoming requests. An unauthenticated attacker could send a specially crafted request to the affected component, triggering an error condition that causes the component to crash and become unavailable. Successful exploitation results in a high impact on availab",
+   "title": "CVE-2026-85282 (CVSS 10.0)",
+   "cve": "CVE-2026-85282",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-85282",
+   "date": "2026-12-08T17:17:42.923",
+   "summary": "Enclave is a secure JavaScript sandbox designed for safe AI agent code execution. Prior to 2.15.0, createSecureProxy in libs/core/src/double-vm/parent-vm-bootstrap.ts re-wrapped values obtained through its get trap but defined no apply trap, so the return value of a call to a wrapped function reache",
    "kind": "vuln",
    "tags": [
     "NVD",
-    "CVSS 7.5"
+    "CVSS 10.0"
    ],
    "source": "nvd",
    "source_name": "NVD high severity"
   },
   {
-   "title": "CVE-2026-89123 (CVSS 7.5)",
-   "cve": "CVE-2026-89123",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-89123",
-   "date": "2026-12-08T02:18:52.547",
-   "summary": "SAP NetWeaver Application Server for ABAP does not sufficiently validate certain input processed by an underlying cryptographic library. An unauthenticated attacker could send a specially crafted request that triggers an arithmetic error, causing the affected work process to terminate unexpectedly. ",
+   "title": "CVE-2026-77576 (CVSS 8.2)",
+   "cve": "CVE-2026-77576",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-77576",
+   "date": "2026-12-08T17:17:42.730",
+   "summary": "pygeoapi is a Python server implementation of the OGC API suite of standards. From 0.23.0 until 0.23.5, the OGRProvider in pygeoapi.provider.ogr constructs OGRLayer.SetAttributeFilter() expressions by directly interpolating unescaped user input from OGC API - Features query parameters and item ident",
    "kind": "vuln",
    "tags": [
     "NVD",
-    "CVSS 7.5"
+    "CVSS 8.2"
    ],
    "source": "nvd",
    "source_name": "NVD high severity"
   },
   {
-   "title": "CVE-2026-89109 (CVSS 8.1)",
-   "cve": "CVE-2026-89109",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-89109",
-   "date": "2026-12-08T02:18:52.370",
-   "summary": "SAP NetWeaver Application Server ABAP and ABAP Platform do not perform sufficient authorization checks within certain internal components. An attacker with low privileges and specific remote-enabled authorizations could invoke an insufficiently protected function to inject attacker-controlled conten",
+   "title": "CVE-2026-76638 (CVSS 8.1)",
+   "cve": "CVE-2026-76638",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-76638",
+   "date": "2026-12-08T17:17:42.547",
+   "summary": "Diamond Key International Omega 5000 versions prior to 10.8.2, and versions prior to 10.11.0 on later release lines, contain an OS command injection vulnerability in the api/session/fa_auth.php two-factor authentication endpoint that allows unauthenticated remote attackers to execute arbitrary comma",
    "kind": "vuln",
    "tags": [
     "NVD",
@@ -130,95 +130,25 @@
    "source_name": "NVD high severity"
   },
   {
-   "title": "CVE-2026-66769 (CVSS 7.5)",
-   "cve": "CVE-2026-66769",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-66769",
-   "date": "2026-12-08T02:18:52.200",
-   "summary": "SAP CommonCryptoLib does not properly validate specially crafted input during the handling of certain cryptographic handshake requests. An unauthenticated attacker could send such input to trigger an out-of-bounds write, causing the affected application to crash and restart. By repeating the request",
+   "title": "CVE-2026-76637 (CVSS 8.8)",
+   "cve": "CVE-2026-76637",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-76637",
+   "date": "2026-12-08T17:17:42.370",
+   "summary": "Diamond Key International Omega 5000 versions prior to 10.8.2, and versions prior to 10.10.0 on later release lines, contain an unrestricted file upload vulnerability in the api/pages/company/upload.php and api/pages/product_asset/upload.php endpoints that allows authenticated attackers to execute a",
    "kind": "vuln",
    "tags": [
     "NVD",
-    "CVSS 7.5"
+    "CVSS 8.8"
    ],
    "source": "nvd",
    "source_name": "NVD high severity"
   },
   {
-   "title": "CVE-2026-146839 (CVSS 7.3)",
-   "cve": "CVE-2026-146839",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-146839",
-   "date": "2026-12-08T02:18:51.980",
-   "summary": "coturn before 4.19.0 contains a use-after-free in the admin telnet CLI. run_cli_input() in src/apps/relay/turn_admin_server.c runs inside libtelnet's _process() loop as the TELNET_EV_DATA event handler, and on the fifth failed password attempt (and on the quit, bye, exit, q and drain commands) it ca",
-   "kind": "vuln",
-   "tags": [
-    "NVD",
-    "CVSS 7.3"
-   ],
-   "source": "nvd",
-   "source_name": "NVD high severity"
-  },
-  {
-   "title": "CVE-2026-146732 (CVSS 9.9)",
-   "cve": "CVE-2026-146732",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-146732",
-   "date": "2026-12-08T02:18:51.697",
-   "summary": "A flaw has been found in D-Link DCS-931L up to 1.13.0. This affects the function setSystemCIFS of the file alphapd of the component CIFS Handler. This manipulation of the argument CifsServerFolder causes command injection. It is possible to initiate the attack remotely. The exploit has been publishe",
-   "kind": "vuln",
-   "tags": [
-    "NVD",
-    "CVSS 9.9"
-   ],
-   "source": "nvd",
-   "source_name": "NVD high severity"
-  },
-  {
-   "title": "CVE-2026-146731 (CVSS 10.0)",
-   "cve": "CVE-2026-146731",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-146731",
-   "date": "2026-12-08T02:18:51.130",
-   "summary": "A vulnerability was detected in D-Link DCS-931L 1.12.03. Affected by this issue is the function setSystemWizard of the file alphapd of the component Web interface. The manipulation of the argument BonjourName results in os command injection. The attack may be performed from remote. The exploit is no",
-   "kind": "vuln",
-   "tags": [
-    "NVD",
-    "CVSS 10.0"
-   ],
-   "source": "nvd",
-   "source_name": "NVD high severity"
-  },
-  {
-   "title": "CVE-2026-146730 (CVSS 9.9)",
-   "cve": "CVE-2026-146730",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-146730",
-   "date": "2026-12-08T02:18:43.113",
-   "summary": "A security vulnerability has been detected in D-Link DCS-931L 1.12.03. Affected by this vulnerability is the function WEPKeyLen of the component alphapd. The manipulation of the argument TxKey leads to stack-based buffer overflow. The attack is possible to be carried out remotely. The exploit has be",
-   "kind": "vuln",
-   "tags": [
-    "NVD",
-    "CVSS 9.9"
-   ],
-   "source": "nvd",
-   "source_name": "NVD high severity"
-  },
-  {
-   "title": "CVE-2026-146729 (CVSS 9.9)",
-   "cve": "CVE-2026-146729",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-146729",
-   "date": "2026-12-08T02:18:42.660",
-   "summary": "A weakness has been identified in D-Link DCS931L and DCS932L 1.12.03/1.12.02. Affected is the function setSystemWireless of the component Wireless Configuration. Executing a manipulation of the argument APKey1 can lead to os command injection. The attack can be executed remotely. The exploit has bee",
-   "kind": "vuln",
-   "tags": [
-    "NVD",
-    "CVSS 9.9"
-   ],
-   "source": "nvd",
-   "source_name": "NVD high severity"
-  },
-  {
-   "title": "CVE-2026-146462 (CVSS 9.8)",
-   "cve": "CVE-2026-146462",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-146462",
-   "date": "2026-12-08T02:18:42.050",
-   "summary": "The Electronic Bulletin Board System developed by Excellent Infotek has a SQL Injection vulnerability. Unauthenticated remote attackers can inject arbitrary SQL commands to read, modify, and delete database contents.",
+   "title": "CVE-2026-76636 (CVSS 9.8)",
+   "cve": "CVE-2026-76636",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-76636",
+   "date": "2026-12-08T17:17:42.177",
+   "summary": "Diamond Key International Omega 5000 versions prior to 10.8.2, and versions prior to 10.11.0 on later release lines, contain an authentication bypass vulnerability in the API getConnection() function that allows unauthenticated remote attackers to perform any application action by sending requests w",
    "kind": "vuln",
    "tags": [
     "NVD",
@@ -228,39 +158,25 @@
    "source_name": "NVD high severity"
   },
   {
-   "title": "CVE-2026-135833 (CVSS 7.4)",
-   "cve": "CVE-2026-135833",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-135833",
-   "date": "2026-12-08T02:18:40.170",
-   "summary": "SAP NetWeaver Application Server ABAP (CCMS Monitoring) does not perform sufficient authorization checks in certain monitoring functions, allowing a low-privileged user to send specially crafted requests that could invoke restricted functionality. Successful exploitation could result in a low impact",
+   "title": "CVE-2026-147561 (CVSS 7.2)",
+   "cve": "CVE-2026-147561",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-147561",
+   "date": "2026-12-08T17:17:39.477",
+   "summary": "HID Global Mercury EP1502 door controller firmware through 1.24.1 contains a format string vulnerability that allows authenticated users to read and write memory via the comments parameter of ~hnotes_handler. Attackers can bypass client-side percent filtering with a crafted HTTP POST containing form",
    "kind": "vuln",
    "tags": [
     "NVD",
-    "CVSS 7.4"
+    "CVSS 7.2"
    ],
    "source": "nvd",
    "source_name": "NVD high severity"
   },
   {
-   "title": "CVE-2026-120179 (CVSS 7.5)",
-   "cve": "CVE-2026-120179",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-120179",
-   "date": "2026-12-08T02:18:39.350",
-   "summary": "SAP NetWeaver (Message Server) does not perform authentication checks for certain functionality. An unauthenticated attacker could invoke the affected functionality to retrieve sensitive information. This results in a high impact on confidentiality. There is no impact on integrity and availability.",
-   "kind": "vuln",
-   "tags": [
-    "NVD",
-    "CVSS 7.5"
-   ],
-   "source": "nvd",
-   "source_name": "NVD high severity"
-  },
-  {
-   "title": "CVE-2026-120174 (CVSS 7.5)",
-   "cve": "CVE-2026-120174",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-120174",
-   "date": "2026-12-08T02:18:38.713",
-   "summary": "The SAP Extended Passport library did not properly validate certain incoming requests. An unauthenticated attacker could send specially crafted requests to crash the affected process. Repeated exploitation could sustain a denial-of-service condition, resulting in a high impact on availability. There",
+   "title": "CVE-2026-147535 (CVSS 7.5)",
+   "cve": "CVE-2026-147535",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-147535",
+   "date": "2026-12-08T17:17:39.117",
+   "summary": "XWiki OpenID Connect is a set of extensions that make XWiki an OpenID Connect provider or let it authenticate its users with an external OpenID Connect provider.\n\nImpact\n\nThe OpenID Connect Provider extension does not validate the redirect_uri parameter of authorization requests against any value re",
    "kind": "vuln",
    "tags": [
     "NVD",
@@ -270,25 +186,347 @@
    "source_name": "NVD high severity"
   },
   {
-   "title": "CVE-2026-120172 (CVSS 9.1)",
-   "cve": "CVE-2026-120172",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-120172",
-   "date": "2026-12-08T02:18:38.383",
-   "summary": "SAP HANA allows an unauthenticated attacker with access to the SQL port(s) to leverage logical errors in memory management to cause a memory corruption. An unauthenticated attacker could exploit a crafted network request, resulting in an indexserver crash and could disclose up to 256 bytes from the ",
+   "title": "CVE-2026-147524 (CVSS 9.8)",
+   "cve": "CVE-2026-147524",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-147524",
+   "date": "2026-12-08T17:17:38.490",
+   "summary": "yt-dlp-web-ui through 4.0.0 contains an argument injection vulnerability in PlaylistDetect that allows unauthenticated attackers to inject yt-dlp options via the params array. Attackers can send crafted POST requests to /api/v1/execPlaylist, bypassing the argsSanitizer allowlist, to write files and ",
    "kind": "vuln",
    "tags": [
     "NVD",
-    "CVSS 9.1"
+    "CVSS 9.8"
    ],
    "source": "nvd",
    "source_name": "NVD high severity"
   },
   {
-   "title": "CVE-2026-120171 (CVSS 10.0)",
-   "cve": "CVE-2026-120171",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-120171",
-   "date": "2026-12-08T02:18:38.223",
-   "summary": "A configuration issue in affected SAP Commerce Cloud deployments resulted in unintended external access to a component within the environment. An unauthenticated attacker could use this access to perform unauthorized operations, including modifications to content, potentially resulting in a high imp",
+   "title": "CVE-2026-147505 (CVSS 7.5)",
+   "cve": "CVE-2026-147505",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-147505",
+   "date": "2026-12-08T17:17:37.267",
+   "summary": "jsdiff through 9.0.0 contains an uncontrolled recursion vulnerability in applyPatches() that allows attackers to exhaust the call stack via multi-file patches. Attackers can supply a patch with thousands of file sections, triggering a RangeError when callbacks complete synchronously and crashing the",
+   "kind": "vuln",
+   "tags": [
+    "NVD",
+    "CVSS 7.5"
+   ],
+   "source": "nvd",
+   "source_name": "NVD high severity"
+  },
+  {
+   "title": "CVE-2026-147502 (CVSS 9.8)",
+   "cve": "CVE-2026-147502",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-147502",
+   "date": "2026-12-08T17:17:36.600",
+   "summary": "NFS-Ganesha V4.0 through V15.14 contains a heap buffer overflow vulnerability in xdr_setaclargs that allows unauthenticated remote clients to corrupt heap memory via mismatched ACL entry counts. Attackers can send a single AUTH_NONE NFSACL v3 SETACL request with acl_access_count zero and 4096 entrie",
+   "kind": "vuln",
+   "tags": [
+    "NVD",
+    "CVSS 9.8"
+   ],
+   "source": "nvd",
+   "source_name": "NVD high severity"
+  },
+  {
+   "title": "CVE-2026-145349 (CVSS 7.7)",
+   "cve": "CVE-2026-145349",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145349",
+   "date": "2026-12-08T17:17:31.237",
+   "summary": "pldebugger before 1.11 is affected by a missing authorization vulnerability (CWE-862) in the path a debugger client uses to attach to a debug session. When the plugin_debugger library is loaded and a user is debugging a PL/pgSQL or SPL function, pldbg_attach_to_port() lets any database role attach t",
+   "kind": "vuln",
+   "tags": [
+    "NVD",
+    "CVSS 7.7"
+   ],
+   "source": "nvd",
+   "source_name": "NVD high severity"
+  },
+  {
+   "title": "CVE-2026-144208 (CVSS 7.6)",
+   "cve": "CVE-2026-144208",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-144208",
+   "date": "2026-12-08T17:17:30.797",
+   "summary": "An authentication bypass vulnerability in the listed NETGEAR D6400 router firmware allows an attacker authenticated to the Wi-Fi/WLAN or plugged into Local Area Network to access the router's SOAP management service without credentials, which can result in obtaining sensitive information, tampering ",
+   "kind": "vuln",
+   "tags": [
+    "NVD",
+    "CVSS 7.6"
+   ],
+   "source": "nvd",
+   "source_name": "NVD high severity"
+  },
+  {
+   "title": "CVE-2026-142619 (CVSS 8.3)",
+   "cve": "CVE-2026-142619",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-142619",
+   "date": "2026-12-08T17:17:30.520",
+   "summary": "An improper error handling vulnerability in Fireware OS's license update process allows an attacker positioned on-path between the device and the WatchGuard licensing systems to erase all of a device's feature-key licenses by returning a specially crafted response.",
+   "kind": "vuln",
+   "tags": [
+    "NVD",
+    "CVSS 8.3"
+   ],
+   "source": "nvd",
+   "source_name": "NVD high severity"
+  },
+  {
+   "title": "CVE-2026-142606 (CVSS 8.8)",
+   "cve": "CVE-2026-142606",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-142606",
+   "date": "2026-12-08T17:17:29.947",
+   "summary": "An out-of-bounds read vulnerability in the IKEv1 processing of the WatchGuard Fireware OS IKE daemon (iked) allows a remote, unauthenticated attacker to cause the daemon to read memory beyond the bounds of a received network packet by sending a specially crafted IKEv1 message, potentially resulting ",
+   "kind": "vuln",
+   "tags": [
+    "NVD",
+    "CVSS 8.8"
+   ],
+   "source": "nvd",
+   "source_name": "NVD high severity"
+  },
+  {
+   "title": "CVE-2026-142605 (CVSS 8.7)",
+   "cve": "CVE-2026-142605",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-142605",
+   "date": "2026-12-08T17:17:29.797",
+   "summary": "A type confusion vulnerability in the WatchGuard Fireware OS IKE daemon (iked) allows a remote, unauthenticated attacker to cause an out-of-bounds write and crash the process by presenting a specially crafted certificate during IKE negotiation.",
+   "kind": "vuln",
+   "tags": [
+    "NVD",
+    "CVSS 8.7"
+   ],
+   "source": "nvd",
+   "source_name": "NVD high severity"
+  },
+  {
+   "title": "CVE-2026-142602 (CVSS 8.7)",
+   "cve": "CVE-2026-142602",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-142602",
+   "date": "2026-12-08T17:17:29.653",
+   "summary": "A stack-based buffer overflow vulnerability in the IKE daemon (iked) of WatchGuard Fireware OS allows a remote attacker holding a certificate that chains to a trusted CA to cause a denial of service or potentially execute arbitrary code by presenting a specially crafted certificate during IKEv1 cert",
+   "kind": "vuln",
+   "tags": [
+    "NVD",
+    "CVSS 8.7"
+   ],
+   "source": "nvd",
+   "source_name": "NVD high severity"
+  },
+  {
+   "title": "CVE-2026-142577 (CVSS 8.7)",
+   "cve": "CVE-2026-142577",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-142577",
+   "date": "2026-12-08T17:17:29.353",
+   "summary": "A format string vulnerability in Fireware OS's management CLI MUVPN export command allows a remote, authenticated low-privilege (read-only) user to trigger memory disclosure and potentially achieve code execution by submitting a specially crafted request.",
+   "kind": "vuln",
+   "tags": [
+    "NVD",
+    "CVSS 8.7"
+   ],
+   "source": "nvd",
+   "source_name": "NVD high severity"
+  },
+  {
+   "title": "CVE-2026-142520 (CVSS 7.6)",
+   "cve": "CVE-2026-142520",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-142520",
+   "date": "2026-12-08T17:17:28.827",
+   "summary": "An authentication bypass vulnerability in the listed NETGEAR RAX30 firmware version allows an adjacent attacker authenticated to the Wi-Fi or Local Area Network to gain administrative access of the device, including the ability to obtain sensitive information and modify device settings.",
+   "kind": "vuln",
+   "tags": [
+    "NVD",
+    "CVSS 7.6"
+   ],
+   "source": "nvd",
+   "source_name": "NVD high severity"
+  },
+  {
+   "title": "CVE-2026-142511 (CVSS 9.9)",
+   "cve": "CVE-2026-142511",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-142511",
+   "date": "2026-12-08T17:17:28.680",
+   "summary": "A missing authentication vulnerability in WatchGuard System Manager's Management Server agent interface allows a remote, unauthenticated attacker to retrieve sensitive configuration data and modify server configuration or credential store entries through an exposed management endpoint.",
+   "kind": "vuln",
+   "tags": [
+    "NVD",
+    "CVSS 9.9"
+   ],
+   "source": "nvd",
+   "source_name": "NVD high severity"
+  },
+  {
+   "title": "CVE-2026-142510 (CVSS 9.2)",
+   "cve": "CVE-2026-142510",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-142510",
+   "date": "2026-12-08T17:17:28.497",
+   "summary": "A stack-based buffer overflow vulnerability in Fireware OS's SIP proxy allows a remote, unauthenticated attacker to crash the proxy by sending a specially crafted SIP message through a policy that uses the SIP proxy.",
+   "kind": "vuln",
+   "tags": [
+    "NVD",
+    "CVSS 9.2"
+   ],
+   "source": "nvd",
+   "source_name": "NVD high severity"
+  },
+  {
+   "title": "CVE-2026-142482 (CVSS 8.7)",
+   "cve": "CVE-2026-142482",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-142482",
+   "date": "2026-12-08T17:17:28.197",
+   "summary": "A memory leak vulnerability in the Fireware OS Management Web UI allows a remote, unauthenticated attacker with access to the management interface to exhaust memory and crash the Web UI backend by sending repeated specially crafted login requests.",
+   "kind": "vuln",
+   "tags": [
+    "NVD",
+    "CVSS 8.7"
+   ],
+   "source": "nvd",
+   "source_name": "NVD high severity"
+  },
+  {
+   "title": "CVE-2026-142464 (CVSS 8.2)",
+   "cve": "CVE-2026-142464",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-142464",
+   "date": "2026-12-08T17:17:27.900",
+   "summary": "An out-of-bounds write vulnerability in Fireware OS's FQDN policy feature allows a remote, unauthenticated attacker to crash the FQDN resolution service and disrupt FQDN-based policies by sending a specially crafted DNS message through the Firebox.",
+   "kind": "vuln",
+   "tags": [
+    "NVD",
+    "CVSS 8.2"
+   ],
+   "source": "nvd",
+   "source_name": "NVD high severity"
+  },
+  {
+   "title": "CVE-2026-142458 (CVSS 8.2)",
+   "cve": "CVE-2026-142458",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-142458",
+   "date": "2026-12-08T17:17:27.737",
+   "summary": "A stack-based buffer overflow vulnerability in the Fireware OS IKE daemon (iked) allows a remote, unauthenticated attacker to crash the iked process, disrupting VPN connections, by sending a specially crafted IKEv1 Aggressive Mode message.",
+   "kind": "vuln",
+   "tags": [
+    "NVD",
+    "CVSS 8.2"
+   ],
+   "source": "nvd",
+   "source_name": "NVD high severity"
+  },
+  {
+   "title": "CVE-2026-142437 (CVSS 8.3)",
+   "cve": "CVE-2026-142437",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-142437",
+   "date": "2026-12-08T17:17:27.570",
+   "summary": "A missing authorization vulnerability in the Fireware OS command line interface (CLI) allows an authenticated attacker with read-only (status) credentials to perform a limited set of state-changing administrative actions by running specific CLI commands.",
+   "kind": "vuln",
+   "tags": [
+    "NVD",
+    "CVSS 8.3"
+   ],
+   "source": "nvd",
+   "source_name": "NVD high severity"
+  },
+  {
+   "title": "CVE-2026-142380 (CVSS 8.2)",
+   "cve": "CVE-2026-142380",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-142380",
+   "date": "2026-12-08T17:17:27.437",
+   "summary": "A NULL pointer dereference vulnerability in the WatchGuard Fireware OS IKE daemon (iked) allows a remote, unauthenticated attacker to crash the iked process and disrupt all VPN tunnels on the Firebox by sending a specially crafted IKEv1 message.",
+   "kind": "vuln",
+   "tags": [
+    "NVD",
+    "CVSS 8.2"
+   ],
+   "source": "nvd",
+   "source_name": "NVD high severity"
+  },
+  {
+   "title": "CVE-2026-142128 (CVSS 8.2)",
+   "cve": "CVE-2026-142128",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-142128",
+   "date": "2026-12-08T17:17:26.933",
+   "summary": "Multiple vulnerabilities in how Fireware OS handles responses from a Management Server connection allow an attacker who can impersonate a management server for a centrally managed Firebox to create a Denial of Service condition with a specially crafted response. Repeated exploitation prevents the Fi",
+   "kind": "vuln",
+   "tags": [
+    "NVD",
+    "CVSS 8.2"
+   ],
+   "source": "nvd",
+   "source_name": "NVD high severity"
+  },
+  {
+   "title": "CVE-2026-133523 (CVSS 8.2)",
+   "cve": "CVE-2026-133523",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-133523",
+   "date": "2026-12-08T17:17:25.820",
+   "summary": "A race condition and use-after-free vulnerability in Fireware OS's PPTP GRE passthrough feature allows a remote, unauthenticated attacker to corrupt kernel memory and create a denial-of-service condition by sending specially crafted requests.",
+   "kind": "vuln",
+   "tags": [
+    "NVD",
+    "CVSS 8.2"
+   ],
+   "source": "nvd",
+   "source_name": "NVD high severity"
+  },
+  {
+   "title": "CVE-2026-133517 (CVSS 8.5)",
+   "cve": "CVE-2026-133517",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-133517",
+   "date": "2026-12-08T17:17:25.673",
+   "summary": "A double free and use-after-free vulnerability in the kernel netlink processing in WatchGuard Fireware OS allows a local, non-root process on the Firebox to execute code with kernel privileges by sending a specially crafted message. The attacker must first be able to run code as an unprivileged proc",
+   "kind": "vuln",
+   "tags": [
+    "NVD",
+    "CVSS 8.5"
+   ],
+   "source": "nvd",
+   "source_name": "NVD high severity"
+  },
+  {
+   "title": "CVE-2026-133507 (CVSS 8.5)",
+   "cve": "CVE-2026-133507",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-133507",
+   "date": "2026-12-08T17:17:25.543",
+   "summary": "An out-of-bounds write vulnerability in the IP Spoofing kernel module of WatchGuard Fireware OS allows a local, non-root process on the Firebox to execute code with kernel privileges by sending a specially crafted message to the module’s management interface. The attacker must first be able to run c",
+   "kind": "vuln",
+   "tags": [
+    "NVD",
+    "CVSS 8.5"
+   ],
+   "source": "nvd",
+   "source_name": "NVD high severity"
+  },
+  {
+   "title": "CVE-2026-133504 (CVSS 8.5)",
+   "cve": "CVE-2026-133504",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-133504",
+   "date": "2026-12-08T17:17:25.417",
+   "summary": "An out-of-bounds write vulnerability in the Multi-WAN kernel module of WatchGuard Fireware OS allows a local, non-root process on the Firebox to execute code with kernel privileges by sending a specially crafted message to the module’s management interface. The attacker must first be able to run cod",
+   "kind": "vuln",
+   "tags": [
+    "NVD",
+    "CVSS 8.5"
+   ],
+   "source": "nvd",
+   "source_name": "NVD high severity"
+  },
+  {
+   "title": "CVE-2026-133164 (CVSS 9.3)",
+   "cve": "CVE-2026-133164",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-133164",
+   "date": "2026-12-08T17:17:25.283",
+   "summary": "A heap overflow vulnerability in WatchGuard Fireware OS's IKE daemon (iked) allows a remote, unauthenticated attacker to read out-of-bounds heap memory and potentially execute code by sending a specially crafted IKEv2 message.",
+   "kind": "vuln",
+   "tags": [
+    "NVD",
+    "CVSS 9.3"
+   ],
+   "source": "nvd",
+   "source_name": "NVD high severity"
+  },
+  {
+   "title": "CVE-2026-129311 (CVSS 10.0)",
+   "cve": "CVE-2026-129311",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-129311",
+   "date": "2026-12-08T17:17:24.043",
+   "summary": "Enclave is a secure JavaScript sandbox designed for safe AI agent code execution. Prior to 2.19.0, in the default configuration and at every security level, a sandboxed script could obtain a function object of the host realm and from it reach a working Function constructor. The membrane, implemented",
    "kind": "vuln",
    "tags": [
     "NVD",
@@ -298,60 +536,298 @@
    "source_name": "NVD high severity"
   },
   {
-   "title": "CVE-2026-120166 (CVSS 9.6)",
-   "cve": "CVE-2026-120166",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-120166",
-   "date": "2026-12-08T02:18:37.567",
-   "summary": "The SAP Cloud SDK for JavaScript OpenAPI Generator contains a code injection vulnerability when processing specially crafted OpenAPI specifications. The operation.pathPattern value is interpolated directly into a generated JavaScript string without escaping, allowing arbitrary JavaScript injection. ",
+   "title": "CVE-2026-129310 (CVSS 8.2)",
+   "cve": "CVE-2026-129310",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-129310",
+   "date": "2026-12-08T17:17:23.883",
+   "summary": "Enclave is a secure JavaScript sandbox designed for safe AI agent code execution. Prior to 2.19.0, running scripts on Node.js 24 could crash the host process with a segmentation fault without any hostile script. The enclave runs a vm.Script repeatedly in fresh contexts, which instantiates the same c",
    "kind": "vuln",
    "tags": [
     "NVD",
-    "CVSS 9.6"
+    "CVSS 8.2"
    ],
    "source": "nvd",
    "source_name": "NVD high severity"
   },
   {
-   "title": "CVE-2026-120162 (CVSS 7.5)",
-   "cve": "CVE-2026-120162",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-120162",
-   "date": "2026-12-08T02:18:37.070",
-   "summary": "SAP Gateway does not properly initialize memory before including it in certain responses. An unauthenticated attacker could send a specially crafted request to receive a response containing sensitive memory contents. This results in a high impact on confidentiality. There is no impact on integrity a",
+   "title": "CVE-2026-129189 (CVSS 9.5)",
+   "cve": "CVE-2026-129189",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-129189",
+   "date": "2026-12-08T17:17:23.630",
+   "summary": "A use-after-free vulnerability in Fireware OS's Management Server connection allows an unauthenticated attacker with an on-path network position between a managed Firebox and its Management Server to crash the management connection process and potentially execute arbitrary code with root privileges ",
    "kind": "vuln",
    "tags": [
     "NVD",
-    "CVSS 7.5"
+    "CVSS 9.5"
    ],
    "source": "nvd",
    "source_name": "NVD high severity"
   },
   {
-   "title": "CVE-2026-120161 (CVSS 9.0)",
-   "cve": "CVE-2026-120161",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-120161",
-   "date": "2026-12-08T02:18:36.890",
-   "summary": "A memory corruption vulnerability in the Extended Passport Protocol (EPP) processing library also exists in SAP Web Dispatcher. With a specific undocumented configuration, under specific conditions, an unauthenticated attacker could exploit a crafted network request containing a malformed EPP header",
+   "title": "CVE-2026-129184 (CVSS 9.3)",
+   "cve": "CVE-2026-129184",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-129184",
+   "date": "2026-12-08T17:17:23.507",
+   "summary": "An improper verification of cryptographic signature vulnerability in the Fireware OS IKE daemon (iked) allows a remote, unauthenticated attacker who has a copy of a trusted peer's certificate to bypass IKEv1 peer authentication and impersonate that peer by sending a specially crafted IKEv1 authentic",
    "kind": "vuln",
    "tags": [
     "NVD",
-    "CVSS 9.0"
+    "CVSS 9.3"
    ],
    "source": "nvd",
    "source_name": "NVD high severity"
   },
   {
-   "title": "CVE-2026-109792 (CVSS 7.5)",
-   "cve": "CVE-2026-109792",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-109792",
-   "date": "2026-12-08T02:18:35.543",
-   "summary": "SAP NetWeaver Application Server for ABAP does not sufficiently validate certain input processed by an underlying cryptographic library. An unauthenticated attacker could send a specially crafted request that triggers an arithmetic error, causing the affected work process to terminate unexpectedly. ",
+   "title": "CVE-2026-129183 (CVSS 9.5)",
+   "cve": "CVE-2026-129183",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-129183",
+   "date": "2026-12-08T17:17:23.373",
+   "summary": "A stack-based buffer overflow vulnerability in Fireware OS's Management Server connection allows an unauthenticated attacker with an on-path network position between a managed Firebox and its Management Server to crash the management connection process and potentially execute arbitrary code with roo",
    "kind": "vuln",
    "tags": [
     "NVD",
-    "CVSS 7.5"
+    "CVSS 9.5"
    ],
    "source": "nvd",
    "source_name": "NVD high severity"
+  },
+  {
+   "title": "CVE-2026-129112 (CVSS 9.4)",
+   "cve": "CVE-2026-129112",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-129112",
+   "date": "2026-12-08T17:17:23.237",
+   "summary": "An injection vulnerability in the WatchGuard System Manager (WSM) Management Server allows a remote authenticated attacker with network access to the management server to create an account with the Super Administrator role by sending specially crafted requests.",
+   "kind": "vuln",
+   "tags": [
+    "NVD",
+    "CVSS 9.4"
+   ],
+   "source": "nvd",
+   "source_name": "NVD high severity"
+  },
+  {
+   "title": "CVE-2026-129106 (CVSS 8.5)",
+   "cve": "CVE-2026-129106",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-129106",
+   "date": "2026-12-08T17:17:23.110",
+   "summary": "An out-of-bounds write vulnerability in the FireCluster kernel module of WatchGuard Fireware OS allows a local, non-root process on the Firebox to execute code with kernel privileges by sending a specially crafted message to the module’s interface. The attacker must first be able to run code as an u",
+   "kind": "vuln",
+   "tags": [
+    "NVD",
+    "CVSS 8.5"
+   ],
+   "source": "nvd",
+   "source_name": "NVD high severity"
+  },
+  {
+   "title": "Nestlé investigates cyberattack claimed by two hacking groups",
+   "url": "https://www.bleepingcomputer.com/news/security/nestl-investigates-cyberattack-claimed-by-two-hacking-groups/",
+   "date": "2026-12-08T16:41:24+00:00",
+   "summary": "Swiss food and beverage giant Nestlé is investigating a cybersecurity incident after two hacking groups claimed they breached the company's systems and stole corporate data. [...]",
+   "kind": "news",
+   "tags": [],
+   "source": "bleeping",
+   "source_name": "BleepingComputer"
+  },
+  {
+   "title": "When There Is No Patch: Five Layers an MSP Needs Against Zero-Day Attacks",
+   "url": "https://www.bleepingcomputer.com/news/security/when-there-is-no-patch-five-layers-an-msp-needs-against-zero-day-attacks/",
+   "date": "2026-12-08T15:01:11+00:00",
+   "summary": "Zero-day attacks leave managed service providers scrambling to protect client environments when no vendor patch is available. Acronis examines five layers of defense MSPs can implement to detect exploitation, contain attacks, limit their impact, and safely recover affected systems. [...]",
+   "kind": "news",
+   "tags": [],
+   "source": "bleeping",
+   "source_name": "BleepingComputer"
+  },
+  {
+   "title": "Siemens Mendix OIDC Provider",
+   "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-08",
+   "date": "2026-12-08T12:00:00+00:00",
+   "summary": "View CSAF Summary Mendix OIDC Provider contains a token verification vulnerability that could allow an remote attack to hijack an Account. Siemens has released new versions for the affected products and recommends to update to the latest versions. The following versions of Siemens Mendix OIDC Provid",
+   "kind": "news",
+   "tags": [],
+   "source": "cisa-adv",
+   "source_name": "CISA advisories"
+  },
+  {
+   "title": "CISA Malcolm",
+   "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-02",
+   "date": "2026-12-08T12:00:00+00:00",
+   "summary": "View CSAF Summary Successful exploitation of this vulnerability could allow an attacker to read and write data, bypass login requirements, inject fabricated indicators, leak exception detail, or execute scripts. The following versions of CISA Malcolm are affected: Malcolm &lt;=v26.10.0 (CVE-2026-117",
+   "kind": "news",
+   "tags": [],
+   "source": "cisa-adv",
+   "source_name": "CISA advisories"
+  },
+  {
+   "title": "Hitachi Energy RTU500 series CMU",
+   "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-03",
+   "date": "2026-12-08T12:00:00+00:00",
+   "summary": "View CSAF Summary Hitachi Energy is aware of vulnerabilities that affect RTU500 product versions listed in this document. These vulnerabilities if exploited can have impact on confidentiality, integrity and availability of the product. Please refer to the Recommended Immediate Actions for informatio",
+   "kind": "news",
+   "tags": [],
+   "source": "cisa-adv",
+   "source_name": "CISA advisories"
+  },
+  {
+   "title": "Siemens Desigo CC, Siveillance Control",
+   "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-05",
+   "date": "2026-12-08T12:00:00+00:00",
+   "summary": "View CSAF Summary On November 17, 2026, the OpenJDK project released security updates addressing a critical vulnerability in the hardware-accelerated Base64 decoder in the OpenJDK HotSpot JVM, commonly referred to as \"Java4Shell\" (tracked as CVE-2026-114938). The vulnerability is a heap-based out-of",
+   "kind": "news",
+   "tags": [],
+   "source": "cisa-adv",
+   "source_name": "CISA advisories"
+  },
+  {
+   "title": "CEFALY Connected",
+   "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-01",
+   "date": "2026-12-08T12:00:00+00:00",
+   "summary": "View CSAF Summary Successful exploitation of this vulnerability could allow an attacker to either take control of the active connection or impersonate a legitimate device. The following versions of CEFALY Connected are affected: Connected vers:all/* (CVE-2026-3414) CVSS Vendor Equipment v3 8.1 CEFAL",
+   "kind": "news",
+   "tags": [],
+   "source": "cisa-adv",
+   "source_name": "CISA advisories"
+  },
+  {
+   "title": "Siemens Industrial Edge Management Pro/Virtual",
+   "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-07",
+   "date": "2026-12-08T12:00:00+00:00",
+   "summary": "View CSAF Summary Siemens is currently assessing the impact of Java4Shell (CVE-2026-114938) on Industrial Edge. Please check your Industrial Edge Management (IEM) setup and the underlying hardware. For your system to be exposed to this vulnerability, all of the following conditions must be met: - An",
+   "kind": "news",
+   "tags": [],
+   "source": "cisa-adv",
+   "source_name": "CISA advisories"
+  },
+  {
+   "title": "Schneider Electric Oracle Java SE and OpenJDK",
+   "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-04",
+   "date": "2026-12-08T12:00:00+00:00",
+   "summary": "View CSAF Summary Schneider Electric is aware of a vulnerability (Java4Shell) affecting certain versions of the Java Runtime Environment, including Oracle Java SE and OpenJDK-based distributions. Java is a widely used software platform that enables applications to run across different operating syst",
+   "kind": "news",
+   "tags": [],
+   "source": "cisa-adv",
+   "source_name": "CISA advisories"
+  },
+  {
+   "title": "Siemens Mendix Runtime",
+   "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-09",
+   "date": "2026-12-08T12:00:00+00:00",
+   "summary": "View CSAF Summary The products listed below contain a session management vulnerability that could allow a deactivated user to continue using an existing session to access and modify data within their previously granted permissions. Siemens has released new versions for several affected products and ",
+   "kind": "news",
+   "tags": [],
+   "source": "cisa-adv",
+   "source_name": "CISA advisories"
+  },
+  {
+   "title": "Siemens Industrial Edge",
+   "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-06",
+   "date": "2026-12-08T12:00:00+00:00",
+   "summary": "View CSAF Summary Siemens is currently assessing the impact of NGINX2Root (CVE-2026-123007, CVE-2026-123633, CVE-2026-123634, CVE-2026-121810, CVE-2026-113425) on Industrial Edge. Siemens is preparing fixes and recommends specific mitigations for products where fixes are not or not yet available. Th",
+   "kind": "news",
+   "tags": [],
+   "source": "cisa-adv",
+   "source_name": "CISA advisories"
+  },
+  {
+   "title": "5 AI Attacks of 2026: What to Test on Your Website Now",
+   "url": "https://thehackernews.com/2026/12/5-ai-attacks-of-2026-what-to-test-on.html",
+   "date": "2026-12-08T11:39:46+00:00",
+   "summary": "TL;DR AI agents did real operational work in 2026. They scanned applications, exploited weaknesses, and helped steal data. Human involvement varied across campaigns. Several campaigns repurposed open-source pentesting tools built for defenders and pointed them at real organizations. See what your we",
+   "kind": "news",
+   "tags": [],
+   "source": "thn",
+   "source_name": "The Hacker News"
+  },
+  {
+   "title": "CISA orders feds to mitigate exploited Exchange flaw by Thursday",
+   "url": "https://www.bleepingcomputer.com/news/security/cisa-orders-feds-to-mitigate-exploited-exchange-flaw-by-thursday/",
+   "date": "2026-12-08T11:35:20+00:00",
+   "summary": "The US Cybersecurity and Infrastructure Security Agency (CISA) ordered government agencies on Monday to mitigate an actively exploited Exchange Server flaw. [...]",
+   "kind": "news",
+   "tags": [],
+   "source": "bleeping",
+   "source_name": "BleepingComputer"
+  },
+  {
+   "title": "Linux Issues 2,300+ CVE Notices in 2 Weeks, Including 9-Year-Old TCP Port Hijacking Flaw",
+   "url": "https://thehackernews.com/2026/12/linux-issues-2300-cve-notices-in-2.html",
+   "date": "2026-12-08T11:20:18+00:00",
+   "summary": "A nine-year-old flaw in the Linux kernel allows an unprivileged local user to take over a TCP port that another user's service is listening on, so new connections intended for that service reach the attacker instead. The bug, tracked as CVE-2026-143532, was announced on the kernel's CVE list at the ",
+   "kind": "news",
+   "tags": [],
+   "source": "thn",
+   "source_name": "The Hacker News"
+  },
+  {
+   "title": "Google Releases Android 18 Beta 1 With NFC Relay Attack Protections and Rust PNG Codec",
+   "url": "https://thehackernews.com/2026/12/google-releases-android-18-beta-1-with.html",
+   "date": "2026-12-08T10:49:13+00:00",
+   "summary": "Google has previewed the next major iteration of Android, outlining changes for contactless payments and a Rust-based PNG codec in its Skia 2D graphics library. One of the most significant upgrades coming to Android 18 is the introduction of protections against near-field communication (NFC) relay a",
+   "kind": "news",
+   "tags": [],
+   "source": "thn",
+   "source_name": "The Hacker News"
+  },
+  {
+   "title": "Australia Post discloses data breach affecting 5 million customers",
+   "url": "https://www.bleepingcomputer.com/news/security/australia-post-discloses-data-breach-affecting-5-million-customers/",
+   "date": "2026-12-08T09:57:06+00:00",
+   "summary": "Australia Post has disclosed a data breach after attackers stole the data of 5 million customers and 335,000 current and former employees. [...]",
+   "kind": "news",
+   "tags": [],
+   "source": "bleeping",
+   "source_name": "BleepingComputer"
+  },
+  {
+   "title": "HashiCorp Urges Users to Pause Automated Terraform and Vault Upgrades After CI Attack",
+   "url": "https://thehackernews.com/2026/12/hashicorp-urges-users-to-pause.html",
+   "date": "2026-12-08T08:48:17+00:00",
+   "summary": "HashiCorp has restricted new software releases and advised users to temporarily avoid automated upgrades of Terraform, Vault, and its other products. The move follows an attack late last week in which the infrastructure software maker's own automation accounts were used to run credential-stealing co",
+   "kind": "news",
+   "tags": [],
+   "source": "thn",
+   "source_name": "The Hacker News"
+  },
+  {
+   "title": "Woolworths shuts down website, online shopping after new breach",
+   "url": "https://www.bleepingcomputer.com/news/security/woolworths-shuts-down-website-online-shopping-after-new-breach/",
+   "date": "2026-12-08T08:38:40+00:00",
+   "summary": "Retail giant Woolworths, which operates Australia's largest supermarket chain, has shut down its website and online shopping after a new security breach. [...]",
+   "kind": "news",
+   "tags": [],
+   "source": "bleeping",
+   "source_name": "BleepingComputer"
+  },
+  {
+   "title": "WhatsApp Rolls Out On-Device Scam Detection With End-to-End Encryption Preserved",
+   "url": "https://thehackernews.com/2026/12/whatsapp-rolls-out-on-device-scam.html",
+   "date": "2026-12-08T07:44:42+00:00",
+   "summary": "Meta-owned WhatsApp has begun to roll out Scam Alert, an optional feature that warns users when they receive a message from someone that's likely a scam. Scam Alert \"warns you when a message from someone you don't know might be a scam,\" WhatsApp said in a blog post. \"Scam Alert will pause the chat a",
+   "kind": "news",
+   "tags": [],
+   "source": "thn",
+   "source_name": "The Hacker News"
+  },
+  {
+   "title": "Fortra revokes all Cobalt Strike license keys after cyberattack",
+   "url": "https://www.bleepingcomputer.com/news/security/fortra-revokes-all-cobalt-strike-license-keys-after-cyberattack/",
+   "date": "2026-12-08T07:36:09+00:00",
+   "summary": "Fortra has taken the Cobalt Strike download server offline and revoked all license keys after what it described as an \"AI-driven cybersecurity event.\" [...]",
+   "kind": "news",
+   "tags": [],
+   "source": "bleeping",
+   "source_name": "BleepingComputer"
+  },
+  {
+   "title": "CISA Warns of Critical Microsoft Exchange Flaw Hackers Are Exploiting to Target Email Accounts",
+   "url": "https://thehackernews.com/2026/12/cisa-warns-of-critical-microsoft.html",
+   "date": "2026-12-08T06:10:57+00:00",
+   "summary": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Monday added a critical security flaw impacting Microsoft Exchange to its Known Exploited Vulnerabilities (KEV) catalog, citing evidence of active exploitation. The vulnerability, tracked as CVE-2026-145693 (CVSS score: 9.3), has be",
+   "kind": "news",
+   "tags": [],
+   "source": "thn",
+   "source_name": "The Hacker News"
   },
   {
    "title": "AARP takes systems offline over AI-related security concerns",
@@ -364,62 +840,6 @@
    "source_name": "BleepingComputer"
   },
   {
-   "title": "CVE-2026-146836 (CVSS 7.8)",
-   "cve": "CVE-2026-146836",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-146836",
-   "date": "2026-12-08T01:17:35.270",
-   "summary": "GitKraken Desktop before 12.7.1 contains a code execution vulnerability that allows attackers to run commands by setting core.fsmonitor in a repository's .git/config. Attackers can deliver a crafted repository via zip archive or USB drive that executes their command with user privileges when opened.",
-   "kind": "vuln",
-   "tags": [
-    "NVD",
-    "CVSS 7.8"
-   ],
-   "source": "nvd",
-   "source_name": "NVD high severity"
-  },
-  {
-   "title": "CVE-2026-146728 (CVSS 9.9)",
-   "cve": "CVE-2026-146728",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-146728",
-   "date": "2026-12-08T01:17:34.220",
-   "summary": "A security flaw has been discovered in D-Link DCS-931L 1.12.02/1.12.03. This impacts the function setSystemNetwork of the component alphapd. Performing a manipulation of the argument BonjourName results in os command injection. Remote exploitation of the attack is possible. The exploit has been rele",
-   "kind": "vuln",
-   "tags": [
-    "NVD",
-    "CVSS 9.9"
-   ],
-   "source": "nvd",
-   "source_name": "NVD high severity"
-  },
-  {
-   "title": "CVE-2026-144465 (CVSS 8.3)",
-   "cve": "CVE-2026-144465",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-144465",
-   "date": "2026-12-08T01:17:32.930",
-   "summary": "Payload 3.0.0 before 3.89.0 and 4.0.0-canary.0 before 4.0.0-canary.29 contains a missing authorization vulnerability in the internal payload-jobs collection built by getDefaultJobsCollection() in packages/payload/src/queues/config/collection.ts, which defined no access rules and so inherited Payload",
-   "kind": "vuln",
-   "tags": [
-    "NVD",
-    "CVSS 8.3"
-   ],
-   "source": "nvd",
-   "source_name": "NVD high severity"
-  },
-  {
-   "title": "CVE-2026-146692 (CVSS 7.3)",
-   "cve": "CVE-2026-146692",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-146692",
-   "date": "2026-12-08T00:18:29.703",
-   "summary": "A vulnerability was determined in eosphoros-ai DB-GPT up to 0.8.2. This impacts the function list_tasks of the file packages/dbgpt-serve/src/dbgpt_serve/scheduled_task/api/endpoints.py of the component Scheduled Task Serve API. Executing a manipulation can lead to missing authentication. The attack ",
-   "kind": "vuln",
-   "tags": [
-    "NVD",
-    "CVSS 7.3"
-   ],
-   "source": "nvd",
-   "source_name": "NVD high severity"
-  },
-  {
    "title": "Hackers flood GitHub with fake Windows apps to spread infostealers",
    "url": "https://www.bleepingcomputer.com/news/security/hackers-flood-github-with-fake-windows-apps-in-clickfix-attacks/",
    "date": "2026-12-07T22:32:02+00:00",
@@ -430,104 +850,6 @@
    "source_name": "BleepingComputer"
   },
   {
-   "title": "CVE-2026-96784 (CVSS 10.0)",
-   "cve": "CVE-2026-96784",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-96784",
-   "date": "2026-12-07T22:19:05.820",
-   "summary": "MaxKey is a single sign-on and identity and access management (IAM) product that supports standard protocols such as OAuth 2.x, OpenID Connect, SAML 2.0, CAS, JWT, and SCIM. Prior to 4.2.0, the passkey registration interface, which is enabled by default, does not verify that the requester is logged ",
-   "kind": "vuln",
-   "tags": [
-    "NVD",
-    "CVSS 10.0"
-   ],
-   "source": "nvd",
-   "source_name": "NVD high severity"
-  },
-  {
-   "title": "CVE-2026-96783 (CVSS 10.0)",
-   "cve": "CVE-2026-96783",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-96783",
-   "date": "2026-12-07T22:19:05.657",
-   "summary": "MaxKey is a single sign-on and identity and access management (IAM) product that supports standard protocols such as OAuth 2.x, OpenID Connect, SAML 2.0, CAS, JWT, and SCIM. In 4.1.12 and earlier, the official MaxKey images ship a fixed loginjwkkeystore.jwks key store that contains the full default ",
-   "kind": "vuln",
-   "tags": [
-    "NVD",
-    "CVSS 10.0"
-   ],
-   "source": "nvd",
-   "source_name": "NVD high severity"
-  },
-  {
-   "title": "CVE-2026-96782 (CVSS 8.4)",
-   "cve": "CVE-2026-96782",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-96782",
-   "date": "2026-12-07T22:19:05.473",
-   "summary": "MaxKey is a single sign-on and identity and access management (IAM) product that supports standard protocols such as OAuth 2.x, OpenID Connect, SAML 2.0, CAS, JWT, and SCIM. Prior to 4.2.0, the user management endpoints of the MaxKey management API check only that the caller is an administrator and ",
-   "kind": "vuln",
-   "tags": [
-    "NVD",
-    "CVSS 8.4"
-   ],
-   "source": "nvd",
-   "source_name": "NVD high severity"
-  },
-  {
-   "title": "CVE-2026-96781 (CVSS 9.4)",
-   "cve": "CVE-2026-96781",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-96781",
-   "date": "2026-12-07T22:19:05.317",
-   "summary": "MaxKey is a single sign-on and identity and access management (IAM) product that supports standard protocols such as OAuth 2.x, OpenID Connect, SAML 2.0, CAS, JWT, and SCIM. Prior to 4.2.0, the OpenAPI password change endpoint POST /maxkey-open/api/idm/Users/changePassword only verifies that the cal",
-   "kind": "vuln",
-   "tags": [
-    "NVD",
-    "CVSS 9.4"
-   ],
-   "source": "nvd",
-   "source_name": "NVD high severity"
-  },
-  {
-   "title": "CVE-2026-77476 (CVSS 8.4)",
-   "cve": "CVE-2026-77476",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-77476",
-   "date": "2026-12-07T22:19:04.670",
-   "summary": "MaxKey is a single sign-on and identity and access management (IAM) product that supports standard protocols such as OAuth 2.x, OpenID Connect, SAML 2.0, CAS, JWT, and SCIM. Prior to 4.2.0, the CAS service tickets that MaxKey issues are not bound to the application service URL for which they were is",
-   "kind": "vuln",
-   "tags": [
-    "NVD",
-    "CVSS 8.4"
-   ],
-   "source": "nvd",
-   "source_name": "NVD high severity"
-  },
-  {
-   "title": "CVE-2026-77475 (CVSS 7.5)",
-   "cve": "CVE-2026-77475",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-77475",
-   "date": "2026-12-07T22:19:04.500",
-   "summary": "MaxKey is a single sign-on and identity and access management (IAM) product that supports standard protocols such as OAuth 2.x, OpenID Connect, SAML 2.0, CAS, JWT, and SCIM. Prior to 4.2.0, several configuration endpoints in the MaxKey management API check only that the caller is an administrator an",
-   "kind": "vuln",
-   "tags": [
-    "NVD",
-    "CVSS 7.5"
-   ],
-   "source": "nvd",
-   "source_name": "NVD high severity"
-  },
-  {
-   "title": "CVE-2026-100282 (CVSS 7.3)",
-   "cve": "CVE-2026-100282",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-100282",
-   "date": "2026-12-07T22:18:55.983",
-   "summary": "A time-of-check time-of-use race condition in the installers (WDDriveUtilitiesSetup.exe and WDSecuritySetup.exe) of Western Digital WD Drive Utilities and WD Security for Windows before version 2.1.6.524 allows a local attacker with standard user privileges to execute arbitrary code with administrat",
-   "kind": "vuln",
-   "tags": [
-    "NVD",
-    "CVSS 7.3"
-   ],
-   "source": "nvd",
-   "source_name": "NVD high severity"
-  },
-  {
    "title": "Hackers exploit NVIDIA driver flaws in NHN Cloud hypervisor breach",
    "url": "https://www.bleepingcomputer.com/news/security/hackers-exploit-nvidia-driver-flaws-in-nhn-cloud-hypervisor-breach/",
    "date": "2026-12-07T22:15:18+00:00",
@@ -536,118 +858,6 @@
    "tags": [],
    "source": "bleeping",
    "source_name": "BleepingComputer"
-  },
-  {
-   "title": "CVE-2026-82401 (CVSS 9.6)",
-   "cve": "CVE-2026-82401",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-82401",
-   "date": "2026-12-07T21:17:51.883",
-   "summary": "Gogs is an open source self-hosted Git service. Prior to 0.14.4-rc.1, an authenticated user with repository write access can push a crafted branch and create a pull request through /:owner/:repo/compare, where ParseCompareInfo obtains the branch reference. DiffBinary in git-module/repo_diff.go passe",
-   "kind": "vuln",
-   "tags": [
-    "NVD",
-    "CVSS 9.6"
-   ],
-   "source": "nvd",
-   "source_name": "NVD high severity"
-  },
-  {
-   "title": "CVE-2026-62970 (CVSS 8.6)",
-   "cve": "CVE-2026-62970",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-62970",
-   "date": "2026-12-07T21:17:51.363",
-   "summary": "Nextcloud MCP Server is a production-ready MCP server that connects AI assistants to a Nextcloud instance. Prior to 0.126.4, the management endpoints PATCH /api/v1/users/{user_id}/scopes and GET /api/v1/users/{user_id}/access use _extract_basic_auth to compare the Basic authentication username to th",
-   "kind": "vuln",
-   "tags": [
-    "NVD",
-    "CVSS 8.6"
-   ],
-   "source": "nvd",
-   "source_name": "NVD high severity"
-  },
-  {
-   "title": "CVE-2026-62375 (CVSS 7.5)",
-   "cve": "CVE-2026-62375",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-62375",
-   "date": "2026-12-07T21:17:51.160",
-   "summary": "OpenDJ is an LDAPv3 compliant directory service. Prior to 5.1.2, VLVRequestControl.decode accepts unchecked VLV by-offset beforeCount, afterCount, and offset values, and VLVIndex.readRange and EntryContainer.sortByOffset allocate an array using the counts without limiting its size to the available e",
-   "kind": "vuln",
-   "tags": [
-    "NVD",
-    "CVSS 7.5"
-   ],
-   "source": "nvd",
-   "source_name": "NVD high severity"
-  },
-  {
-   "title": "CVE-2026-126195 (CVSS 8.0)",
-   "cve": "CVE-2026-126195",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-126195",
-   "date": "2026-12-07T21:17:44.140",
-   "summary": "Ray is an AI compute engine. Prior to 2.57.0, the NumpyDatasource used by the public ray.data.read_numpy() API in python/ray/data/_internal/datasource/numpy_datasource.py calls numpy.load() with allow_pickle=True unconditionally, so Python pickle streams embedded in object-dtype .npy files are deser",
-   "kind": "vuln",
-   "tags": [
-    "NVD",
-    "CVSS 8.0"
-   ],
-   "source": "nvd",
-   "source_name": "NVD high severity"
-  },
-  {
-   "title": "CVE-2026-123983 (CVSS 8.6)",
-   "cve": "CVE-2026-123983",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-123983",
-   "date": "2026-12-07T21:17:43.690",
-   "summary": "HP has identified and remediated multiple externally reported vulnerabilities within HPLIP. The findings affect several software components that could potentially enable elevation of privilege, buffer overflow, and denial of service.",
-   "kind": "vuln",
-   "tags": [
-    "NVD",
-    "CVSS 8.6"
-   ],
-   "source": "nvd",
-   "source_name": "NVD high severity"
-  },
-  {
-   "title": "CVE-2026-123981 (CVSS 7.3)",
-   "cve": "CVE-2026-123981",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-123981",
-   "date": "2026-12-07T21:17:43.390",
-   "summary": "HP has identified and remediated multiple externally reported vulnerabilities within HPLIP. The findings affect several software components that could potentially enable elevation of privilege, buffer overflow, and denial of service.",
-   "kind": "vuln",
-   "tags": [
-    "NVD",
-    "CVSS 7.3"
-   ],
-   "source": "nvd",
-   "source_name": "NVD high severity"
-  },
-  {
-   "title": "CVE-2026-123980 (CVSS 8.6)",
-   "cve": "CVE-2026-123980",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-123980",
-   "date": "2026-12-07T21:17:43.253",
-   "summary": "HP has identified and remediated multiple externally reported vulnerabilities within HPLIP. The findings affect several software components that could potentially enable elevation of privilege, buffer overflow, and denial of service.",
-   "kind": "vuln",
-   "tags": [
-    "NVD",
-    "CVSS 8.6"
-   ],
-   "source": "nvd",
-   "source_name": "NVD high severity"
-  },
-  {
-   "title": "CVE-2026-123979 (CVSS 8.7)",
-   "cve": "CVE-2026-123979",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-123979",
-   "date": "2026-12-07T21:17:43.117",
-   "summary": "HP has identified and remediated multiple externally reported vulnerabilities within HPLIP. The findings affect several software components that could potentially enable elevation of privilege, buffer overflow, and denial of service.",
-   "kind": "vuln",
-   "tags": [
-    "NVD",
-    "CVSS 8.7"
-   ],
-   "source": "nvd",
-   "source_name": "NVD high severity"
   },
   {
    "title": "LG Energy Solution cyberattack disrupts global production",
@@ -770,26 +980,6 @@
    "source_name": "BleepingComputer"
   },
   {
-   "title": "CISA warns of Microsoft Azure vulnerability exploited in attacks",
-   "url": "https://www.bleepingcomputer.com/news/security/cisa-warns-of-microsoft-azure-vulnerability-exploited-in-attacks/",
-   "date": "2026-12-07T09:34:17+00:00",
-   "summary": "The US Cybersecurity and Infrastructure Security Agency (CISA) ordered government agencies to mitigate a Microsoft Azure API Management (APIM) flaw (tracked as CVE-2026-139934) that has been exploited to steal API credentials. [...]",
-   "kind": "news",
-   "tags": [],
-   "source": "bleeping",
-   "source_name": "BleepingComputer"
-  },
-  {
-   "title": "Microsoft warns of Exchange Server zero-day exploited in attacks",
-   "url": "https://www.bleepingcomputer.com/news/security/microsoft-warns-of-exchange-server-zero-day-exploited-in-attacks/",
-   "date": "2026-12-07T08:30:41+00:00",
-   "summary": "On Sunday, Microsoft shared mitigations for a critical-severity Exchange Server zero-day flaw exploited in cross-site scripting (XSS) attacks targeting Outlook Web Access (OWA) users. [...]",
-   "kind": "news",
-   "tags": [],
-   "source": "bleeping",
-   "source_name": "BleepingComputer"
-  },
-  {
    "title": "Patchwork Hackers Target 123 Organizations in Espionage Campaigns Using BADNEWS Backdoor",
    "url": "https://thehackernews.com/2026/12/patchwork-hackers-target-123.html",
    "date": "2026-12-07T08:28:10+00:00",
@@ -832,46 +1022,6 @@
    ],
    "source": "kev",
    "source_name": "CISA KEV"
-  },
-  {
-   "title": "ArtexPot honeypot exploits ARTEX AI flaws to hack back attackers",
-   "url": "https://www.bleepingcomputer.com/news/security/artexpot-honeypot-exploits-artex-ai-flaws-to-hack-back-attackers/",
-   "date": "2026-12-06T21:27:55+00:00",
-   "summary": "An open-source honeypot called ArtexPot turns the tables on the ARTEX AI pentesting framework by exploiting a flaw in the platform to \"hack back\" and compromise the attacker's environment. [...]",
-   "kind": "news",
-   "tags": [],
-   "source": "bleeping",
-   "source_name": "BleepingComputer"
-  },
-  {
-   "title": "Liberty Mutual investigates data breach after hackers email customers",
-   "url": "https://www.bleepingcomputer.com/news/security/liberty-mutual-investigates-data-breach-after-hackers-email-customers/",
-   "date": "2026-12-06T21:01:30+00:00",
-   "summary": "Liberty Mutual is investigating a data breach involving a third-party vendor after a new data extortion group known as Redwire began emailing customers, claiming to have stolen and leaked their personal information. [...]",
-   "kind": "news",
-   "tags": [],
-   "source": "bleeping",
-   "source_name": "BleepingComputer"
-  },
-  {
-   "title": "Principal Financial Group hit by cyberattack, takes systems offline",
-   "url": "https://www.bleepingcomputer.com/news/security/principal-financial-group-cyberattack-forces-systems-offline/",
-   "date": "2026-12-06T18:36:49+00:00",
-   "summary": "Principal Financial Group suffered a security breach that prompted the company to take all its systems offline, causing service disruptions for customers over the past several days. [...]",
-   "kind": "news",
-   "tags": [],
-   "source": "bleeping",
-   "source_name": "BleepingComputer"
-  },
-  {
-   "title": "FBI urges automated defenses against AI-powered cyberattacks",
-   "url": "https://www.bleepingcomputer.com/news/security/fbi-urges-automated-defenses-against-ai-powered-cyberattacks/",
-   "date": "2026-12-06T17:23:14+00:00",
-   "summary": "The FBI is warning that hackers are using artificial intelligence to automate cyberattacks against government agencies and private sector organizations worldwide, urging defenders to automate incident response to counter the speed of these attacks. [...]",
-   "kind": "news",
-   "tags": [],
-   "source": "bleeping",
-   "source_name": "BleepingComputer"
   },
   {
    "title": "OpenAI and Anthropic Confirm Internet Cryptography Weaknesses Found During AI Model Testing",
@@ -1196,16 +1346,6 @@
    "source_name": "The Hacker News"
   },
   {
-   "title": "Iran-Linked Hackers Escalate Campaign Targeting U.S. and U.K. Water and Energy Systems",
-   "url": "https://thehackernews.com/2026/12/iran-linked-hackers-escalate-campaign.html",
-   "date": "2026-12-03T05:44:47+00:00",
-   "summary": "A pro-Iranian group has been linked to a \"sustained campaign\" targeting internet-exposed industrial control systems (ICS) spanning water, wastewater, and energy organizations in the U.S. and the U.K. The activity has been attributed to a temporary state-backed threat cluster Palo Alto Networks Unit ",
-   "kind": "news",
-   "tags": [],
-   "source": "thn",
-   "source_name": "The Hacker News"
-  },
-  {
    "title": "CVE-2026-87887 · Acronis Acronis Backup: Acronis Acronis Backup Incorrect Authorization Vulnerability",
    "cve": "CVE-2026-87887",
    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-87887",
@@ -1220,16 +1360,6 @@
    "source_name": "CISA KEV"
   },
   {
-   "title": "Google Fixes Android Video Decoder and IMS Flaws That Could Allow RCE Without User Interaction",
-   "url": "https://thehackernews.com/2026/12/google-fixes-android-video-decoder-and.html",
-   "date": "2026-12-02T15:30:43+00:00",
-   "summary": "Three security flaws fixed in Android 17 QPR2 could let an attacker run code on a device without any action from its user, according to the CVE descriptions Google wrote for them. They sit among 85 flaws the company disclosed yesterday in the quarterly release's security notes, and a device is prote",
-   "kind": "news",
-   "tags": [],
-   "source": "thn",
-   "source_name": "The Hacker News"
-  },
-  {
    "title": "Lawmakers Probe Data Security at ID Verification Firms",
    "url": "https://krebsonsecurity.com/2026/12/lawmakers-probe-data-security-at-id-verification-firms/",
    "date": "2026-12-02T15:17:48+00:00",
@@ -1240,26 +1370,6 @@
    "source_name": "Krebs on Security"
   },
   {
-   "title": "HPE Patches Two 10.0-Rated Flaws That Could Allow Full Appliance Takeover and Data Access",
-   "url": "https://thehackernews.com/2026/12/hpe-patches-two-100-rated-flaws-that.html",
-   "date": "2026-12-02T14:57:04+00:00",
-   "summary": "Hewlett Packard Enterprise (HPE) has shipped security updates for two maximum-severity security flaws in Networking Central On-Premises (COP) that, if successfully exploited, could allow an attacker to seize control of affected devices and access sensitive information. The vulnerabilities are listed",
-   "kind": "news",
-   "tags": [],
-   "source": "thn",
-   "source_name": "The Hacker News"
-  },
-  {
-   "title": "New Django4Shell Vulnerability Enables Django RCE via GeoDjango Form Validation",
-   "url": "https://thehackernews.com/2026/12/new-django4shell-vulnerability-enables.html",
-   "date": "2026-12-02T13:30:23+00:00",
-   "summary": "The maintainers of Django have released versions 6.1.4, 6.0.11, and 5.2.20 to address seven security vulnerabilities, including a critical security flaw that could potentially enable remote code execution. The vulnerability, tracked as CVE-2026-124827 (CVSS score: 9.0), has been codenamed Django4she",
-   "kind": "news",
-   "tags": [],
-   "source": "thn",
-   "source_name": "The Hacker News"
-  },
-  {
    "title": "Defense Critical Infrastructure Community Coordination Guide",
    "url": "https://www.cisa.gov/resources-tools/resources/defense-critical-infrastructure-community-coordination-guide",
    "date": "2026-12-02T12:00:00+00:00",
@@ -1268,26 +1378,6 @@
    "tags": [],
    "source": "cisa-adv",
    "source_name": "CISA advisories"
-  },
-  {
-   "title": "Foundational Doesn't Mean Easy: The Security Questions Business Leaders Should Ask About AI",
-   "url": "https://thehackernews.com/2026/12/foundational-doesnt-mean-easy-security.html",
-   "date": "2026-12-02T11:30:00+00:00",
-   "summary": "Almost every time I talk with people about AI, it's being pushed from the top down. Leadership decides the company needs it, and people in HR, finance, legal, and business development are expected to start using new tools. It rarely starts from the bottom up, and that gap shapes how those teams thin",
-   "kind": "news",
-   "tags": [],
-   "source": "thn",
-   "source_name": "The Hacker News"
-  },
-  {
-   "title": "New TZRat Android Malware Silently Hijacks Phones and Streams Victims' Screens",
-   "url": "https://thehackernews.com/2026/12/new-tzrat-android-malware-silently.html",
-   "date": "2026-12-02T09:26:17+00:00",
-   "summary": "Cybersecurity researchers have disclosed details of a new Android malware family called TZRat that's capable of taking control of infected devices and streaming the victim's screen to a remote server. Campaigns distributing the malware have targeted Android device users in Romania and the U.A.E. tow",
-   "kind": "news",
-   "tags": [],
-   "source": "thn",
-   "source_name": "The Hacker News"
   },
   {
    "title": "Nextgen Healthcare Mirth Connect",
@@ -1320,20 +1410,20 @@
    "source_name": "CISA advisories"
   },
   {
-   "title": "CISA Adds Two Known Exploited Vulnerabilities to Catalog",
-   "url": "https://www.cisa.gov/news-events/alerts/2026/11/30/cisa-adds-two-known-exploited-vulnerabilities-catalog",
+   "title": "Defending Against Malicious Use of Agentic Offensive Frameworks",
+   "url": "https://www.cisa.gov/news-events/alerts/2026/11/30/defending-against-malicious-use-agentic-offensive-frameworks",
    "date": "2026-11-30T12:00:00+00:00",
-   "summary": "CISA has added two new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog , based on evidence of active exploitation. CVE-2026-61500 Rejetto HTTP File Server (HFS) Use of Cryptographically Weak Pseudo-Random Number Generator (PRNG) Vulnerability CVE-2026-125160 TYPO3 CMS Informatio",
+   "summary": "Purpose CISA has observed cyber threat actors using agentic offensive frameworks (AOFs), such as ARTEX, Cairn, PentAGI, HexStrike, and Cyber Strike AI, to increase the speed and scale of intrusions relative to traditional offensive cyber campaigns. AOFs are large language model (LLM)-driven offensiv",
    "kind": "news",
    "tags": [],
    "source": "cisa-adv",
    "source_name": "CISA advisories"
   },
   {
-   "title": "Defending Against Malicious Use of Agentic Offensive Frameworks",
-   "url": "https://www.cisa.gov/news-events/alerts/2026/11/30/defending-against-malicious-use-agentic-offensive-frameworks",
+   "title": "CISA Adds Two Known Exploited Vulnerabilities to Catalog",
+   "url": "https://www.cisa.gov/news-events/alerts/2026/11/30/cisa-adds-two-known-exploited-vulnerabilities-catalog",
    "date": "2026-11-30T12:00:00+00:00",
-   "summary": "Purpose CISA has observed cyber threat actors using agentic offensive frameworks (AOFs), such as ARTEX, Cairn, PentAGI, HexStrike, and Cyber Strike AI, to increase the speed and scale of intrusions relative to traditional offensive cyber campaigns. AOFs are large language model (LLM)-driven offensiv",
+   "summary": "CISA has added two new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog , based on evidence of active exploitation. CVE-2026-61500 Rejetto HTTP File Server (HFS) Use of Cryptographically Weak Pseudo-Random Number Generator (PRNG) Vulnerability CVE-2026-125160 TYPO3 CMS Informatio",
    "kind": "news",
    "tags": [],
    "source": "cisa-adv",
@@ -1580,20 +1670,20 @@
    "source_name": "CISA advisories"
   },
   {
-   "title": "Danfoss AK-SM 8xxA Series",
-   "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-328-03",
+   "title": "AutomationDirect C-More EA9 Programming Software",
+   "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-328-01",
    "date": "2026-11-24T12:00:00+00:00",
-   "summary": "View CSAF Summary Successful exploitation of this vulnerability could allow an attacker to execute arbitrary code with webserver privileges. The following versions of Danfoss AK-SM 8xxA Series are affected: AK-SM8xxA &lt;=5.4.0 (CVE-2026-129713) CVSS Vendor Equipment v3 9.8 Danfoss AK-SM8xxA 1 Vulne",
+   "summary": "View CSAF Summary Successful exploitation of this vulnerability could allow attackers to corrupt application memory and cause instability or a crash, potentially leading to arbitrary code execution, if a user is convinced to open a malicious file. The following versions of AutomationDirect C-More EA",
    "kind": "news",
    "tags": [],
    "source": "cisa-adv",
    "source_name": "CISA advisories"
   },
   {
-   "title": "AutomationDirect C-More EA9 Programming Software",
-   "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-328-01",
+   "title": "Danfoss AK-SM 8xxA Series",
+   "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-328-03",
    "date": "2026-11-24T12:00:00+00:00",
-   "summary": "View CSAF Summary Successful exploitation of this vulnerability could allow attackers to corrupt application memory and cause instability or a crash, potentially leading to arbitrary code execution, if a user is convinced to open a malicious file. The following versions of AutomationDirect C-More EA",
+   "summary": "View CSAF Summary Successful exploitation of this vulnerability could allow an attacker to execute arbitrary code with webserver privileges. The following versions of Danfoss AK-SM 8xxA Series are affected: AK-SM8xxA &lt;=5.4.0 (CVE-2026-129713) CVSS Vendor Equipment v3 9.8 Danfoss AK-SM8xxA 1 Vulne",
    "kind": "news",
    "tags": [],
    "source": "cisa-adv",
@@ -1766,6 +1856,16 @@
    "source_name": "CISA KEV"
   },
   {
+   "title": "libumqtt",
+   "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-323-03",
+   "date": "2026-11-19T12:00:00+00:00",
+   "summary": "View CSAF Summary Successful exploitation of this vulnerability could allow a remote attacker to cause a denial of service, memory corruption, or information disclosure. The following versions of libumqtt are affected: libumqtt &lt;=1.1.1 (CVE-2026-125132) CVSS Vendor Equipment v3 8.6 libumqtt libum",
+   "kind": "news",
+   "tags": [],
+   "source": "cisa-adv",
+   "source_name": "CISA advisories"
+  },
+  {
    "title": "Autonomy Logic OpenPLC Runtime",
    "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-323-01",
    "date": "2026-11-19T12:00:00+00:00",
@@ -1780,16 +1880,6 @@
    "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-323-02",
    "date": "2026-11-19T12:00:00+00:00",
    "summary": "View CSAF Summary Successful exploitation of these vulnerabilities could allow an attacker to gain control of the brakes of a trailer, modify the firmware, disable the brake lights, modify the brake conditions or disable other critical safety features. The following versions of Elecbrakes EB2, VM1, ",
-   "kind": "news",
-   "tags": [],
-   "source": "cisa-adv",
-   "source_name": "CISA advisories"
-  },
-  {
-   "title": "libumqtt",
-   "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-323-03",
-   "date": "2026-11-19T12:00:00+00:00",
-   "summary": "View CSAF Summary Successful exploitation of this vulnerability could allow a remote attacker to cause a denial of service, memory corruption, or information disclosure. The following versions of libumqtt are affected: libumqtt &lt;=1.1.1 (CVE-2026-125132) CVSS Vendor Equipment v3 8.6 libumqtt libum",
    "kind": "news",
    "tags": [],
    "source": "cisa-adv",
@@ -1871,96 +1961,6 @@
    ],
    "source": "kev",
    "source_name": "CISA KEV"
-  },
-  {
-   "title": "Siemens Industrial Automation Software Products",
-   "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-321-03",
-   "date": "2026-11-17T12:00:00+00:00",
-   "summary": "View CSAF Summary On October 21, 2026, the Node.js project released security updates addressing a critical vulnerability in the Brotli decoder bundled with Node.js, commonly referred to as \"Node2Shell\" (tracked as CVE-2026-111497). The vulnerability is an out-of-bounds write that could allow a remot",
-   "kind": "news",
-   "tags": [],
-   "source": "cisa-adv",
-   "source_name": "CISA advisories"
-  },
-  {
-   "title": "Siemens .NET Client Library for SIMATIC S7 Webserver API",
-   "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-321-02",
-   "date": "2026-11-17T12:00:00+00:00",
-   "summary": "View CSAF Summary .NET Client Library for SIMATIC S7 Webserver API contains multiple vulnerabilities that could allow an attacker to obtain sensitive information or write arbitrary files outside the intended download directory. Siemens has released a new version for .NET Client Library for SIMATIC S",
-   "kind": "news",
-   "tags": [],
-   "source": "cisa-adv",
-   "source_name": "CISA advisories"
-  },
-  {
-   "title": "Siemens RUGGEDCOM APE1808",
-   "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-321-07",
-   "date": "2026-11-17T12:00:00+00:00",
-   "summary": "View CSAF Summary Fortinet has published information on a Double Free vulnerability in FortiOS. This advisory lists the related Siemens Industrial products. Siemens recommends to update Fortigate NGFW to V7.6.9 or later following the secure update recommendation procedure. Contact customer support t",
-   "kind": "news",
-   "tags": [],
-   "source": "cisa-adv",
-   "source_name": "CISA advisories"
-  },
-  {
-   "title": "Siemens Mendix Studio Pro",
-   "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-321-05",
-   "date": "2026-11-17T12:00:00+00:00",
-   "summary": "View CSAF Summary Mendix Studio Pro contains multiple vulnerabilities in the MCP Server, that could allow an attacker with network access to interact with the server remotely or trick a user's browser into sending unauthorized requests, potentially leading to unauthorized data access, tool execution",
-   "kind": "news",
-   "tags": [],
-   "source": "cisa-adv",
-   "source_name": "CISA advisories"
-  },
-  {
-   "title": "Siemens meta-iot2050",
-   "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-321-11",
-   "date": "2026-11-17T12:00:00+00:00",
-   "summary": "View CSAF Summary meta-iot2050 (https://github.com/siemens/meta-iot2050) from V01.03.01 contains a Command Injection vulnerability in the firmware update tool that could allow an attacker which is able to manipulate a configuration file to have arbitrary commands run as root. Siemens is preparing fi",
-   "kind": "news",
-   "tags": [],
-   "source": "cisa-adv",
-   "source_name": "CISA advisories"
-  },
-  {
-   "title": "CISA Adds One Known Exploited Vulnerability to Catalog",
-   "url": "https://www.cisa.gov/news-events/alerts/2026/11/17/cisa-adds-one-known-exploited-vulnerability-catalog",
-   "date": "2026-11-17T12:00:00+00:00",
-   "summary": "CISA has added one new vulnerability to its&nbsp; Known Exploited Vulnerabilities (KEV) Catalog , based on evidence of active exploitation. CVE-2026-115731 Perforce Puppet Enterprise Deserialization of Untrusted Data Vulnerability This type of vulnerability is a frequent attack vector for malicious ",
-   "kind": "news",
-   "tags": [],
-   "source": "cisa-adv",
-   "source_name": "CISA advisories"
-  },
-  {
-   "title": "Dorsett Controls InfoScan",
-   "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-321-01",
-   "date": "2026-11-17T12:00:00+00:00",
-   "summary": "View CSAF Summary Successful exploitation of these vulnerabilities could allow an attacker to retrieve sensitive system information, access application data without authorization, recover stored credentials, or intercept and manipulate network communications. The following versions of Dorsett Contro",
-   "kind": "news",
-   "tags": [],
-   "source": "cisa-adv",
-   "source_name": "CISA advisories"
-  },
-  {
-   "title": "Siemens Industrial Software Products",
-   "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-321-04",
-   "date": "2026-11-17T12:00:00+00:00",
-   "summary": "View CSAF Summary On October 21, 2026, the Node.js project released security updates addressing a critical vulnerability in the Brotli decoder bundled with Node.js, commonly referred to as \"Node2Shell\" (tracked as CVE-2026-111497). The vulnerability is an out-of-bounds write that could allow a remot",
-   "kind": "news",
-   "tags": [],
-   "source": "cisa-adv",
-   "source_name": "CISA advisories"
-  },
-  {
-   "title": "Siemens SIMATIC",
-   "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-321-08",
-   "date": "2026-11-17T12:00:00+00:00",
-   "summary": "View CSAF Summary The products listed below contain an authentication bypass vulnerability that could allow an on-path attacker to take over the session of a legitimate user and execute arbitrary code with the privileges of the victim user. Siemens is preparing fixes and recommends specific mitigati",
-   "kind": "news",
-   "tags": [],
-   "source": "cisa-adv",
-   "source_name": "CISA advisories"
   },
   {
    "title": "CVE-2026-115731 · Perforce Puppet Enterprise: Perforce Puppet Enterprise Deserialization of Untrusted Data Vulnerability",
