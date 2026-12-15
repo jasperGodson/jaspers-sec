@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T13:41:46.349180+00:00",
+ "updated": "2026-12-15T11:56:30.761235+00:00",
  "sources": [
   {
    "id": "kev",
@@ -60,53 +60,119 @@
  ],
  "items": [
   {
-   "title": "CVE-2026-5763 (CVSS 7.8)",
-   "cve": "CVE-2026-5763",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-5763",
-   "date": "2026-12-14T13:17:56.307",
-   "summary": "A heap buffer overflow vulnerability was found in QEMU. A time-of-check-time-of-use (TOCTOU) race condition on the virtio-scsi cdb_size configuration field, when an IOThread is configured, allows a guest to overflow the SCSI request buffer by up to 211 bytes with attacker-controlled data, potentiall",
+   "title": "Woolworths reports $180 million sales loss after cyberattacks",
+   "url": "https://www.bleepingcomputer.com/news/security/woolworths-reports-180-million-sales-loss-after-cyberattacks/",
+   "date": "2026-12-15T11:14:19+00:00",
+   "summary": "Australian retail giant Woolworths reported $180 million in sales losses after a cyberattack forced it to shut down online shopping last week. [...]",
+   "kind": "news",
+   "tags": [],
+   "source": "bleeping",
+   "source_name": "BleepingComputer"
+  },
+  {
+   "title": "CVE-2026-75790 (CVSS 8.7)",
+   "cve": "CVE-2026-75790",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-75790",
+   "date": "2026-12-15T10:20:08.263",
+   "summary": "Unvalidated SQL table identifiers in inventory data retrieval, combined with an AJAX authentication bypass, allow unauthenticated disclosure of arbitrary database tables. Affects Pandora ITSM 5.0.109-260603.",
    "kind": "vuln",
    "tags": [
     "NVD",
-    "CVSS 7.8"
+    "CVSS 8.7"
    ],
    "source": "nvd",
    "source_name": "NVD high severity"
   },
   {
-   "title": "CVE-2026-151424 (CVSS 7.6)",
-   "cve": "CVE-2026-151424",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-151424",
-   "date": "2026-12-14T13:17:55.280",
-   "summary": "ProcessWire before 3.0.260 contains a stored cross-site scripting vulnerability in ProcessPageAdd::executeNavJSON() that builds Add New bookmark labels from unencoded page titles. Authenticated users who can edit a bookmarked page's title can inject event-handler HTML that executes JavaScript in an ",
+   "title": "CVE-2026-75789 (CVSS 9.2)",
+   "cve": "CVE-2026-75789",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-75789",
+   "date": "2026-12-15T10:20:08.120",
+   "summary": "Missing destination and file type validation in the file uploader, combined with an AJAX authentication bypass, allows unauthenticated arbitrary file writes and remote code execution on deployments that execute uploaded files. Affects Pandora ITSM 5.0.109-260603.",
    "kind": "vuln",
    "tags": [
     "NVD",
-    "CVSS 7.6"
+    "CVSS 9.2"
    ],
    "source": "nvd",
    "source_name": "NVD high severity"
   },
   {
-   "title": "CVE-2026-151423 (CVSS 8.1)",
-   "cve": "CVE-2026-151423",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-151423",
-   "date": "2026-12-14T13:17:55.087",
-   "summary": "Wiredoor before 1.8.3 contains an nginx configuration injection vulnerability that allows non-admin node token holders to inject location directives via the skipAuthRoutes field. Attackers can send crafted lines with curly braces to POST /api/cli/expose/http, adding an unauthenticated regex catch-al",
+   "title": "CVE-2026-75788 (CVSS 9.3)",
+   "cve": "CVE-2026-75788",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-75788",
+   "date": "2026-12-15T10:20:07.993",
+   "summary": "A hardcoded shared secret and missing authentication checks in the chat API allow unauthenticated access to chat data and operations. Affects Pandora ITSM 5.0.109-260603.",
    "kind": "vuln",
    "tags": [
     "NVD",
-    "CVSS 8.1"
+    "CVSS 9.3"
    ],
    "source": "nvd",
    "source_name": "NVD high severity"
   },
   {
-   "title": "CVE-2026-151116 (CVSS 10.0)",
-   "cve": "CVE-2026-151116",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-151116",
-   "date": "2026-12-14T13:17:54.030",
-   "summary": "A flaw has been found in TRENDnet TEW-635BRM up to 20261115. Affected by this vulnerability is an unknown functionality of the component mini_httpd. Executing a manipulation can lead to out-of-bounds write. It is possible to launch the attack remotely. The exploit has been published and may be used.",
+   "title": "CVE-2026-75787 (CVSS 7.7)",
+   "cve": "CVE-2026-75787",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-75787",
+   "date": "2026-12-15T10:20:07.853",
+   "summary": "Unescaped incident macros in command execution workflows allow authenticated remote code execution when a matching workflow is configured. Affects Pandora ITSM 5.0.109-260603.",
+   "kind": "vuln",
+   "tags": [
+    "NVD",
+    "CVSS 7.7"
+   ],
+   "source": "nvd",
+   "source_name": "NVD high severity"
+  },
+  {
+   "title": "CVE-2026-152155 (CVSS 7.5)",
+   "cve": "CVE-2026-152155",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-152155",
+   "date": "2026-12-15T10:20:07.680",
+   "summary": "XWiki Platform is a generic wiki platform.\n\n\n\nOn a wiki configured to let users request to join it, a user can put a script in the comment of their join request, and it runs in the browser of the administrator who opens the list of join requests. This stored cross-site scripting allows the attacker ",
+   "kind": "vuln",
+   "tags": [
+    "NVD",
+    "CVSS 7.5"
+   ],
+   "source": "nvd",
+   "source_name": "NVD high severity"
+  },
+  {
+   "title": "CVE-2026-152130 (CVSS 7.2)",
+   "cve": "CVE-2026-152130",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-152130",
+   "date": "2026-12-15T10:20:06.853",
+   "summary": "The Directorist plugin for WordPress is vulnerable to PHP Object Injection in all versions up to and including 8.7.3, through the directorist_import_listings AJAX action. The maybe_unserialize_csv_string() method in includes/classes/class-tools.php calls maybe_unserialize twice on raw CSV cell conte",
+   "kind": "vuln",
+   "tags": [
+    "NVD",
+    "CVSS 7.2"
+   ],
+   "source": "nvd",
+   "source_name": "NVD high severity"
+  },
+  {
+   "title": "CVE-2026-151635 (CVSS 7.5)",
+   "cve": "CVE-2026-151635",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-151635",
+   "date": "2026-12-15T10:20:06.650",
+   "summary": "The Groundhogg — AI CRM, Newsletters, and Marketing Automation plugin for WordPress is vulnerable to Local File Inclusion in all versions up to, and including, 4.14.1 via the 'meta.template' parameter parameter. This makes it possible for authenticated attackers, with custom-level access and above, ",
+   "kind": "vuln",
+   "tags": [
+    "NVD",
+    "CVSS 7.5"
+   ],
+   "source": "nvd",
+   "source_name": "NVD high severity"
+  },
+  {
+   "title": "CVE-2026-151621 (CVSS 10.0)",
+   "cve": "CVE-2026-151621",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-151621",
+   "date": "2026-12-15T10:20:06.320",
+   "summary": "A weakness has been identified in Belkin F7D4301 1.00.30. This issue affects some unknown processing of the component HTTP Web Management Server. This manipulation causes missing authentication. The attack may be initiated remotely. The exploit has been made available to the public and could be used",
    "kind": "vuln",
    "tags": [
     "NVD",
@@ -116,11 +182,25 @@
    "source_name": "NVD high severity"
   },
   {
-   "title": "CVE-2026-151115 (CVSS 9.9)",
-   "cve": "CVE-2026-151115",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-151115",
-   "date": "2026-12-14T13:17:53.780",
-   "summary": "A vulnerability was detected in TRENDnet TEW-635BRM 1.00.1C. Affected is the function vi_save of the file setup.cgi. Performing a manipulation of the argument savetopath/outlog_Display results in file inclusion. It is possible to initiate the attack remotely. The exploit is now public and may be use",
+   "title": "CVE-2026-151619 (CVSS 9.1)",
+   "cve": "CVE-2026-151619",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-151619",
+   "date": "2026-12-15T10:20:05.550",
+   "summary": "A vulnerability was identified in D-Link DIR-651 1.10NA B02. This affects the function callback_ccp_cfg_op of the file /cfg_op.ccp?ccp_act=save of the component ncc. The manipulation of the argument ccp_act leads to incorrect authorization. The attack can be initiated remotely. The exploit is public",
+   "kind": "vuln",
+   "tags": [
+    "NVD",
+    "CVSS 9.1"
+   ],
+   "source": "nvd",
+   "source_name": "NVD high severity"
+  },
+  {
+   "title": "CVE-2026-151616 (CVSS 9.9)",
+   "cve": "CVE-2026-151616",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-151616",
+   "date": "2026-12-15T10:20:04.557",
+   "summary": "A vulnerability has been found in D-Link DIR-651 1.10NA B02. Affected is the function callback_ccp_get_set of the file /get_set.ccp of the component ncc. Such manipulation of the argument loginInfo_Password_1.1.1.0.0 leads to incorrect authorization. The attack may be performed from remote. The expl",
    "kind": "vuln",
    "tags": [
     "NVD",
@@ -130,11 +210,463 @@
    "source_name": "NVD high severity"
   },
   {
-   "title": "CVE-2026-151114 (CVSS 7.3)",
-   "cve": "CVE-2026-151114",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-151114",
-   "date": "2026-12-14T13:17:53.477",
-   "summary": "A security vulnerability has been detected in BeikeShop up to 2.0.0.32. This impacts the function verifyAndChangePassword of the file beike/Shop/Services/AccountService.php of the component Password Recovery. Such manipulation of the argument code leads to incorrect comparison. The attack may be per",
+   "title": "CVE-2026-151571 (CVSS 10.0)",
+   "cve": "CVE-2026-151571",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-151571",
+   "date": "2026-12-15T10:20:03.577",
+   "summary": "A vulnerability was determined in D-Link DIR-651 1.10NA B02. This vulnerability affects unknown code of the file /mp_mode.ccp. This manipulation of the argument resetLed causes missing authorization. The attack can be initiated remotely. The exploit has been publicly disclosed and may be utilized.",
+   "kind": "vuln",
+   "tags": [
+    "NVD",
+    "CVSS 10.0"
+   ],
+   "source": "nvd",
+   "source_name": "NVD high severity"
+  },
+  {
+   "title": "CVE-2026-151570 (CVSS 8.3)",
+   "cve": "CVE-2026-151570",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-151570",
+   "date": "2026-12-15T10:20:03.260",
+   "summary": "A vulnerability was found in Linksys WRT320N 1.0.05.002. This affects an unknown part of the file /tmUnblock.cgi of the component httpd. The manipulation results in missing authorization. It is possible to launch the attack remotely. The exploit has been made public and could be used.",
+   "kind": "vuln",
+   "tags": [
+    "NVD",
+    "CVSS 8.3"
+   ],
+   "source": "nvd",
+   "source_name": "NVD high severity"
+  },
+  {
+   "title": "CVE-2026-151568 (CVSS 10.0)",
+   "cve": "CVE-2026-151568",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-151568",
+   "date": "2026-12-15T10:20:02.650",
+   "summary": "A flaw has been found in D-Link DIR-505L 1.03.B07. Affected by this vulnerability is an unknown functionality of the component HNAP Interface. Executing a manipulation can lead to incorrect authorization. The attack may be performed from remote. The exploit has been published and may be used.",
+   "kind": "vuln",
+   "tags": [
+    "NVD",
+    "CVSS 10.0"
+   ],
+   "source": "nvd",
+   "source_name": "NVD high severity"
+  },
+  {
+   "title": "CVE-2026-149849 (CVSS 7.5)",
+   "cve": "CVE-2026-149849",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-149849",
+   "date": "2026-12-15T10:19:58.813",
+   "summary": "TYPO3 determined the application context from the environment variable HTTP_TYPO3_CONTEXT as a fallback. With common server APIs such as mod_php, CGI and PHP-FPM, this variable is populated from the TYPO3-Context HTTP request header. A client could therefore switch any request to the Development con",
+   "kind": "vuln",
+   "tags": [
+    "NVD",
+    "CVSS 7.5"
+   ],
+   "source": "nvd",
+   "source_name": "NVD high severity"
+  },
+  {
+   "title": "CVE-2026-149825 (CVSS 7.1)",
+   "cve": "CVE-2026-149825",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-149825",
+   "date": "2026-12-15T10:19:58.420",
+   "summary": "Extbase merged all FlexForm values below settings, view and persistence of a plugin content element into the plugin configuration, including keys that the FlexForm data structure does not define. Backend users with access to an Extbase plugin content element could send such values in a crafted reque",
+   "kind": "vuln",
+   "tags": [
+    "NVD",
+    "CVSS 7.1"
+   ],
+   "source": "nvd",
+   "source_name": "NVD high severity"
+  },
+  {
+   "title": "CVE-2026-149821 (CVSS 8.7)",
+   "cve": "CVE-2026-149821",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-149821",
+   "date": "2026-12-15T10:19:58.283",
+   "summary": "Placeholders in finisher options of the form framework are resolved without restricting the property path. Besides getters, this also calls any public method whose name matches a path segment. A backend user who can configure finisher options can use this to read server parameters, including environ",
+   "kind": "vuln",
+   "tags": [
+    "NVD",
+    "CVSS 8.7"
+   ],
+   "source": "nvd",
+   "source_name": "NVD high severity"
+  },
+  {
+   "title": "CVE-2026-149355 (CVSS 8.6)",
+   "cve": "CVE-2026-149355",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-149355",
+   "date": "2026-12-15T10:19:58.113",
+   "summary": "Shopware 6 contained an SQL injection vulnerability in\nthe Store API. An unauthenticated remote attacker with a valid Sales Channel\naccess key could have been able to manipulate a database query and potentially\naccess sensitive data or admin access. Patched versions and backports via\nSecurity Plugin",
+   "kind": "vuln",
+   "tags": [
+    "NVD",
+    "CVSS 8.6"
+   ],
+   "source": "nvd",
+   "source_name": "NVD high severity"
+  },
+  {
+   "title": "CVE-2026-149353 (CVSS 10.0)",
+   "cve": "CVE-2026-149353",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-149353",
+   "date": "2026-12-15T10:19:57.950",
+   "summary": "The alternative login for the factory reset accepts a\nfixed response outside the reset window. An unauthenticated attacker who reaches the management port deletes all management accounts, after which a default SUPER_ADMIN account applies that is identical on every device.",
+   "kind": "vuln",
+   "tags": [
+    "NVD",
+    "CVSS 10.0"
+   ],
+   "source": "nvd",
+   "source_name": "NVD high severity"
+  },
+  {
+   "title": "CVE-2026-149352 (CVSS 9.9)",
+   "cve": "CVE-2026-149352",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-149352",
+   "date": "2026-12-15T10:19:57.773",
+   "summary": "An enrolled client system passes an XPath filter that the connector evaluates with document access enabled. Through it the client reads the management key store from an internal service that requires no authentication and issues itself a token with the role SUPER_ADMIN.",
+   "kind": "vuln",
+   "tags": [
+    "NVD",
+    "CVSS 9.9"
+   ],
+   "source": "nvd",
+   "source_name": "NVD high severity"
+  },
+  {
+   "title": "CVE-2026-141968 (CVSS 8.4)",
+   "cve": "CVE-2026-141968",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-141968",
+   "date": "2026-12-15T10:19:56.993",
+   "summary": "Joomla Extension - astroidframe.work - Privileged stored XSS in article type fields in Astroid Template Framework extension 2.0.0-3.6.2 - The article type fields (audio, video, gallery, quote, review) were stored without proper filtering and rendered without output escaping, allowing users with arti",
+   "kind": "vuln",
+   "tags": [
+    "NVD",
+    "CVSS 8.4"
+   ],
+   "source": "nvd",
+   "source_name": "NVD high severity"
+  },
+  {
+   "title": "CVE-2026-141189 (CVSS 8.7)",
+   "cve": "CVE-2026-141189",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-141189",
+   "date": "2026-12-15T10:19:56.850",
+   "summary": "During validation, SiVa retrieves URLs taken from the \nsubmitted document, the Authority Information Access (AIA, caIssuers) \nURL of certificates and the signature policy document URL. These URLs \nare retrieved before the certificate is known to be trusted.\n\n\n\n\nBefore 3.11.2, this retrieval did not ",
+   "kind": "vuln",
+   "tags": [
+    "NVD",
+    "CVSS 8.7"
+   ],
+   "source": "nvd",
+   "source_name": "NVD high severity"
+  },
+  {
+   "title": "CVE-2026-139814 (CVSS 7.7)",
+   "cve": "CVE-2026-139814",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-139814",
+   "date": "2026-12-15T10:19:56.467",
+   "summary": "A flaw was found in Migration Toolkit for Virtualization (MTV) in the forklift-api component. The admission webhook server does not verify the identity of callers, and its ClusterIP Service is reachable from any pod in the cluster. A remote attacker with a foothold pod in the cluster and no role bin",
+   "kind": "vuln",
+   "tags": [
+    "NVD",
+    "CVSS 7.7"
+   ],
+   "source": "nvd",
+   "source_name": "NVD high severity"
+  },
+  {
+   "title": "CVE-2026-138254 (CVSS 9.2)",
+   "cve": "CVE-2026-138254",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-138254",
+   "date": "2026-12-15T10:19:56.317",
+   "summary": "Finisher options in the form framework resolve placeholders a second time, after the submitted form values have already been put in. An attacker can submit a placeholder such as {request.serverParams} in a form field that a finisher option references, for example the confirmation message or the subj",
+   "kind": "vuln",
+   "tags": [
+    "NVD",
+    "CVSS 9.2"
+   ],
+   "source": "nvd",
+   "source_name": "NVD high severity"
+  },
+  {
+   "title": "CVE-2026-136770 (CVSS 7.5)",
+   "cve": "CVE-2026-136770",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-136770",
+   "date": "2026-12-15T10:19:55.877",
+   "summary": "In Eclipse Mojarra versions 2.3.3.102 through 4.0.31, 4.1.0 through 4.1.22 and 5.0.0-M1 through 5.0.0-M14, an application which defines a Faces Flow, or otherwise enables the URL client window mode, accepts request parameters which let an anonymous client exhaust the server. The flow return depth pa",
+   "kind": "vuln",
+   "tags": [
+    "NVD",
+    "CVSS 7.5"
+   ],
+   "source": "nvd",
+   "source_name": "NVD high severity"
+  },
+  {
+   "title": "CVE-2026-132146 (CVSS 8.7)",
+   "cve": "CVE-2026-132146",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-132146",
+   "date": "2026-12-15T10:19:53.720",
+   "summary": "Disclosure of confidential information in the Kubysoft API (api.kubysoft.com). The /app endpoint returns an error in JSON format if the DBToken parameter is invalid or empty. The response includes database credentials, the SQL query used, and internal application details. A remote attacker can obtai",
+   "kind": "vuln",
+   "tags": [
+    "NVD",
+    "CVSS 8.7"
+   ],
+   "source": "nvd",
+   "source_name": "NVD high severity"
+  },
+  {
+   "title": "CVE-2026-119789 (CVSS 9.1)",
+   "cve": "CVE-2026-119789",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-119789",
+   "date": "2026-12-15T10:19:51.943",
+   "summary": "A flaw was found in kubev2v/forklift, the upstream of Red Hat Migration Toolkit for Virtualization (MTV). A Provider's spec.secret field is an ObjectReference that carries its own namespace, and neither the provider validating webhook nor the provider controller verifies that the referenced Secret b",
+   "kind": "vuln",
+   "tags": [
+    "NVD",
+    "CVSS 9.1"
+   ],
+   "source": "nvd",
+   "source_name": "NVD high severity"
+  },
+  {
+   "title": "CVE-2026-116521 (CVSS 7.2)",
+   "cve": "CVE-2026-116521",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-116521",
+   "date": "2026-12-15T10:19:51.733",
+   "summary": "The Shutter Reloaded plugin for WordPress is vulnerable to Stored DOM-Based Cross-Site Scripting via the 'comment (title attribute within link in comment body)' parameter in all versions up to, and including, 2.6 due to insufficient input sanitization and output escaping. This makes it possible for ",
+   "kind": "vuln",
+   "tags": [
+    "NVD",
+    "CVSS 7.2"
+   ],
+   "source": "nvd",
+   "source_name": "NVD high severity"
+  },
+  {
+   "title": "CVE-2026-111743 (CVSS 8.8)",
+   "cve": "CVE-2026-111743",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-111743",
+   "date": "2026-12-15T10:19:51.250",
+   "summary": "The Hotel Booking Lite theme for WordPress is vulnerable to arbitrary file upload in versions up to, and including, 2.5.2. This is due to the hotel_booking_lite_install_and_activate_plugin() AJAX handler being registered at wp_ajax_hotel_booking_lite_install_and_activate_plugin with no capability ch",
+   "kind": "vuln",
+   "tags": [
+    "NVD",
+    "CVSS 8.8"
+   ],
+   "source": "nvd",
+   "source_name": "NVD high severity"
+  },
+  {
+   "title": "CVE-2026-111742 (CVSS 8.8)",
+   "cve": "CVE-2026-111742",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-111742",
+   "date": "2026-12-15T10:19:51.053",
+   "summary": "The Mobile Repair Zone theme for WordPress is vulnerable to arbitrary file upload due to a missing capability check and missing nonce verification on the mobile_repair_zone_install_and_activate_plugin() AJAX handler in versions up to, and including, 2.5.8. The handler registered via wp_ajax_mobile_r",
+   "kind": "vuln",
+   "tags": [
+    "NVD",
+    "CVSS 8.8"
+   ],
+   "source": "nvd",
+   "source_name": "NVD high severity"
+  },
+  {
+   "title": "CVE-2026-110006 (CVSS 8.8)",
+   "cve": "CVE-2026-110006",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-110006",
+   "date": "2026-12-15T10:19:50.837",
+   "summary": "The Kids Online Store theme for WordPress is vulnerable to Arbitrary File Upload in all versions up to, and including, 1.0.0 via the kids_online_store_install_and_activate_plugin function. This is due to missing capability check and nonce verification on the kids_online_store_install_and_activate_pl",
+   "kind": "vuln",
+   "tags": [
+    "NVD",
+    "CVSS 8.8"
+   ],
+   "source": "nvd",
+   "source_name": "NVD high severity"
+  },
+  {
+   "title": "CVE-2026-107111 (CVSS 9.3)",
+   "cve": "CVE-2026-107111",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-107111",
+   "date": "2026-12-15T10:19:50.557",
+   "summary": "Missing object-level authorization and unrestricted field updates in the unauthenticated chat API allow access, modification and deletion of rooms and messages, including forged authors. Affects Pandora ITSM 5.0.109-260603.",
+   "kind": "vuln",
+   "tags": [
+    "NVD",
+    "CVSS 9.3"
+   ],
+   "source": "nvd",
+   "source_name": "NVD high severity"
+  },
+  {
+   "title": "CVE-2026-107110 (CVSS 7.1)",
+   "cve": "CVE-2026-107110",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-107110",
+   "date": "2026-12-15T10:19:50.417",
+   "summary": "Unrestricted URL fetching in external file downloads allows authenticated users to retrieve resources from internal services and other destinations reachable by the server. Affects Pandora ITSM 5.0.109-260603.",
+   "kind": "vuln",
+   "tags": [
+    "NVD",
+    "CVSS 7.1"
+   ],
+   "source": "nvd",
+   "source_name": "NVD high severity"
+  },
+  {
+   "title": "CVE-2026-107109 (CVSS 9.3)",
+   "cve": "CVE-2026-107109",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-107109",
+   "date": "2026-12-15T10:19:50.247",
+   "summary": "Request-controlled authentication exceptions in the AJAX dispatcher allow unauthenticated access to protected application functions. Affects Pandora ITSM 5.0.109-260603.",
+   "kind": "vuln",
+   "tags": [
+    "NVD",
+    "CVSS 9.3"
+   ],
+   "source": "nvd",
+   "source_name": "NVD high severity"
+  },
+  {
+   "title": "CVE-2026-104731 (CVSS 8.1)",
+   "cve": "CVE-2026-104731",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-104731",
+   "date": "2026-12-15T10:19:49.587",
+   "summary": "The Realtyna Organic IDX plugin + WPL Real Estate plugin for WordPress is vulnerable to arbitrary file deletion due to insufficient file path validation in the delete function in all versions up to, and including, 5.6.1. This makes it possible for authenticated attackers, with author-level access an",
+   "kind": "vuln",
+   "tags": [
+    "NVD",
+    "CVSS 8.1"
+   ],
+   "source": "nvd",
+   "source_name": "NVD high severity"
+  },
+  {
+   "title": "CVE-2026-102440 (CVSS 9.9)",
+   "cve": "CVE-2026-102440",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-102440",
+   "date": "2026-12-15T10:19:49.400",
+   "summary": "An out-of-bounds write vulnerability (CWE-787) in the Matter bridge service of the Bosch Smart Home Controller II (BSHC2) firmware versions 10.21 before 10.37.6721-6215 allows an attacker on the same local network to execute arbitrary code on the device via TCP port 2324. Code execution occurs in th",
+   "kind": "vuln",
+   "tags": [
+    "NVD",
+    "CVSS 9.9"
+   ],
+   "source": "nvd",
+   "source_name": "NVD high severity"
+  },
+  {
+   "title": "Microsoft warns of freezes, performance issues on PCs without TPM",
+   "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-warns-of-performance-issues-after-november-windows-updates/",
+   "date": "2026-12-15T09:54:27+00:00",
+   "summary": "Microsoft warned customers on Monday that systems without a Trusted Platform Module (TPM) 2.0 may experience performance issues and freezes after installing the November 2026 security updates. [...]",
+   "kind": "news",
+   "tags": [],
+   "source": "bleeping",
+   "source_name": "BleepingComputer"
+  },
+  {
+   "title": "Self-Spreading Worm Exploits Critical ASP.NET RCE Flaw to Infect Microsoft IIS Servers",
+   "url": "https://thehackernews.com/2026/12/self-spreading-worm-exploits-critical.html",
+   "date": "2026-12-15T09:27:30+00:00",
+   "summary": "Cybersecurity researchers have disclosed details of a self-spreading worm that exploits the newly patched critical Microsoft ASP.NET flaw to breach vulnerable servers. The worm, according to ESET, exploits CVE-2026-142748 (CVSS score: 9.8), also known as NemesIIS, which allows unauthenticated remote",
+   "kind": "news",
+   "tags": [],
+   "source": "thn",
+   "source_name": "The Hacker News"
+  },
+  {
+   "title": "Hackers automate NemesIIS exploitation with self-spreading malware",
+   "url": "https://www.bleepingcomputer.com/news/security/hackers-automate-nemesiis-exploitation-with-self-spreading-malware/",
+   "date": "2026-12-15T08:55:30+00:00",
+   "summary": "New attacks are using self-spreading malware to scan for and exploit Microsoft IIS and ASP.NET systems vulnerable to the critical NemesIIS vulnerability tracked as CVE-2026-142748. [...]",
+   "kind": "news",
+   "tags": [],
+   "source": "bleeping",
+   "source_name": "BleepingComputer"
+  },
+  {
+   "title": "Microsoft pushes emergency hotpatch for Windows startup issues",
+   "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-releases-out-of-band-hotpatch-to-fix-windows-startup-issues/",
+   "date": "2026-12-15T08:47:51+00:00",
+   "summary": "Microsoft is rolling out emergency hotpatch updates to address Windows startup failures on devices with KB5135659, KB5143587, or KB5143900 December 2026 hotpatch updates installed. [...]",
+   "kind": "news",
+   "tags": [],
+   "source": "bleeping",
+   "source_name": "BleepingComputer"
+  },
+  {
+   "title": "19 Malicious Firefox Extensions Target Corporate Banking Passwords, Cookies, and One-Time Codes",
+   "url": "https://thehackernews.com/2026/12/19-malicious-firefox-extensions-target.html",
+   "date": "2026-12-15T08:46:42+00:00",
+   "summary": "Cybersecurity researchers have discovered a set of 19 malicious add-ons for Mozilla Firefox that's designed to steal banking credentials from Banco do Brasil corporate customers. The add-ons, available on the official add-ons site, pose as diagnostic tools to trick users into installing them, accord",
+   "kind": "news",
+   "tags": [],
+   "source": "thn",
+   "source_name": "The Hacker News"
+  },
+  {
+   "title": "Barnes & Noble discloses data breach exposing customer info",
+   "url": "https://www.bleepingcomputer.com/news/security/barnes-and-noble-discloses-data-breach-exposing-customer-info/",
+   "date": "2026-12-15T07:29:12+00:00",
+   "summary": "US retail bookstore chain giant Barnes & Noble has warned customers that their data was exposed after hackers breached one of its service providers. [...]",
+   "kind": "news",
+   "tags": [],
+   "source": "bleeping",
+   "source_name": "BleepingComputer"
+  },
+  {
+   "title": "CVE-2026-152117 (CVSS 7.5)",
+   "cve": "CVE-2026-152117",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-152117",
+   "date": "2026-12-15T07:17:57.487",
+   "summary": "In the Zephyr TCP stack, tcp_queue_recv_data() trims overlapping data from the out-of-order reassembly queue using an offset computed from the last fragment of the chain but applies it to the head fragment. The resulting sequence gap makes check_seq_list() reject the chain, and the queue is freed an",
+   "kind": "vuln",
+   "tags": [
+    "NVD",
+    "CVSS 7.5"
+   ],
+   "source": "nvd",
+   "source_name": "NVD high severity"
+  },
+  {
+   "title": "CVE-2026-152115 (CVSS 8.7)",
+   "cve": "CVE-2026-152115",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-152115",
+   "date": "2026-12-15T07:17:57.327",
+   "summary": "XWiki Pro Macros is a set of macros for XWiki. Pro Macros is not bundled with XWiki Standard by default and must be installed manually; only instances where it is installed are affected.\n\n\n\nAny user, including guests, can cause high CPU usage or out of memory errors on the server through the service",
+   "kind": "vuln",
+   "tags": [
+    "NVD",
+    "CVSS 8.7"
+   ],
+   "source": "nvd",
+   "source_name": "NVD high severity"
+  },
+  {
+   "title": "CVE-2026-151566 (CVSS 7.1)",
+   "cve": "CVE-2026-151566",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-151566",
+   "date": "2026-12-15T07:17:56.630",
+   "summary": "A weakness has been identified in e-m-b-a emba up to 2.0.5-ice-edt. This affects the function radare_decompilation of the file modules/S15_radare_decompile_checks.sh of the component S15 Radare2 Decompilation Module. This manipulation causes os command injection. Remote exploitation of the attack is",
+   "kind": "vuln",
+   "tags": [
+    "NVD",
+    "CVSS 7.1"
+   ],
+   "source": "nvd",
+   "source_name": "NVD high severity"
+  },
+  {
+   "title": "CVE-2026-151564 (CVSS 7.3)",
+   "cve": "CVE-2026-151564",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-151564",
+   "date": "2026-12-15T07:17:54.940",
+   "summary": "A vulnerability was identified in Tencent RapidJSON 1.1.0. The affected element is the function GenericSchemaValidator::AppendToken in the library include/rapidjson/schema.h of the component Schema Validation. The manipulation leads to integer overflow. The attack may be initiated remotely. The pull",
    "kind": "vuln",
    "tags": [
     "NVD",
@@ -144,109 +676,11 @@
    "source_name": "NVD high severity"
   },
   {
-   "title": "CVE-2026-145521 (CVSS 7.6)",
-   "cve": "CVE-2026-145521",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145521",
-   "date": "2026-12-14T13:17:51.623",
-   "summary": "Joomla Extension - fabrikar.com - Stored XSS in comments in Fabrik 1.0.0-4.7.9 - Comment content was not sufficiently filtered, allowing users permitted to post comments to store script that is executed in the browser of anyone viewing the record.",
-   "kind": "vuln",
-   "tags": [
-    "NVD",
-    "CVSS 7.6"
-   ],
-   "source": "nvd",
-   "source_name": "NVD high severity"
-  },
-  {
-   "title": "CVE-2026-145519 (CVSS 8.3)",
-   "cve": "CVE-2026-145519",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145519",
-   "date": "2026-12-14T13:17:51.397",
-   "summary": "Joomla Extension - fabrikar.com - Path traversal in file upload element in Fabrik 1.0.0-4.7.9 - The file upload element did not properly validate paths, allowing unauthenticated users to list directory names outside the website root and users permitted to upload files to store them outside the confi",
-   "kind": "vuln",
-   "tags": [
-    "NVD",
-    "CVSS 8.3"
-   ],
-   "source": "nvd",
-   "source_name": "NVD high severity"
-  },
-  {
-   "title": "CVE-2026-145515 (CVSS 9.2)",
-   "cve": "CVE-2026-145515",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145515",
-   "date": "2026-12-14T13:17:50.913",
-   "summary": "Joomla Extension - fabrikar.com - Privilege escalation via Juser plugin in Fabrik 1.0.0-4.7.9 - The Juser form plugin did not properly validate submitted input, allowing a newly registered user to obtain administrator privileges.",
-   "kind": "vuln",
-   "tags": [
-    "NVD",
-    "CVSS 9.2"
-   ],
-   "source": "nvd",
-   "source_name": "NVD high severity"
-  },
-  {
-   "title": "CVE-2026-145514 (CVSS 9.2)",
-   "cve": "CVE-2026-145514",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145514",
-   "date": "2026-12-14T13:17:50.800",
-   "summary": "Joomla Extension - fabrikar.com - Unauthenticated SQL injection in form and list processing in Fabrik 1.0.0-4.7.9, 5.0.0-5.5.0 - User-controlled values were inserted into SQL statements during form and list processing without proper escaping, allowing unauthenticated users to read or modify database",
-   "kind": "vuln",
-   "tags": [
-    "NVD",
-    "CVSS 9.2"
-   ],
-   "source": "nvd",
-   "source_name": "NVD high severity"
-  },
-  {
-   "title": "CVE-2026-144899 (CVSS 9.2)",
-   "cve": "CVE-2026-144899",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-144899",
-   "date": "2026-12-14T13:17:49.513",
-   "summary": "Exposure of sensitive information in the log files of the NACEX module for PrestaShop. The module stores NACEX service login credentials in plain text in these files, together with customers' contact and delivery details, order references and error messages. An unauthenticated remote attacker could ",
-   "kind": "vuln",
-   "tags": [
-    "NVD",
-    "CVSS 9.2"
-   ],
-   "source": "nvd",
-   "source_name": "NVD high severity"
-  },
-  {
-   "title": "CVE-2026-142143 (CVSS 8.3)",
-   "cve": "CVE-2026-142143",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-142143",
-   "date": "2026-12-14T13:17:49.013",
-   "summary": "Joomla Extension - fabrikar.com - Unauthenticated access to migration backups and restore script in Fabrik Migrate < 5.28.0 - The migration tool stored database backups and a restore script in an unprotected, predictably named folder in the web root. The restore script disclosed its own access token",
-   "kind": "vuln",
-   "tags": [
-    "NVD",
-    "CVSS 8.3"
-   ],
-   "source": "nvd",
-   "source_name": "NVD high severity"
-  },
-  {
-   "title": "CVE-2026-142142 (CVSS 9.0)",
-   "cve": "CVE-2026-142142",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-142142",
-   "date": "2026-12-14T13:17:48.880",
-   "summary": "Joomla Extension - fabrikar.com - Remote code execution via user placeholders in evaluated templates in Fabrik 1.0.0-4.7.9, 5.0.0-5.5.0 - User placeholders such as {$my->name} were inserted into evaluated PHP and SQL templates without escaping, allowing a registered user to execute arbitrary PHP cod",
-   "kind": "vuln",
-   "tags": [
-    "NVD",
-    "CVSS 9.0"
-   ],
-   "source": "nvd",
-   "source_name": "NVD high severity"
-  },
-  {
-   "title": "CVE-2026-10049 (CVSS 7.5)",
-   "cve": "CVE-2026-10049",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-10049",
-   "date": "2026-12-14T13:17:45.677",
-   "summary": "Improper input validation vulnerability in ABB 800xA, Control Software for AC 800M (AC 800M Controller Firmware; AC 800M High Integrity Controller Firmware module), ABB Compact Product Suite - Control and I/O (Compact Control Builder module), and ABB Control Builder Safe (AC 800M High Integrity Cont",
+   "title": "CVE-2026-142461 (CVSS 7.5)",
+   "cve": "CVE-2026-142461",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-142461",
+   "date": "2026-12-15T07:17:53.663",
+   "summary": "The Sunshine Photo Cart – Client Photo Gallery & Photo Proofing for Photographers plugin for WordPress is vulnerable to authorization bypass in all versions up to, and including, 3.8.3. This is due to the plugin not properly verifying that a user is authorized to perform an action. This makes it pos",
    "kind": "vuln",
    "tags": [
     "NVD",
@@ -254,6 +688,116 @@
    ],
    "source": "nvd",
    "source_name": "NVD high severity"
+  },
+  {
+   "title": "Hackers poison Popup Maker plugin feed to backdoor WordPress websites",
+   "url": "https://www.bleepingcomputer.com/news/security/hackers-poison-popup-maker-plugin-feed-to-backdoor-wordpress-websites/",
+   "date": "2026-12-14T21:56:54+00:00",
+   "summary": "Hackers abused the official notification feed for the Popup Maker WordPress plugin in a supply-chain attack to distribute malicious JavaScript. [...]",
+   "kind": "news",
+   "tags": [],
+   "source": "bleeping",
+   "source_name": "BleepingComputer"
+  },
+  {
+   "title": "Official Windows Mailbird installer compromised to push malware",
+   "url": "https://www.bleepingcomputer.com/news/security/official-windows-mailbird-installer-compromised-to-push-malware/",
+   "date": "2026-12-14T20:59:49+00:00",
+   "summary": "An official installer and update packages for the Mailbird email client were modified in a supply-chain attack to deliver malware that provided attackers with access to Windows systems. [...]",
+   "kind": "news",
+   "tags": [],
+   "source": "bleeping",
+   "source_name": "BleepingComputer"
+  },
+  {
+   "title": "Critical Python fastcore flaw unpatched 5 months after disclosure",
+   "url": "https://www.bleepingcomputer.com/news/security/critical-python-fastcore-flaw-unpatched-5-months-after-disclosure/",
+   "date": "2026-12-14T19:32:22+00:00",
+   "summary": "A critical vulnerability in the widely used Python library fastcore remains unpatched months after it was responsibly disclosed to the maintainer and proof-of-concept exploit code became available. [...]",
+   "kind": "news",
+   "tags": [],
+   "source": "bleeping",
+   "source_name": "BleepingComputer"
+  },
+  {
+   "title": "Microsoft 365 Flaw Let Attackers Spoof Over 100 Brands and Bypass Email Authentication",
+   "url": "https://thehackernews.com/2026/12/microsoft-365-flaw-let-attackers-spoof.html",
+   "date": "2026-12-14T17:01:55+00:00",
+   "summary": "Attackers impersonated over 100 trusted brands, including GitHub, Cisco, Accenture, Hilton, American Airlines, and UBS, in a months-long malicious campaign that abused Microsoft 365 to bypass email authentication checks and land on users' inboxes. The campaign, which started in October 2026, has bee",
+   "kind": "news",
+   "tags": [],
+   "source": "thn",
+   "source_name": "The Hacker News"
+  },
+  {
+   "title": "Police Seize Over 300 Servers and Domains, €3 Million in Akira Ransomware Takedown",
+   "url": "https://thehackernews.com/2026/12/police-seize-over-300-servers-and.html",
+   "date": "2026-12-14T16:52:05+00:00",
+   "summary": "An international law enforcement operation dubbed Dystopia has announced the takedown of infrastructure operated by Akira, a notorious ransomware group responsible for hundreds of victims globally and hundreds of millions of dollars in extorted funds. The effort, carried out on December 9, 2026, als",
+   "kind": "news",
+   "tags": [],
+   "source": "thn",
+   "source_name": "The Hacker News"
+  },
+  {
+   "title": "Akira ransomware disrupted in global takedown of 300 servers, domains",
+   "url": "https://www.bleepingcomputer.com/news/security/akira-ransomware-disrupted-in-global-takedown-of-300-servers-domains/",
+   "date": "2026-12-14T16:36:17+00:00",
+   "summary": "An international law enforcement operation targeting the Akira ransomware gang has led to the arrest of a suspected member in Romania, the seizure or disruption of more than 300 servers and domains, and the seizure of more than €3 million in cryptocurrency and fiat currency. [...]",
+   "kind": "news",
+   "tags": [],
+   "source": "bleeping",
+   "source_name": "BleepingComputer"
+  },
+  {
+   "title": "⚡ Recap: Microsoft IIS 0-Day, iPhone Spyware, Crypto Wallet Implants, Fake AI Tools and More",
+   "url": "https://thehackernews.com/2026/12/recap-microsoft-iis-0-day-iphone.html",
+   "date": "2026-12-14T15:37:39+00:00",
+   "summary": "A lot of security advice boils down to checking who sent you something. This week, that wouldn't have helped much. Attackers used a plugin’s own notice board to spread malicious code. A cloud service asked an AI assistant to send over private data from a user’s computer. Some hardware wallets had be",
+   "kind": "news",
+   "tags": [],
+   "source": "thn",
+   "source_name": "The Hacker News"
+  },
+  {
+   "title": "Backup is now a security control: Building the 2027 MSP stack",
+   "url": "https://www.bleepingcomputer.com/news/security/backup-is-now-a-security-control-building-the-2027-msp-stack/",
+   "date": "2026-12-14T15:01:11+00:00",
+   "summary": "Ransomware attackers are targeting backup infrastructure to destroy recovery options before encrypting systems. Kaseya explains why MSPs must treat backups as a core security control and how integrating prevention, detection, and recovery can improve client resilience in 2027. [...]",
+   "kind": "news",
+   "tags": [],
+   "source": "bleeping",
+   "source_name": "BleepingComputer"
+  },
+  {
+   "title": "Microsoft 365 flaw let hackers spoof 100+ brands in phishing emails",
+   "url": "https://www.bleepingcomputer.com/news/security/microsoft-365-flaw-let-hackers-spoof-100-plus-brands-in-phishing-emails/",
+   "date": "2026-12-14T14:04:56+00:00",
+   "summary": "Attackers sent more than 10 million phishing emails impersonating well-known brands that passed Microsoft 365 email authentication checks by exploiting a flaw in the service dubbed SoftSeal. [...]",
+   "kind": "news",
+   "tags": [],
+   "source": "bleeping",
+   "source_name": "BleepingComputer"
+  },
+  {
+   "title": "Researchers Identify Kryptos Logic as Supplier of Zero-Days Used in Predator Spyware Attacks",
+   "url": "https://thehackernews.com/2026/12/researchers-identify-kryptos-logic-as.html",
+   "date": "2026-12-14T13:16:33+00:00",
+   "summary": "Kryptos Logic, a U.S. security company, supplied the zero-day exploits that Intellexa's Predator spyware used to break into phones from at least 2021 to 2024, Amnesty International's Security Lab and the investigative newsroom Lighthouse Reports reported today. The company confirms it worked with In",
+   "kind": "news",
+   "tags": [],
+   "source": "thn",
+   "source_name": "The Hacker News"
+  },
+  {
+   "title": "Official Zotero MCP Server Release Hijacked to Deliver Malware for Windows and macOS",
+   "url": "https://thehackernews.com/2026/12/official-zotero-mcp-server-release.html",
+   "date": "2026-12-14T13:16:08+00:00",
+   "summary": "Threat actors compromised \"zotero-mcp-server,\" a Python package used for connecting artificial intelligence (AI) assistants to Zotero, to deliver a malware loader targeting Windows and macOS systems. \"Zotero-mcp-server\" is a Python package that allows AI assistants to directly interact with Zotero, ",
+   "kind": "news",
+   "tags": [],
+   "source": "thn",
+   "source_name": "The Hacker News"
   },
   {
    "title": "Microsoft: Windows Server 2016 reaches end of support next month",
@@ -266,158 +810,14 @@
    "source_name": "BleepingComputer"
   },
   {
-   "title": "CVE-2026-151237 (CVSS 7.8)",
-   "cve": "CVE-2026-151237",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-151237",
-   "date": "2026-12-14T12:17:46.917",
-   "summary": "A flaw was found in Evince. The incomplete fix for CVE-2026-46529 quoted attacker-influenced values passed to ev_spawn(), but g_app_info_create_from_commandline() still expands desktop-entry field codes such as %f before argument splitting, even inside quotes. A crafted document can cause the docume",
-   "kind": "vuln",
-   "tags": [
-    "NVD",
-    "CVSS 7.8"
-   ],
-   "source": "nvd",
-   "source_name": "NVD high severity"
-  },
-  {
-   "title": "CVE-2026-151109 (CVSS 7.8)",
-   "cve": "CVE-2026-151109",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-151109",
-   "date": "2026-12-14T12:17:46.647",
-   "summary": "A vulnerability was determined in CXWorld CapFrameX up to 1.9.2. The impacted element is an unknown function in the library WinRing0x64.sys of the component PMC Reader Plugin. This manipulation causes incorrect privilege assignment. The attack needs to be launched locally. The complexity of an attac",
-   "kind": "vuln",
-   "tags": [
-    "NVD",
-    "CVSS 7.8"
-   ],
-   "source": "nvd",
-   "source_name": "NVD high severity"
-  },
-  {
-   "title": "CVE-2026-151108 (CVSS 8.8)",
-   "cve": "CVE-2026-151108",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-151108",
-   "date": "2026-12-14T12:17:46.383",
-   "summary": "A vulnerability was found in MSI Gaming App 6.2.0.98. The affected element is an unknown function in the library WinRing0x64.sys of the component WinRing0 Kernel Driver. The manipulation results in incorrect privilege assignment. The attack must be initiated from a local position. The vendor was con",
-   "kind": "vuln",
-   "tags": [
-    "NVD",
-    "CVSS 8.8"
-   ],
-   "source": "nvd",
-   "source_name": "NVD high severity"
-  },
-  {
-   "title": "CVE-2026-151106 (CVSS 10.0)",
-   "cve": "CVE-2026-151106",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-151106",
-   "date": "2026-12-14T12:17:45.853",
-   "summary": "A flaw has been found in BlackVue K970X Plus 1.003. This issue affects the function main of the file /res/System/www/blackvue_log.cgi of the component Boa CGI. Executing a manipulation of the argument path can lead to stack-based buffer overflow. The attack can be launched remotely. The exploit has ",
-   "kind": "vuln",
-   "tags": [
-    "NVD",
-    "CVSS 10.0"
-   ],
-   "source": "nvd",
-   "source_name": "NVD high severity"
-  },
-  {
-   "title": "CVE-2026-148997 (CVSS 8.3)",
-   "cve": "CVE-2026-148997",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-148997",
-   "date": "2026-12-14T12:17:45.077",
-   "summary": "Missing Authentication for Critical Function in tika-grpc in Apache Tika 3.0.0-BETA2 through 3.3.2, 4.0.0-alpha-1 and 4.0.0-beta-1 \n  on all platforms allows a client with network access to call the gRPC service without a client certificate via a server started \n  with --client-auth-required but wit",
-   "kind": "vuln",
-   "tags": [
-    "NVD",
-    "CVSS 8.3"
-   ],
-   "source": "nvd",
-   "source_name": "NVD high severity"
-  },
-  {
-   "title": "CVE-2026-141963 (CVSS 7.0)",
-   "cve": "CVE-2026-141963",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-141963",
-   "date": "2026-12-14T12:17:44.257",
-   "summary": "Joomla Extension - joomlacontenteditor.net - File actions not confined to the profile's directories in Joomla Content Editor (JCE) 2.9.90-2.9.99.16, 3.0.0-3.0.7 - The JCE filesystem used by the File Browser, Image Manager and other plugins did not check that requested paths are inside the directorie",
-   "kind": "vuln",
-   "tags": [
-    "NVD",
-    "CVSS 7.0"
-   ],
-   "source": "nvd",
-   "source_name": "NVD high severity"
-  },
-  {
-   "title": "CVE-2026-140019 (CVSS 7.1)",
-   "cve": "CVE-2026-140019",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-140019",
-   "date": "2026-12-14T12:17:44.040",
-   "summary": "A path traversal vulnerability was found in oc-mirror's v1 engine. When importing a mirror archive with oc-mirror --v1 --from on a disconnected host, the unarchive() function writes each archive entry to a path computed without validating that it remains inside the destination directory. A crafted m",
-   "kind": "vuln",
-   "tags": [
-    "NVD",
-    "CVSS 7.1"
-   ],
-   "source": "nvd",
-   "source_name": "NVD high severity"
-  },
-  {
-   "title": "CVE-2026-123729 (CVSS 8.7)",
-   "cve": "CVE-2026-123729",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-123729",
-   "date": "2026-12-14T12:17:43.587",
-   "summary": "Improper limitation of a pathname to a restricted directory ('path traversal') in the fileInput file input in Posit Shiny for R 0.1.5 before 1.16.0 allows a remote unauthenticated attacker to read any file readable by the R process via a crafted datapath value supplied in a WebSocket input message.",
-   "kind": "vuln",
-   "tags": [
-    "NVD",
-    "CVSS 8.7"
-   ],
-   "source": "nvd",
-   "source_name": "NVD high severity"
-  },
-  {
-   "title": "CVE-2026-107173 (CVSS 8.7)",
-   "cve": "CVE-2026-107173",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-107173",
-   "date": "2026-12-14T12:17:42.970",
-   "summary": "Cross-site scripting in the mobile GUI in Checkmk versions 2.5.0 before 2.5.0p21, 2.4.0 before 2.4.0p42 and 2.3.0 (EOL) allows an attacker to execute arbitrary JavaScript in the browser of a logged-in user who opens a crafted link to the mobile GUI, in the context of that user's session. The bundled",
-   "kind": "vuln",
-   "tags": [
-    "NVD",
-    "CVSS 8.7"
-   ],
-   "source": "nvd",
-   "source_name": "NVD high severity"
-  },
-  {
-   "title": "CVE-2026-103318 (CVSS 7.3)",
-   "cve": "CVE-2026-103318",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-103318",
-   "date": "2026-12-14T12:17:42.813",
-   "summary": "Stored cross-site scripting in NagVis hover menus, labels and context menus in Checkmk versions 2.5.0 before 2.5.0p21, 2.4.0 before 2.4.0p42 and 2.3.0 (EOL) allows a user who can influence the output of a service shown on a NagVis map to execute arbitrary JavaScript in the browser of anyone viewing ",
-   "kind": "vuln",
-   "tags": [
-    "NVD",
-    "CVSS 7.3"
-   ],
-   "source": "nvd",
-   "source_name": "NVD high severity"
-  },
-  {
-   "title": "CVE-2026-101124 (CVSS 7.8)",
-   "cve": "CVE-2026-101124",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-101124",
-   "date": "2026-12-14T12:17:41.887",
-   "summary": "A flaw was found in StackRox (Red Hat Advanced Cluster Security). The Central Clusters and Collection gRPC services authorize any valid sensor service certificate for sensitive methods, including cluster update and deletion, without binding the request to the cluster identity in the certificate. A r",
-   "kind": "vuln",
-   "tags": [
-    "NVD",
-    "CVSS 7.8"
-   ],
-   "source": "nvd",
-   "source_name": "NVD high severity"
+   "title": "G7 Cybersecurity Working Group Statement on Strengthening Small and Medium-Sized Enterprises’ Cybersecurity Capabilities",
+   "url": "https://www.cisa.gov/resources-tools/resources/g7-cybersecurity-working-group-statement-strengthening-small-and-medium-sized-enterprises",
+   "date": "2026-12-14T12:00:00+00:00",
+   "summary": "This joint statement from the Cybersecurity and Infrastructure Security Agency (CISA) and Group of Seven (G7) Cybersecurity Working Group partners recognizes the important role small and medium enterprises (SMEs) play in national economies, employment, and global supply chains. Cyber incidents affec",
+   "kind": "news",
+   "tags": [],
+   "source": "cisa-adv",
+   "source_name": "CISA advisories"
   },
   {
    "title": "Microsoft says December security updates may fail on some PCs",
@@ -438,146 +838,6 @@
    "tags": [],
    "source": "thn",
    "source_name": "The Hacker News"
-  },
-  {
-   "title": "CVE-2026-151105 (CVSS 10.0)",
-   "cve": "CVE-2026-151105",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-151105",
-   "date": "2026-12-14T11:19:38.390",
-   "summary": "A vulnerability was detected in Fanvil V64 up to 2.12.17.7/2.12.26.1. This vulnerability affects unknown code of the component XGUI Embedded Web Server. Performing a manipulation results in os command injection. The attack can be initiated remotely. The exploit is now public and may be used. The ven",
-   "kind": "vuln",
-   "tags": [
-    "NVD",
-    "CVSS 10.0"
-   ],
-   "source": "nvd",
-   "source_name": "NVD high severity"
-  },
-  {
-   "title": "CVE-2026-151104 (CVSS 10.0)",
-   "cve": "CVE-2026-151104",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-151104",
-   "date": "2026-12-14T11:19:37.933",
-   "summary": "A security vulnerability has been detected in Fanvil i16S up to 2.12.19. This affects an unknown part of the file /customer/bin/I10V of the component Diagnostic Endpoint. Such manipulation leads to os command injection. It is possible to launch the attack remotely. The exploit has been disclosed pub",
-   "kind": "vuln",
-   "tags": [
-    "NVD",
-    "CVSS 10.0"
-   ],
-   "source": "nvd",
-   "source_name": "NVD high severity"
-  },
-  {
-   "title": "CVE-2026-150558 (CVSS 7.1)",
-   "cve": "CVE-2026-150558",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-150558",
-   "date": "2026-12-14T11:19:34.577",
-   "summary": "Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting') vulnerability in Blazethemes News Kit Elementor Addons news-kit-elementor-addons allows Reflected XSS.This issue affects News Kit Elementor Addons: from n/a before 1.5.1.",
-   "kind": "vuln",
-   "tags": [
-    "NVD",
-    "CVSS 7.1"
-   ],
-   "source": "nvd",
-   "source_name": "NVD high severity"
-  },
-  {
-   "title": "CVE-2026-148642 (CVSS 7.1)",
-   "cve": "CVE-2026-148642",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-148642",
-   "date": "2026-12-14T11:19:34.393",
-   "summary": "Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting') vulnerability in Techsupport ECPay Ecommerce for WooCommerce ecpay-ecommerce-for-woocommerce allows Stored XSS.This issue affects ECPay Ecommerce for WooCommerce: from n/a before 1.1.2612081.",
-   "kind": "vuln",
-   "tags": [
-    "NVD",
-    "CVSS 7.1"
-   ],
-   "source": "nvd",
-   "source_name": "NVD high severity"
-  },
-  {
-   "title": "CVE-2026-141187 (CVSS 8.5)",
-   "cve": "CVE-2026-141187",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-141187",
-   "date": "2026-12-14T11:19:06.430",
-   "summary": "A stored Cross-Site Scripting (XSS) vulnerability in the legacy messaging interface of Blackboard Learn (Ultra), caused by improper validation of XSLT/XML files. An authenticated attacker with low privileges could execute JavaScript code in the victim's browser when the victim opens a malicious file",
-   "kind": "vuln",
-   "tags": [
-    "NVD",
-    "CVSS 8.5"
-   ],
-   "source": "nvd",
-   "source_name": "NVD high severity"
-  },
-  {
-   "title": "CVE-2026-135198 (CVSS 7.8)",
-   "cve": "CVE-2026-135198",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-135198",
-   "date": "2026-12-14T11:19:05.013",
-   "summary": "An Out-Of-Bounds Write vulnerability affecting the EPRT file reading procedure in SOLIDWORKS eDrawings from Release SOLIDWORKS Desktop 2026 through Release SOLIDWORKS Desktop 2027 could allow an attacker to execute arbitrary code while opening a specially crafted EPRT file.",
-   "kind": "vuln",
-   "tags": [
-    "NVD",
-    "CVSS 7.8"
-   ],
-   "source": "nvd",
-   "source_name": "NVD high severity"
-  },
-  {
-   "title": "CVE-2026-135197 (CVSS 7.8)",
-   "cve": "CVE-2026-135197",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-135197",
-   "date": "2026-12-14T11:19:04.860",
-   "summary": "An Out-Of-Bounds Write vulnerability affecting the EASM file reading procedure in SOLIDWORKS eDrawings from Release SOLIDWORKS Desktop 2026 through Release SOLIDWORKS Desktop 2027 could allow an attacker to execute arbitrary code while opening a specially crafted EASM file.",
-   "kind": "vuln",
-   "tags": [
-    "NVD",
-    "CVSS 7.8"
-   ],
-   "source": "nvd",
-   "source_name": "NVD high severity"
-  },
-  {
-   "title": "CVE-2026-135196 (CVSS 7.8)",
-   "cve": "CVE-2026-135196",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-135196",
-   "date": "2026-12-14T11:19:04.690",
-   "summary": "An Improper Validation of Array Index vulnerability affecting the EPRT file reading procedure in SOLIDWORKS eDrawings from Release SOLIDWORKS Desktop 2026 through Release SOLIDWORKS Desktop 2027 could allow an attacker to execute arbitrary code while opening a specially crafted EPRT file.",
-   "kind": "vuln",
-   "tags": [
-    "NVD",
-    "CVSS 7.8"
-   ],
-   "source": "nvd",
-   "source_name": "NVD high severity"
-  },
-  {
-   "title": "CVE-2026-135195 (CVSS 7.8)",
-   "cve": "CVE-2026-135195",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-135195",
-   "date": "2026-12-14T11:19:04.493",
-   "summary": "An Out-Of-Bounds Write vulnerability affecting the EPRT file reading procedure in SOLIDWORKS eDrawings from Release SOLIDWORKS Desktop 2026 through Release SOLIDWORKS Desktop 2027 could allow an attacker to execute arbitrary code while opening a specially crafted EPRT file.",
-   "kind": "vuln",
-   "tags": [
-    "NVD",
-    "CVSS 7.8"
-   ],
-   "source": "nvd",
-   "source_name": "NVD high severity"
-  },
-  {
-   "title": "CVE-2026-121015 (CVSS 9.3)",
-   "cve": "CVE-2026-121015",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-121015",
-   "date": "2026-12-14T11:19:04.173",
-   "summary": "Improper Neutralization of Special Elements used in an SQL Command ('SQL Injection') vulnerability in Shiptimize Shiptimize for WooCommerce shiptimize-for-woocommerce allows Blind SQL Injection.This issue affects Shiptimize for WooCommerce: from n/a through 3.1.86.",
-   "kind": "vuln",
-   "tags": [
-    "NVD",
-    "CVSS 9.3"
-   ],
-   "source": "nvd",
-   "source_name": "NVD high severity"
   },
   {
    "title": "Malware Found in Official Mailbird Email Client Installers and In-App Updates for Windows",
@@ -620,20 +880,6 @@
    "source_name": "The Hacker News"
   },
   {
-   "title": "CVE-2026-150813 (CVSS 7.3)",
-   "cve": "CVE-2026-150813",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-150813",
-   "date": "2026-12-14T09:17:50.890",
-   "summary": "A security vulnerability has been detected in GrowChief up to 0.3.0. This impacts the function signJWT/verifyJWT of the file docker-compose.yml of the component JWT Authentication. The manipulation leads to use of hard-coded cryptographic key\r . It is possible to initiate the attack remotely. The ex",
-   "kind": "vuln",
-   "tags": [
-    "NVD",
-    "CVSS 7.3"
-   ],
-   "source": "nvd",
-   "source_name": "NVD high severity"
-  },
-  {
    "title": "Microsoft releases emergency fix for Windows Bluetooth issues",
    "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-releases-emergency-fix-for-windows-bluetooth-issues/",
    "date": "2026-12-14T08:44:29+00:00",
@@ -642,62 +888,6 @@
    "tags": [],
    "source": "bleeping",
    "source_name": "BleepingComputer"
-  },
-  {
-   "title": "CVE-2026-150812 (CVSS 7.3)",
-   "cve": "CVE-2026-150812",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-150812",
-   "date": "2026-12-14T08:17:41.890",
-   "summary": "A weakness has been identified in wassim249 fastapi-langgraph-agent-production-ready-template up to 8acf495ad9c64a7cc8af95e06c0494e486ab91d2. This affects an unknown function of the file docker-compose.yml of the component JWT authentication. Executing a manipulation can lead to use of hard-coded cr",
-   "kind": "vuln",
-   "tags": [
-    "NVD",
-    "CVSS 7.3"
-   ],
-   "source": "nvd",
-   "source_name": "NVD high severity"
-  },
-  {
-   "title": "CVE-2026-150811 (CVSS 7.3)",
-   "cve": "CVE-2026-150811",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-150811",
-   "date": "2026-12-14T08:17:41.590",
-   "summary": "A security flaw has been discovered in piupuer gin-web 1.2.0/1.2.1/1.2.2/1.2.2-simple/1.2.3. The impacted element is an unknown function of the file conf/config.dev.yml of the component JWT Authentication. Performing a manipulation results in use of hard-coded cryptographic key\r . The attack is poss",
-   "kind": "vuln",
-   "tags": [
-    "NVD",
-    "CVSS 7.3"
-   ],
-   "source": "nvd",
-   "source_name": "NVD high severity"
-  },
-  {
-   "title": "CVE-2026-150810 (CVSS 7.3)",
-   "cve": "CVE-2026-150810",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-150810",
-   "date": "2026-12-14T08:17:41.283",
-   "summary": "A vulnerability was identified in Naccl NBlog up to b8e537cb27bb6635a0e0ecea0b51fcc327e2e32c. The affected element is an unknown function of the file blog-api/src/main/resources/application-dev.properties. Such manipulation leads to use of hard-coded cryptographic key\r . The attack can be executed r",
-   "kind": "vuln",
-   "tags": [
-    "NVD",
-    "CVSS 7.3"
-   ],
-   "source": "nvd",
-   "source_name": "NVD high severity"
-  },
-  {
-   "title": "CVE-2026-150809 (CVSS 7.3)",
-   "cve": "CVE-2026-150809",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-150809",
-   "date": "2026-12-14T08:17:40.947",
-   "summary": "A vulnerability was determined in Buuntu fastapi-react 1.0.0/1.1.0/1.2.0. Impacted is an unknown function of the file cookiecutter.json of the component Backend JWT Authentication. This manipulation causes use of hard-coded cryptographic key\r . Remote exploitation of the attack is possible. The expl",
-   "kind": "vuln",
-   "tags": [
-    "NVD",
-    "CVSS 7.3"
-   ],
-   "source": "nvd",
-   "source_name": "NVD high severity"
   },
   {
    "title": "Attackers Exploit Critical Vite Bug to Plant Backdoor Targeting Claude Code and Codex",
@@ -720,16 +910,6 @@
    "source_name": "The Hacker News"
   },
   {
-   "title": "Cloudflare to stop its 1.1.1.1 DNS service in Belgium on January 2",
-   "url": "https://www.bleepingcomputer.com/news/security/cloudflare-to-stop-its-1111-dns-service-in-belgium-on-january-2/",
-   "date": "2026-12-13T15:26:13+00:00",
-   "summary": "Cloudflare will withdraw its 1.1.1.1 public DNS resolver from Belgium on January 2, 2027, following a court order requiring it to block access to copyright-infringing websites. [...]",
-   "kind": "news",
-   "tags": [],
-   "source": "bleeping",
-   "source_name": "BleepingComputer"
-  },
-  {
    "title": "China-Linked Hackers Use Nepal-Tibet Flood Lures in Sliver Phishing Campaign Targeting Over 200",
    "url": "https://thehackernews.com/2026/12/china-linked-hackers-use-nepal-tibet.html",
    "date": "2026-12-13T06:14:43+00:00",
@@ -738,36 +918,6 @@
    "tags": [],
    "source": "thn",
    "source_name": "The Hacker News"
-  },
-  {
-   "title": "EVE Online data breach exposes players' real-world identities",
-   "url": "https://www.bleepingcomputer.com/news/security/eve-online-data-breach-exposes-players-real-world-identities/",
-   "date": "2026-12-12T17:50:56+00:00",
-   "summary": "Icelandic video game developer Fenris Creations warns it suffered a data breach affecting EVE Online players that allows a threat actor to link their in-game characters to their real-world identities. [...]",
-   "kind": "news",
-   "tags": [],
-   "source": "bleeping",
-   "source_name": "BleepingComputer"
-  },
-  {
-   "title": "AI-powered cyberattacks can be disrupted by Tetris, Breakout",
-   "url": "https://www.bleepingcomputer.com/news/security/ai-powered-cyberattacks-can-be-disrupted-by-tetris-breakout/",
-   "date": "2026-12-12T15:16:54+00:00",
-   "summary": "AI agents conducting security assessments of an AWS environment got sidetracked by video games, spending significant time and resources on them in an experiment trying to determine if such distractions could slow AI-driven cyberattacks. [...]",
-   "kind": "news",
-   "tags": [],
-   "source": "bleeping",
-   "source_name": "BleepingComputer"
-  },
-  {
-   "title": "Mobile Apps Are on the Front Line of Financial Cybercrime",
-   "url": "https://www.bleepingcomputer.com/news/security/mobile-apps-are-on-the-front-line-of-financial-cybercrime/",
-   "date": "2026-12-12T14:10:19+00:00",
-   "summary": "AI is helping cybercriminals reverse-engineer mobile apps at scale to uncover credentials, API endpoints, and opportunities for fraud. Digital.ai examines the growing threat to financial services applications and why security protections must extend beyond development and into deployed apps. [...]",
-   "kind": "news",
-   "tags": [],
-   "source": "bleeping",
-   "source_name": "BleepingComputer"
   },
   {
    "title": "Ledger Urges Affected Users to Move Funds as Signing Flaw Risks Private Keys in 8 Crypto Apps",
@@ -810,66 +960,6 @@
    "source_name": "The Hacker News"
   },
   {
-   "title": "Ryanair data breach at payment provider impacts 500,000 passengers",
-   "url": "https://www.bleepingcomputer.com/news/security/ryanair-data-breach-at-payment-provider-impacts-500-000-passengers/",
-   "date": "2026-12-11T20:16:48+00:00",
-   "summary": "Irish airline Ryanair has disclosed that a data breach at its third-party payment service provider, APEXX, exposed the personal information of approximately 500,000 passengers. [...]",
-   "kind": "news",
-   "tags": [],
-   "source": "bleeping",
-   "source_name": "BleepingComputer"
-  },
-  {
-   "title": "Logitech Harmony cloud outage leaves TV remotes unusable for days",
-   "url": "https://www.bleepingcomputer.com/news/technology/logitech-harmony-cloud-outage-leaves-tv-remotes-unusable-for-days/",
-   "date": "2026-12-11T19:28:28+00:00",
-   "summary": "Logitech Harmony users have been experiencing a widespread cloud service outage since December 9, leaving many unable to use their universal remotes to control TVs, home theater systems, and other devices. [...]",
-   "kind": "news",
-   "tags": [],
-   "source": "bleeping",
-   "source_name": "BleepingComputer"
-  },
-  {
-   "title": "Czech government shuts down IT systems to contain cyberattack",
-   "url": "https://www.bleepingcomputer.com/news/security/czech-government-shuts-down-it-systems-to-contain-cyberattack/",
-   "date": "2026-12-11T18:20:25+00:00",
-   "summary": "The Ministry of the Interior in Czechia has taken its IT systems offline as a precaution after a cyberattack described as \"very serious and powerful.\" [...]",
-   "kind": "news",
-   "tags": [],
-   "source": "bleeping",
-   "source_name": "BleepingComputer"
-  },
-  {
-   "title": "Unpatched critical orjson Python library flaws allow code execution",
-   "url": "https://www.bleepingcomputer.com/news/security/unpatched-critical-orjson-python-library-flaws-allow-code-execution/",
-   "date": "2026-12-11T17:48:35+00:00",
-   "summary": "Multiple critical vulnerabilities in orjson, a popular Python library for processing JSON data, remain unpatched, and attackers could exploit them to escalate privileges, access sensitive information, and execute arbitrary code. [...]",
-   "kind": "news",
-   "tags": [],
-   "source": "bleeping",
-   "source_name": "BleepingComputer"
-  },
-  {
-   "title": "FL Studio tells users 'please update' to fix code execution flaw",
-   "url": "https://www.bleepingcomputer.com/news/security/fl-studio-tells-users-please-update-to-fix-code-execution-flaw/",
-   "date": "2026-12-11T17:30:58+00:00",
-   "summary": "Image-Line is emailing FL Studio users to install an 'important' security update fixing a code execution flaw in every version from FruityLoops 2.7 through 2026.1. Opening a crafted .flp project file can run code on a user's computer. The company says it had never seen a malicious project file until",
-   "kind": "news",
-   "tags": [],
-   "source": "bleeping",
-   "source_name": "BleepingComputer"
-  },
-  {
-   "title": "Police seize Chaos ransomware sites, confirm link to BlackSuit",
-   "url": "https://www.bleepingcomputer.com/news/security/police-seize-chaos-ransomware-sites-confirm-link-to-blacksuit/",
-   "date": "2026-12-11T17:09:20+00:00",
-   "summary": "In a joint press release on December 8, the Oldenburg Public Prosecutor's Office and the Lower Saxony State Criminal Police Office (LKA) said investigators had continued monitoring the ransomware gang after the July 2025 BlackSuit takedown. [...]",
-   "kind": "news",
-   "tags": [],
-   "source": "bleeping",
-   "source_name": "BleepingComputer"
-  },
-  {
    "title": "Hackers Exploit Critical Vite Flaw to Deploy Havoc via Shellcode Hidden in Battery Chemistry Data",
    "url": "https://thehackernews.com/2026/12/hackers-exploit-critical-vite-flaw-to.html",
    "date": "2026-12-11T16:41:37+00:00",
@@ -878,16 +968,6 @@
    "tags": [],
    "source": "thn",
    "source_name": "The Hacker News"
-  },
-  {
-   "title": "Telecom is a Production System: Closing the Enterprise Security Blind Spot",
-   "url": "https://www.bleepingcomputer.com/news/security/telecom-is-a-production-system-closing-the-enterprise-security-blind-spot/",
-   "date": "2026-12-11T15:01:11+00:00",
-   "summary": "Enterprises invest heavily in securing endpoints, cloud infrastructure, and identity systems, yet mobile networks remain a significant security blind spot. Learn why businesses need to treat mobile connectivity as critical infrastructure and how to defend against threats at the carrier level. [...]",
-   "kind": "news",
-   "tags": [],
-   "source": "bleeping",
-   "source_name": "BleepingComputer"
   },
   {
    "title": "Hackers Begin Probing Microsoft IIS2Bleed Flaw as NemesIIS Attacks Hit Over 3,200 Servers",
@@ -1157,7 +1237,7 @@
    "title": "Critical Vulnerabilities Impacting ASP.NET and .NET Framework Require Immediate Patching",
    "url": "https://www.cisa.gov/news-events/alerts/2026/12/10/critical-vulnerabilities-impacting-aspnet-and-net-framework-require-immediate-patching",
    "date": "2026-12-10T12:00:00+00:00",
-   "summary": "Update December 11, 2026 : CISA has updated this Alert to include CVE-2026-105519 and reflect its addition to the Known Exploited Vulnerabilities (KEV) Catalog on Dec. 10, 2026. Purpose CISA strongly urges organizations to patch critical vulnerabilities affecting ASP.NET on Microsoft .NET Framework ",
+   "summary": "Update December 14, 2026: CISA has updated this Alert to include new guidance from Microsoft on the exploitation of these vulnerabilities and steps to take if compromised.&nbsp; Update December 11, 2026 : CISA has updated this Alert to include CVE-2026-105519 and reflect its addition to the Known Ex",
    "kind": "news",
    "tags": [],
    "source": "cisa-adv",
@@ -1280,46 +1360,6 @@
    "source_name": "CISA KEV"
   },
   {
-   "title": "Russia-Linked Caspian Raven Hackers Target 36 Entities in Cyber Espionage Campaign",
-   "url": "https://thehackernews.com/2026/12/russia-linked-caspian-raven-hackers.html",
-   "date": "2026-12-09T17:28:54+00:00",
-   "summary": "Cybersecurity researchers have disclosed details of a cyber espionage campaign targeting energy, defense, government, and aviation organizations across Central Asia and the Caucasus. The activity, tracked by Check Point Research (CPR) under the moniker Caspian Raven, is assessed to be a Russian stat",
-   "kind": "news",
-   "tags": [],
-   "source": "thn",
-   "source_name": "The Hacker News"
-  },
-  {
-   "title": "26-Year-Old glibc Flaw Could Let Local Attackers Escalate Privileges on Ubuntu and Debian",
-   "url": "https://thehackernews.com/2026/12/26-year-old-glibc-flaw-could-let-local.html",
-   "date": "2026-12-09T14:54:01+00:00",
-   "summary": "A flaw in the GNU C Library (glibc) that has existed since November 2000 could allow a local attacker to gain elevated privileges through setuid programs, the library's maintainers disclosed yesterday. glibc ships with major Linux distributions, and fixed packages are already out for Ubuntu and Debi",
-   "kind": "news",
-   "tags": [],
-   "source": "thn",
-   "source_name": "The Hacker News"
-  },
-  {
-   "title": "New TURNTAG Malware Alters Alarm and Safety Settings on Internet-Exposed Rockwell PLCs",
-   "url": "https://thehackernews.com/2026/12/new-turntag-malware-alters-alarm-and.html",
-   "date": "2026-12-09T14:27:04+00:00",
-   "summary": "Cybersecurity researchers have disclosed details of the tenth Industrial Control Systems (ICS)-focused malware that has been used to target internet-exposed Rockwell Automation programmable logic controllers (PLCs) at water, wastewater, oil and gas, and manufacturing sites at scale. The malware has ",
-   "kind": "news",
-   "tags": [],
-   "source": "thn",
-   "source_name": "The Hacker News"
-  },
-  {
-   "title": "Researchers Chain Four gVisor Flaws to Escape Container Sandbox and Gain Host Root",
-   "url": "https://thehackernews.com/2026/12/researchers-chain-four-gvisor-flaws-to.html",
-   "date": "2026-12-09T12:40:00+00:00",
-   "summary": "Four vulnerabilities in gVisor, the open-source sandbox created by Google to run untrusted code, let a malicious container image break out and run code as root on the host machine, researchers at the vulnerability discovery platform Xint said yesterday. The escape worked in gVisor's default configur",
-   "kind": "news",
-   "tags": [],
-   "source": "thn",
-   "source_name": "The Hacker News"
-  },
-  {
    "title": "CISA Adds Six Known Exploited Vulnerabilities to Catalog",
    "url": "https://www.cisa.gov/news-events/alerts/2026/12/09/cisa-adds-six-known-exploited-vulnerabilities-catalog",
    "date": "2026-12-09T12:00:00+00:00",
@@ -1328,36 +1368,6 @@
    "tags": [],
    "source": "cisa-adv",
    "source_name": "CISA advisories"
-  },
-  {
-   "title": "The Top 5 Predictions for AI Penetration Testing in 2027",
-   "url": "https://thehackernews.com/2026/12/the-top-5-predictions-for-ai.html",
-   "date": "2026-12-09T11:30:00+00:00",
-   "summary": "For most of the past decade, enterprises could treat penetration testing as an annual checkpoint because their infrastructure changed slowly enough for a once-a-year snapshot to stay roughly accurate. That is no longer true. As the gap between discovery and exploitation narrows to three days or less",
-   "kind": "news",
-   "tags": [],
-   "source": "thn",
-   "source_name": "The Hacker News"
-  },
-  {
-   "title": "Critical ASP.NET NemesIIS Flaw Draws Exploitation Attempts Just Hours After Disclosure",
-   "url": "https://thehackernews.com/2026/12/critical-aspnet-nemesiis-flaw-draws.html",
-   "date": "2026-12-09T11:26:24+00:00",
-   "summary": "A newly patched critical security flaw impacting classic ASP.NET is already witnessing active exploitation efforts in the wild, less than 24 hours of public disclosure. The vulnerability in question is CVE-2026-142748 (CVSS score: 9.8), a case of unauthenticated remote code execution affecting Micro",
-   "kind": "news",
-   "tags": [],
-   "source": "thn",
-   "source_name": "The Hacker News"
-  },
-  {
-   "title": "Hackers Poison WordPress Plugin Notification Feeds to Plant Hidden Admin Accounts",
-   "url": "https://thehackernews.com/2026/12/hackers-poison-wordpress-plugin.html",
-   "date": "2026-12-09T11:07:42+00:00",
-   "summary": "Cybersecurity researchers have disclosed details of a software supply chain attack targeting the ExtendThemes ecosystem by poisoning the notification feeds associated with eight WordPress plugins to run malicious JavaScript and create rogue administrator accounts. \"The attackers did not modify plugi",
-   "kind": "news",
-   "tags": [],
-   "source": "thn",
-   "source_name": "The Hacker News"
   },
   {
    "title": "Microsoft Patches 1,300+ Flaws, Warns of Exchange Zero-Day",
@@ -1741,16 +1751,6 @@
    ],
    "source": "kev",
    "source_name": "CISA KEV"
-  },
-  {
-   "title": "CISA Adds Three Known Exploited Vulnerabilities to Catalog",
-   "url": "https://www.cisa.gov/news-events/alerts/2026/11/27/cisa-adds-three-known-exploited-vulnerabilities-catalog",
-   "date": "2026-11-27T12:00:00+00:00",
-   "summary": "CISA has added three new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog , based on evidence of active exploitation. CVE-2026-120705 OSGeo GeoServer XML Injection Vulnerability CVE-2026-129243 OSGeo GeoServer Incorrect Authorization Vulnerability&nbsp; CVE-2026-136716 Drupal Cor",
-   "kind": "news",
-   "tags": [],
-   "source": "cisa-adv",
-   "source_name": "CISA advisories"
   },
   {
    "title": "CVE-2026-120705 · OSGeo GeoServer: OSGeo GeoServer XML Injection Vulnerability",
