@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T23:55:50.103486+00:00",
+ "updated": "2026-12-17T05:37:08.680167+00:00",
  "sources": [
   {
    "id": "kev",
@@ -60,6 +60,16 @@
  ],
  "items": [
   {
+   "title": "US Justice Department confirms cyberattack amid AI hacking wave",
+   "url": "https://www.bleepingcomputer.com/news/security/us-justice-department-confirms-cyberattack-amid-ai-hacking-wave/",
+   "date": "2026-12-17T01:34:34+00:00",
+   "summary": "The U.S. Department of Justice (DOJ) is investigating a data breach after hackers compromised its emergency communications system in an AI-powered cyberattack exploiting the critical NemesIIS vulnerability. [...]",
+   "kind": "news",
+   "tags": [],
+   "source": "bleeping",
+   "source_name": "BleepingComputer"
+  },
+  {
    "title": "Luxury watchmaker OMEGA discloses data breach impacting customers",
    "url": "https://www.bleepingcomputer.com/news/security/luxury-watchmaker-omega-discloses-data-breach-impacting-customers/",
    "date": "2026-12-16T22:32:21+00:00",
@@ -78,6 +88,76 @@
    "tags": [],
    "source": "bleeping",
    "source_name": "BleepingComputer"
+  },
+  {
+   "title": "CVE-2026-152995 (CVSS 7.3)",
+   "cve": "CVE-2026-152995",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-152995",
+   "date": "2026-12-16T21:22:18.680",
+   "summary": "Docker Desktop Enhanced Container Isolation (ECI) left sensitive VM device nodes world-readable and writable. An attacker in an ECI container given a VM block device, through privileged mode or an explicit device mapping, could read or modify shared VM storage, exposing other containers' data or cor",
+   "kind": "vuln",
+   "tags": [
+    "NVD",
+    "CVSS 7.3"
+   ],
+   "source": "nvd",
+   "source_name": "NVD high severity"
+  },
+  {
+   "title": "CVE-2026-152905 (CVSS 7.0)",
+   "cve": "CVE-2026-152905",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-152905",
+   "date": "2026-12-16T21:22:16.513",
+   "summary": "An omission in the list of command options that always require approval in Kiro CLI before 2.18.1 might allow an actor who controls input to the agent to run arbitrary commands as the local user without an approval prompt if the tar command has been trusted.\n\n\n\nTo remediate this issue, users should ",
+   "kind": "vuln",
+   "tags": [
+    "NVD",
+    "CVSS 7.0"
+   ],
+   "source": "nvd",
+   "source_name": "NVD high severity"
+  },
+  {
+   "title": "CVE-2026-151754 (CVSS 9.2)",
+   "cve": "CVE-2026-151754",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-151754",
+   "date": "2026-12-16T21:22:07.210",
+   "summary": "Improper neutralization of special elements used in an OS command in a mail log-related web endpoint in Barracuda Email Security Gateway builds before 9.4.0.033 allows unauthenticated remote attackers to execute operating-system commands with the privileges of the web service via causing crafted mai",
+   "kind": "vuln",
+   "tags": [
+    "NVD",
+    "CVSS 9.2"
+   ],
+   "source": "nvd",
+   "source_name": "NVD high severity"
+  },
+  {
+   "title": "CVE-2026-151340 (CVSS 8.8)",
+   "cve": "CVE-2026-151340",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-151340",
+   "date": "2026-12-16T21:22:04.767",
+   "summary": "Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting') vulnerability in Wikimedia Foundation MediaWiki - ContentTranslation Extension. This vulnerability is associated with program files includes/SectionTranslationBeforePublishHandler.php. This issue affects MediaWiki -",
+   "kind": "vuln",
+   "tags": [
+    "NVD",
+    "CVSS 8.8"
+   ],
+   "source": "nvd",
+   "source_name": "NVD high severity"
+  },
+  {
+   "title": "CVE-2026-151330 (CVSS 7.1)",
+   "cve": "CVE-2026-151330",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-151330",
+   "date": "2026-12-16T21:22:03.600",
+   "summary": "Improper Access Control vulnerability in Wikimedia Foundation MediaWiki - PageForms Extension. This vulnerability is associated with program files includes/PFCreatePageJob.php, includes/PFFormLinker.php, includes/PFHooks.php, includes/PFUtils.php, includes/parserfunctions/PFFormLink.php, includes/pa",
+   "kind": "vuln",
+   "tags": [
+    "NVD",
+    "CVSS 7.1"
+   ],
+   "source": "nvd",
+   "source_name": "NVD high severity"
   },
   {
    "title": "CVE-2026-151314 (CVSS 9.3)",
@@ -620,76 +700,6 @@
    "source_name": "NVD high severity"
   },
   {
-   "title": "CVE-2026-154365 (CVSS 8.8)",
-   "cve": "CVE-2026-154365",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-154365",
-   "date": "2026-12-16T18:19:27.057",
-   "summary": "Many Notes before 0.19.0 contains an improper authentication vulnerability in OAuthController::store() that links OAuth identities to existing accounts by matching only email addresses. Attackers controlling an identity provider account with an unverified email matching a victim's can log in through",
-   "kind": "vuln",
-   "tags": [
-    "NVD",
-    "CVSS 8.8"
-   ],
-   "source": "nvd",
-   "source_name": "NVD high severity"
-  },
-  {
-   "title": "CVE-2026-154354 (CVSS 7.8)",
-   "cve": "CVE-2026-154354",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-154354",
-   "date": "2026-12-16T18:19:20.327",
-   "summary": "nomarch through 1.4 contains an out-of-bounds write vulnerability in readlzw.c that allows attackers to corrupt memory by supplying an unchecked maxstr value for method 127 archive members. Attackers can craft a .arc or .ark archive whose first compressed byte is 30 or more, overflowing the st_chr a",
-   "kind": "vuln",
-   "tags": [
-    "NVD",
-    "CVSS 7.8"
-   ],
-   "source": "nvd",
-   "source_name": "NVD high severity"
-  },
-  {
-   "title": "CVE-2026-154353 (CVSS 7.8)",
-   "cve": "CVE-2026-154353",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-154353",
-   "date": "2026-12-16T18:19:20.130",
-   "summary": "xpopple through 3.04+git20260802 contains a heap-based buffer overflow in XPDFCore::updateTileData() that allows attackers to corrupt heap memory by writing bitmap pixels without clipping to tile dimensions. Attackers can supply a crafted PDF with a very large MediaBox x origin, causing out-of-bound",
-   "kind": "vuln",
-   "tags": [
-    "NVD",
-    "CVSS 7.8"
-   ],
-   "source": "nvd",
-   "source_name": "NVD high severity"
-  },
-  {
-   "title": "CVE-2026-154351 (CVSS 7.8)",
-   "cve": "CVE-2026-154351",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-154351",
-   "date": "2026-12-16T18:19:19.747",
-   "summary": "nhwcodec through 0.3.7+5 contains a heap-based buffer overflow in decode_image() in decoder/nhw_decoder.c that allows attackers to write past allocated buffers via crafted .nhw files. Attackers can set nhw_res segment lengths exceeding bit_len-derived allocation sizes so nhw-dec overflows heap buffe",
-   "kind": "vuln",
-   "tags": [
-    "NVD",
-    "CVSS 7.8"
-   ],
-   "source": "nvd",
-   "source_name": "NVD high severity"
-  },
-  {
-   "title": "CVE-2026-154347 (CVSS 7.5)",
-   "cve": "CVE-2026-154347",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-154347",
-   "date": "2026-12-16T18:19:18.937",
-   "summary": "fast-csv and @fast-csv/parse before 5.0.9 contain an inefficient algorithmic complexity vulnerability in CsvParserStream._transform() and CsvParserStream.parse() that re-parses the buffered unfinished row on every chunk. Remote attackers can supply CSV input with an unclosed quoted field or no line ",
-   "kind": "vuln",
-   "tags": [
-    "NVD",
-    "CVSS 7.5"
-   ],
-   "source": "nvd",
-   "source_name": "NVD high severity"
-  },
-  {
    "title": "24-year-old Oracle24Shell database flaw lets remote hackers run commands",
    "url": "https://www.bleepingcomputer.com/news/security/24-year-old-oracle24shell-database-flaw-lets-remote-hackers-run-commands/",
    "date": "2026-12-16T18:15:05+00:00",
@@ -1206,16 +1216,6 @@
    ],
    "source": "kev",
    "source_name": "CISA KEV"
-  },
-  {
-   "title": "Hackers breach Redsys payment gateway, 500,000 credit cards exposed",
-   "url": "https://www.bleepingcomputer.com/news/security/hackers-breach-redsys-payment-gateway-500-000-credit-cards-exposed/",
-   "date": "2026-12-15T20:53:52+00:00",
-   "summary": "Spanish payment processor Redsys disclosed that attackers breached part of its e-commerce payment gateway, reportedly exposing data for 500,000 payment cards. [...]",
-   "kind": "news",
-   "tags": [],
-   "source": "bleeping",
-   "source_name": "BleepingComputer"
   },
   {
    "title": "Bex Supply Chain Attack Dumps Production Secrets Into Public GitHub Actions Logs",
