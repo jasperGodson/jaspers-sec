@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T20:32:10.093516+00:00",
+ "updated": "2026-12-24T01:17:57.315260+00:00",
  "sources": [
   {
    "id": "kev",
@@ -60,6 +60,464 @@
  ],
  "items": [
   {
+   "title": "CVE-2026-158228 (CVSS 7.1)",
+   "cve": "CVE-2026-158228",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-158228",
+   "date": "2026-12-23T21:18:42.357",
+   "summary": "Missing Authentication for Critical Function and Insufficiently Protected Credentials in the agentmesh-node sidecar in Google Agent Mesh (github.com/google/agentmesh) versions v0.1.0-rc.9 through v0.2.0 (fixed in v0.3.0). The sidecar exposed HTTP /ext_authz, gRPC Envoy Authorization.Check / ext_proc",
+   "kind": "vuln",
+   "tags": [
+    "NVD",
+    "CVSS 7.1"
+   ],
+   "source": "nvd",
+   "source_name": "NVD high severity"
+  },
+  {
+   "title": "CVE-2026-158227 (CVSS 7.6)",
+   "cve": "CVE-2026-158227",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-158227",
+   "date": "2026-12-23T21:18:42.190",
+   "summary": "Interpretation Conflict in InspectJSONRPCMCPBody (api/mcp.go) in Google Agent Mesh (github.com/google/agentmesh) versions v0.1.0-rc.9 through v0.2.0 (fixed in v0.3.0). Agent Mesh parsed MCP JSON-RPC request bodies with Go's encoding/json (which matches object keys case-insensitively and lets the las",
+   "kind": "vuln",
+   "tags": [
+    "NVD",
+    "CVSS 7.6"
+   ],
+   "source": "nvd",
+   "source_name": "NVD high severity"
+  },
+  {
+   "title": "CVE-2026-158226 (CVSS 8.6)",
+   "cve": "CVE-2026-158226",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-158226",
+   "date": "2026-12-23T21:18:42.047",
+   "summary": "Authentication Bypass by Spoofing and Reliance on Untrusted Inputs in Envoy ext_authz and ext_proc policy enforcement points (internal/envoy/server.go) in Google Agent Mesh (github.com/google/agentmesh) versions v0.1.0-rc.9 through v0.2.0 (fixed in v0.3.0). If a request includes a non-empty X-Mesh-M",
+   "kind": "vuln",
+   "tags": [
+    "NVD",
+    "CVSS 8.6"
+   ],
+   "source": "nvd",
+   "source_name": "NVD high severity"
+  },
+  {
+   "title": "CVE-2026-158188 (CVSS 7.6)",
+   "cve": "CVE-2026-158188",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-158188",
+   "date": "2026-12-23T21:18:41.907",
+   "summary": "Improper Authentication and issuer confusion vulnerability in the Generic Toolbox Auth provider (internal/auth/generic, AuthService.GetClaimsFromHeader) in Google MCP Toolbox for Databases (googleapis/mcp-toolbox) versions 0.31.0 through 1.14.0 (fixed in 1.15.0). When a generic authService is config",
+   "kind": "vuln",
+   "tags": [
+    "NVD",
+    "CVSS 7.6"
+   ],
+   "source": "nvd",
+   "source_name": "NVD high severity"
+  },
+  {
+   "title": "CVE-2026-156869 (CVSS 8.4)",
+   "cve": "CVE-2026-156869",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-156869",
+   "date": "2026-12-23T21:18:41.640",
+   "summary": "Chainguard melange through version 0.59.0 allows an attacker to execute arbitrary commands on the host when a user or automated job runs melange license-check on a crafted .melange.yaml file or an APK containing one. During source extraction, melange inserts unescaped values from fetch and git-check",
+   "kind": "vuln",
+   "tags": [
+    "NVD",
+    "CVSS 8.4"
+   ],
+   "source": "nvd",
+   "source_name": "NVD high severity"
+  },
+  {
+   "title": "CVE-2026-155833 (CVSS 7.2)",
+   "cve": "CVE-2026-155833",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-155833",
+   "date": "2026-12-23T21:18:41.200",
+   "summary": "NocoBase @nocobase/plugin-collection-fdw 2.0.3 through 2.2.64 contains a code execution vulnerability in the databaseServers:testConnection action, which spreads the request values unfiltered into the Database constructor, where Sequelize loads the dialectModulePath option with require(). Attackers ",
+   "kind": "vuln",
+   "tags": [
+    "NVD",
+    "CVSS 7.2"
+   ],
+   "source": "nvd",
+   "source_name": "NVD high severity"
+  },
+  {
+   "title": "CVE-2026-155832 (CVSS 9.8)",
+   "cve": "CVE-2026-155832",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-155832",
+   "date": "2026-12-23T21:18:40.977",
+   "summary": "NocoBase @nocobase/plugin-block-template from 1.7.0 prior to 2.2.59 contains a privilege escalation vulnerability in the blockTemplates:link action, which any signed-in user may call because the plugin grants every blockTemplates action to the loggedIn role and passes the request values unfiltered t",
+   "kind": "vuln",
+   "tags": [
+    "NVD",
+    "CVSS 9.8"
+   ],
+   "source": "nvd",
+   "source_name": "NVD high severity"
+  },
+  {
+   "title": "CVE-2026-130564 (CVSS 7.4)",
+   "cve": "CVE-2026-130564",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-130564",
+   "date": "2026-12-23T21:18:39.643",
+   "summary": "IBM ContextForge MCP Gateway 1.0.0 through 1.1.1 could allow a remote attacker to take over an existing user account due to improper authentication.",
+   "kind": "vuln",
+   "tags": [
+    "NVD",
+    "CVSS 7.4"
+   ],
+   "source": "nvd",
+   "source_name": "NVD high severity"
+  },
+  {
+   "title": "CVE-2026-128883 (CVSS 8.1)",
+   "cve": "CVE-2026-128883",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-128883",
+   "date": "2026-12-23T21:18:39.410",
+   "summary": "IBM ContextForge MCP Gateway 1.0.0 through 1.1.1 could allow a remote authenticated attacker to obtain sensitive information due to improper authorization.",
+   "kind": "vuln",
+   "tags": [
+    "NVD",
+    "CVSS 8.1"
+   ],
+   "source": "nvd",
+   "source_name": "NVD high severity"
+  },
+  {
+   "title": "CVE-2026-127068 (CVSS 8.5)",
+   "cve": "CVE-2026-127068",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-127068",
+   "date": "2026-12-23T21:18:39.033",
+   "summary": "IBM ContextForge MCP Gateway 1.0.0 through 1.1.1 could allow a remote authenticated attacker to bypass security restrictions due to missing authorization.",
+   "kind": "vuln",
+   "tags": [
+    "NVD",
+    "CVSS 8.5"
+   ],
+   "source": "nvd",
+   "source_name": "NVD high severity"
+  },
+  {
+   "title": "CVE-2026-120760 (CVSS 8.5)",
+   "cve": "CVE-2026-120760",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-120760",
+   "date": "2026-12-23T21:18:38.483",
+   "summary": "An integer overflow in the virtual dataset (VDS) layout decoder of HDF5 1.10.0 through 2.3.0 lets an attacker cause a heap buffer overflow, and possibly execute arbitrary code, via a crafted HDF5 file. The affected function is H5D__virtual_load_layout() in src/H5Dvirtual.c (H5O__layout_decode() in s",
+   "kind": "vuln",
+   "tags": [
+    "NVD",
+    "CVSS 8.5"
+   ],
+   "source": "nvd",
+   "source_name": "NVD high severity"
+  },
+  {
+   "title": "CVE-2026-118361 (CVSS 8.0)",
+   "cve": "CVE-2026-118361",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-118361",
+   "date": "2026-12-23T21:18:37.647",
+   "summary": "IBM Power Systems Firemware FW1120.00 through FW1120.02, FW1110.00 through FW1110.32, and FW1060.00 through FW1060.82  is affected by a vulnerability in the partition firmware's Linux image verification. Under specific conditions, an attacker who can influence an administrator to load an attacker ch",
+   "kind": "vuln",
+   "tags": [
+    "NVD",
+    "CVSS 8.0"
+   ],
+   "source": "nvd",
+   "source_name": "NVD high severity"
+  },
+  {
+   "title": "CVE-2026-107344 (CVSS 7.5)",
+   "cve": "CVE-2026-107344",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-107344",
+   "date": "2026-12-23T21:18:36.570",
+   "summary": "IBM Power Systems Firmware FW1120.00 through FW1120.02, and FW1110.00 through FW1110.32 is affected by a vulnerability in the IBMi partition boot loader. An attacker who can supply or modify a partition boot image can bypass secure boot verification, allowing arbitrary code execution within the affe",
+   "kind": "vuln",
+   "tags": [
+    "NVD",
+    "CVSS 7.5"
+   ],
+   "source": "nvd",
+   "source_name": "NVD high severity"
+  },
+  {
+   "title": "CVE-2026-102839 (CVSS 8.3)",
+   "cve": "CVE-2026-102839",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-102839",
+   "date": "2026-12-23T21:18:36.427",
+   "summary": "vutuv is a social network featuring profiles of individuals and organizations. In versions before 7.141.2, when link screenshots are enabled, a member who controls a linked site can cause the screenshot browser to reach internal HTTP services. The application validates only the initial link, not the",
+   "kind": "vuln",
+   "tags": [
+    "NVD",
+    "CVSS 8.3"
+   ],
+   "source": "nvd",
+   "source_name": "NVD high severity"
+  },
+  {
+   "title": "CVE-2026-102838 (CVSS 7.1)",
+   "cve": "CVE-2026-102838",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-102838",
+   "date": "2026-12-23T21:18:36.270",
+   "summary": "mediasoup is a WebRTC video conferencing system. In the npm package mediasoup before 3.23.0, the Rust crate mediasoup before 0.24.0, and the Rust crate mediasoup-sys before 0.14.0, a Producer publishing AV1 scalable video can cause an out-of-bounds write when mediasoup updates an RTP dependency desc",
+   "kind": "vuln",
+   "tags": [
+    "NVD",
+    "CVSS 7.1"
+   ],
+   "source": "nvd",
+   "source_name": "NVD high severity"
+  },
+  {
+   "title": "Casio says Yotpo breach exposed 1.35 million customer records",
+   "url": "https://www.bleepingcomputer.com/news/security/casio-says-yotpo-breach-exposed-135-million-customer-records/",
+   "date": "2026-12-23T20:56:29+00:00",
+   "summary": "Casio confirmed that a data breach at its third-party service provider Yotpo exposed information belonging to its customers. [...]",
+   "kind": "news",
+   "tags": [],
+   "source": "bleeping",
+   "source_name": "BleepingComputer"
+  },
+  {
+   "title": "CVE-2026-6054 (CVSS 7.5)",
+   "cve": "CVE-2026-6054",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-6054",
+   "date": "2026-12-23T20:19:42.543",
+   "summary": "IBM Concert 1.0 through 3.0.0 constructs all or part of a code segment using externally-influenced input from an upstream component, but it does not neutralize or incorrectly neutralizes special elements that could modify the syntax or behavior of the intended code segment.",
+   "kind": "vuln",
+   "tags": [
+    "NVD",
+    "CVSS 7.5"
+   ],
+   "source": "nvd",
+   "source_name": "NVD high severity"
+  },
+  {
+   "title": "CVE-2026-50535 (CVSS 7.3)",
+   "cve": "CVE-2026-50535",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-50535",
+   "date": "2026-12-23T20:19:42.280",
+   "summary": "The Order GLPI plugin allows users to manage order management within GLPI. In version 2.12.7 and prior, the GLPI Orders Management plugin renders the stored Delivery Form field without HTML escaping. A privileged user who can edit the field can store JavaScript that runs in the browser of a user vie",
+   "kind": "vuln",
+   "tags": [
+    "NVD",
+    "CVSS 7.3"
+   ],
+   "source": "nvd",
+   "source_name": "NVD high severity"
+  },
+  {
+   "title": "CVE-2026-50531 (CVSS 7.7)",
+   "cve": "CVE-2026-50531",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-50531",
+   "date": "2026-12-23T20:19:42.127",
+   "summary": "Escalade GLPI plugin is a ticket escalation process helper for GLPI. In versions prior to 2.9.19 and 2.10.0 through 2.10.3, the GLPI Escalade plugin does not enforce sufficient permissions in its ticket cloning and linking handler. A signed-in user with limited access to a ticket can clone or link t",
+   "kind": "vuln",
+   "tags": [
+    "NVD",
+    "CVSS 7.7"
+   ],
+   "source": "nvd",
+   "source_name": "NVD high severity"
+  },
+  {
+   "title": "CVE-2026-48730 (CVSS 7.3)",
+   "cve": "CVE-2026-48730",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-48730",
+   "date": "2026-12-23T20:19:41.753",
+   "summary": "The GLPI Inventory Plugin handles network discovery, inventory, software deployment, and data collection for GLPI agents. In versions 1.6.7 and earlier, the plugin reflects an unescaped parameter from an AJAX request. A crafted request can cause script execution in the browser of a user who receives",
+   "kind": "vuln",
+   "tags": [
+    "NVD",
+    "CVSS 7.3"
+   ],
+   "source": "nvd",
+   "source_name": "NVD high severity"
+  },
+  {
+   "title": "CVE-2026-17127 (CVSS 8.5)",
+   "cve": "CVE-2026-17127",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-17127",
+   "date": "2026-12-23T20:19:41.070",
+   "summary": "IBM API Connect 12.1.0.0 through 12.1.1.4 could allow a remote authenticated attacker to obtain sensitive information from internal network services due to improper validation of user-supplied URLs.",
+   "kind": "vuln",
+   "tags": [
+    "NVD",
+    "CVSS 8.5"
+   ],
+   "source": "nvd",
+   "source_name": "NVD high severity"
+  },
+  {
+   "title": "CVE-2026-158560 (CVSS 7.3)",
+   "cve": "CVE-2026-158560",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-158560",
+   "date": "2026-12-23T20:19:40.267",
+   "summary": "A vulnerability was found in Infisical up to 0.161.0. This affects the function oauth2Login of the file backend/src/services/auth/auth-login-service.ts of the component SSO/OAuth. Performing a manipulation results in improper authentication. The attack can be initiated remotely. Upgrading to version",
+   "kind": "vuln",
+   "tags": [
+    "NVD",
+    "CVSS 7.3"
+   ],
+   "source": "nvd",
+   "source_name": "NVD high severity"
+  },
+  {
+   "title": "CVE-2026-157201 (CVSS 8.7)",
+   "cve": "CVE-2026-157201",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-157201",
+   "date": "2026-12-23T20:19:39.230",
+   "summary": "In the N-able MailAssure ProSpamFilter add-on for DirectAdmin from 4.0.1797661647 and before 4.0.1798041393, the setuid-root getconfig helper verifies only that it was started beneath the DirectAdmin service daemon and does not verify which account is calling it. Code running as an unprivileged Dire",
+   "kind": "vuln",
+   "tags": [
+    "NVD",
+    "CVSS 8.7"
+   ],
+   "source": "nvd",
+   "source_name": "NVD high severity"
+  },
+  {
+   "title": "CVE-2026-157200 (CVSS 8.7)",
+   "cve": "CVE-2026-157200",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-157200",
+   "date": "2026-12-23T20:19:39.087",
+   "summary": "In the N-able MailAssure ProSpamFilter add-on for cPanel from v3.0.1797600620 and before v3.0.1798026582, the setuid-root getconfig helper verifies only that it was started beneath the cPanel service daemon and does not verify which account is calling it. Code running as an unprivileged cPanel accou",
+   "kind": "vuln",
+   "tags": [
+    "NVD",
+    "CVSS 8.7"
+   ],
+   "source": "nvd",
+   "source_name": "NVD high severity"
+  },
+  {
+   "title": "CVE-2026-155829 (CVSS 7.5)",
+   "cve": "CVE-2026-155829",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-155829",
+   "date": "2026-12-23T20:19:37.230",
+   "summary": "homelab-diagram prior to 0.6.1 contains a missing authentication vulnerability in the /ws/lifetime WebSocket endpoint, which exists for the local-mode auto-stop feature but is also mapped in hosted mode, where UseMcpGuard applies no Host, Origin or token check to it. Opening and closing a single Web",
+   "kind": "vuln",
+   "tags": [
+    "NVD",
+    "CVSS 7.5"
+   ],
+   "source": "nvd",
+   "source_name": "NVD high severity"
+  },
+  {
+   "title": "CVE-2026-154976 (CVSS 7.3)",
+   "cve": "CVE-2026-154976",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-154976",
+   "date": "2026-12-23T20:19:36.707",
+   "summary": "IBM Db2 Developer Extension 1.1.2 is impacted by Stored XSS in IBM Db2 Developer Extension Schema Tables view via unescaped table name.",
+   "kind": "vuln",
+   "tags": [
+    "NVD",
+    "CVSS 7.3"
+   ],
+   "source": "nvd",
+   "source_name": "NVD high severity"
+  },
+  {
+   "title": "CVE-2026-133123 (CVSS 8.2)",
+   "cve": "CVE-2026-133123",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-133123",
+   "date": "2026-12-23T20:19:35.363",
+   "summary": "IBM ContextForge MCP Gateway 1.0.0 through 1.1.2 could allow an authenticated user to invoke another tenant's private A2A agent with that tenant's stored credential, caused by a missing authorization check on the agent referenced by an A2A tool. An attacker could exploit this vulnerability to read a",
+   "kind": "vuln",
+   "tags": [
+    "NVD",
+    "CVSS 8.2"
+   ],
+   "source": "nvd",
+   "source_name": "NVD high severity"
+  },
+  {
+   "title": "CVE-2026-130570 (CVSS 7.4)",
+   "cve": "CVE-2026-130570",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-130570",
+   "date": "2026-12-23T20:19:34.990",
+   "summary": "IBM ContextForge MCP Gateway 1.0.0 through 1.1.1 IBM ContextForge MCP Gateway could allow an attacker to forge or replay user identity and privilege claims sent to upstream servers, caused by an incomplete claims signature that omits role, team and administrator fields and has no expiry. When a dedi",
+   "kind": "vuln",
+   "tags": [
+    "NVD",
+    "CVSS 7.4"
+   ],
+   "source": "nvd",
+   "source_name": "NVD high severity"
+  },
+  {
+   "title": "CVE-2026-130568 (CVSS 7.1)",
+   "cve": "CVE-2026-130568",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-130568",
+   "date": "2026-12-23T20:19:34.803",
+   "summary": "IBM ContextForge MCP Gateway 1.0.0 through 1.1.1 IBM ContextForge MCP Gateway could allow an authenticated user to impersonate other users, including the platform administrator, on virtual server endpoints that the user configures, caused by improper validation of which OAuth token issuers a virtual",
+   "kind": "vuln",
+   "tags": [
+    "NVD",
+    "CVSS 7.1"
+   ],
+   "source": "nvd",
+   "source_name": "NVD high severity"
+  },
+  {
+   "title": "CVE-2026-130559 (CVSS 7.2)",
+   "cve": "CVE-2026-130559",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-130559",
+   "date": "2026-12-23T20:19:34.640",
+   "summary": "IBM ContextForge MCP Gateway 1.0.0 through 1.1.1 IBM ContextForge MCP Gateway could allow an authenticated user with team-scoped user management permission to gain platform administrator privileges, caused by missing authorization checks when assigning roles.",
+   "kind": "vuln",
+   "tags": [
+    "NVD",
+    "CVSS 7.2"
+   ],
+   "source": "nvd",
+   "source_name": "NVD high severity"
+  },
+  {
+   "title": "CVE-2026-130558 (CVSS 7.1)",
+   "cve": "CVE-2026-130558",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-130558",
+   "date": "2026-12-23T20:19:34.450",
+   "summary": "IBM ContextForge MCP Gateway 1.0.0 through 1.1.2 could allow an authenticated user with gateway management permission to use a TLS client certificate stored on the gateway host to access certificate-protected upstream services, caused by accepting server file paths for gateway client certificates wi",
+   "kind": "vuln",
+   "tags": [
+    "NVD",
+    "CVSS 7.1"
+   ],
+   "source": "nvd",
+   "source_name": "NVD high severity"
+  },
+  {
+   "title": "CVE-2026-128882 (CVSS 7.4)",
+   "cve": "CVE-2026-128882",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-128882",
+   "date": "2026-12-23T20:19:34.063",
+   "summary": "IBM ContextForge MCP Gateway 1.0.0 through 1.1.1 could allow an authenticated attacker with a pre-existing session token to maintain unauthorized access after a password reset. Due to insufficient session invalidation, JWTs issued prior to account recovery remain authorized until their natural expir",
+   "kind": "vuln",
+   "tags": [
+    "NVD",
+    "CVSS 7.4"
+   ],
+   "source": "nvd",
+   "source_name": "NVD high severity"
+  },
+  {
+   "title": "CVE-2026-128880 (CVSS 8.1)",
+   "cve": "CVE-2026-128880",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-128880",
+   "date": "2026-12-23T20:19:33.887",
+   "summary": "IBM ContextForge MCP Gateway 1.0.0 through 1.1.2 could allow an authenticated user holding a team-scoped API token to modify, disable, or delete an A2A agent belonging to another team, caused by improper enforcement of token team scoping on A2A agent routes. A remote attacker could exploit this vuln",
+   "kind": "vuln",
+   "tags": [
+    "NVD",
+    "CVSS 8.1"
+   ],
+   "source": "nvd",
+   "source_name": "NVD high severity"
+  },
+  {
    "title": "Australian agencies pause online services over holidays to thwart hackers",
    "url": "https://www.bleepingcomputer.com/news/security/australian-agencies-pause-online-services-over-holidays-to-thwart-hackers/",
    "date": "2026-12-23T20:19:22+00:00",
@@ -68,6 +526,128 @@
    "tags": [],
    "source": "bleeping",
    "source_name": "BleepingComputer"
+  },
+  {
+   "title": "Anthropic Says Open-Source Maintainers Patched 21,337 Flaws Found by Its AI Scanner",
+   "url": "https://thehackernews.com/2026/12/anthropic-says-open-source-maintainers.html",
+   "date": "2026-12-23T19:36:16+00:00",
+   "summary": "Anthropic on Tuesday released an updated version of its OSS Scanner tool, stating open-source maintainers fixed 21,337 vulnerabilities reported using the opt-in vulnerability scanner since it was launched in October 2026. In total, OSS Scanner is estimated to have sent 85,077 vulnerability reports a",
+   "kind": "news",
+   "tags": [],
+   "source": "thn",
+   "source_name": "The Hacker News"
+  },
+  {
+   "title": "CVE-2026-81752 (CVSS 7.1)",
+   "cve": "CVE-2026-81752",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-81752",
+   "date": "2026-12-23T19:18:31.447",
+   "summary": "ZITADEL 4.0.0 prior to 4.23.0 contains an improper neutralization of wildcards vulnerability in the organization domain claim, where the query in internal/query/user.go and user_claimed_user_ids.sql matches users against the pattern LIKE '%@' + domain without escaping the LIKE metacharacters % and _",
+   "kind": "vuln",
+   "tags": [
+    "NVD",
+    "CVSS 7.1"
+   ],
+   "source": "nvd",
+   "source_name": "NVD high severity"
+  },
+  {
+   "title": "CVE-2026-52728 (CVSS 8.9)",
+   "cve": "CVE-2026-52728",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-52728",
+   "date": "2026-12-23T19:18:30.897",
+   "summary": "GenericObject is a plugin for GLPI that lets users define and manage custom asset types. In versions 2.12.0 through 2.14.14, the GLPI GenericObject plugin incorporates a custom object type's name into generated PHP locale code without safely handling it as data. An authenticated user with permission",
+   "kind": "vuln",
+   "tags": [
+    "NVD",
+    "CVSS 8.9"
+   ],
+   "source": "nvd",
+   "source_name": "NVD high severity"
+  },
+  {
+   "title": "CVE-2026-50537 (CVSS 7.3)",
+   "cve": "CVE-2026-50537",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-50537",
+   "date": "2026-12-23T19:18:30.753",
+   "summary": "Fields is a GLPI plugin that allows users to add custom fields on GLPI items forms. In versions 1.24.0 and earlier, the plugin stores labels for additional-field blocks and renders them without adequate escaping in the Translation tab. An authenticated user with permission to configure additional fi",
+   "kind": "vuln",
+   "tags": [
+    "NVD",
+    "CVSS 7.3"
+   ],
+   "source": "nvd",
+   "source_name": "NVD high severity"
+  },
+  {
+   "title": "CVE-2026-50533 (CVSS 7.3)",
+   "cve": "CVE-2026-50533",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-50533",
+   "date": "2026-12-23T19:18:30.607",
+   "summary": "TreeView is a GLPI plugin that lets users browse their inventory through a tree view. In version 1.20.1, the GLPI Treeview plugin renders inventory and location node labels without HTML escaping. A privileged authenticated user who can edit the underlying names can store JavaScript that executes in ",
+   "kind": "vuln",
+   "tags": [
+    "NVD",
+    "CVSS 7.3"
+   ],
+   "source": "nvd",
+   "source_name": "NVD high severity"
+  },
+  {
+   "title": "CVE-2026-159003 (CVSS 8.7)",
+   "cve": "CVE-2026-159003",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-159003",
+   "date": "2026-12-23T19:18:30.227",
+   "summary": "Uptime Kuma is an open source, self-hosted monitoring tool. In versions 1.0.6 through 2.5.7, the Apprise notification provider does not separate the user-supplied appriseURL value from command-line options. On installations with Apprise available, an authenticated user who can test notifications can",
+   "kind": "vuln",
+   "tags": [
+    "NVD",
+    "CVSS 8.7"
+   ],
+   "source": "nvd",
+   "source_name": "NVD high severity"
+  },
+  {
+   "title": "CVE-2026-158554 (CVSS 7.3)",
+   "cve": "CVE-2026-158554",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-158554",
+   "date": "2026-12-23T19:18:24.850",
+   "summary": "A vulnerability was determined in code-projects Car Rental 1.0. Impacted is an unknown function of the file /includes/forgotpassword.php. This manipulation causes weak password recovery. The attack may be initiated remotely. The exploit has been publicly disclosed and may be utilized.",
+   "kind": "vuln",
+   "tags": [
+    "NVD",
+    "CVSS 7.3"
+   ],
+   "source": "nvd",
+   "source_name": "NVD high severity"
+  },
+  {
+   "title": "CVE-2026-158553 (CVSS 7.5)",
+   "cve": "CVE-2026-158553",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-158553",
+   "date": "2026-12-23T19:18:24.550",
+   "summary": "A vulnerability was found in Open5GS 2.6.6/2.7.7/2.8.0. This issue affects the function ogs_pfcp_parse_msg of the file lib/pfcp/message.c of the component PFCP Message Parser. The manipulation results in missing release of resource. The attack can be launched remotely. The exploit has been made publ",
+   "kind": "vuln",
+   "tags": [
+    "NVD",
+    "CVSS 7.5"
+   ],
+   "source": "nvd",
+   "source_name": "NVD high severity"
+  },
+  {
+   "title": "CVE-2026-158552 (CVSS 7.3)",
+   "cve": "CVE-2026-158552",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-158552",
+   "date": "2026-12-23T19:18:24.233",
+   "summary": "A vulnerability has been found in Xorux LPAR2RRD up to 8.07. This vulnerability affects unknown code of the file /lpar2rrd-cgi/upgrade.sh of the component Upgrade Handler. The manipulation of the argument upgfile leads to download of code without integrity check. The attack can be initiated remotely",
+   "kind": "vuln",
+   "tags": [
+    "NVD",
+    "CVSS 7.3"
+   ],
+   "source": "nvd",
+   "source_name": "NVD high severity"
   },
   {
    "title": "W3C resets all account passwords after hackers breach its systems",
@@ -80,132 +660,6 @@
    "source_name": "BleepingComputer"
   },
   {
-   "title": "CVE-2026-158987 (CVSS 9.8)",
-   "cve": "CVE-2026-158987",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-158987",
-   "date": "2026-12-23T18:19:26.753",
-   "summary": "goshs 2.0.0 before 2.1.9 contains a missing authentication vulnerability in the Check() startup guard that allows unauthenticated attackers to reach command execution and catcher modes when basic auth credentials are empty. Attackers can target servers configured with a -b value of ':' or empty conf",
-   "kind": "vuln",
-   "tags": [
-    "NVD",
-    "CVSS 9.8"
-   ],
-   "source": "nvd",
-   "source_name": "NVD high severity"
-  },
-  {
-   "title": "CVE-2026-158986 (CVSS 7.4)",
-   "cve": "CVE-2026-158986",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-158986",
-   "date": "2026-12-23T18:19:26.550",
-   "summary": "goshs 2.0.0 before 2.1.9 contains an authentication bypass vulnerability that allows unauthenticated attackers to log in by supplying the stored bcrypt hash as the password. Attackers who obtain the hash from startup logs, process command lines, or config files can authenticate over FTP, SFTP or SMB",
-   "kind": "vuln",
-   "tags": [
-    "NVD",
-    "CVSS 7.4"
-   ],
-   "source": "nvd",
-   "source_name": "NVD high severity"
-  },
-  {
-   "title": "CVE-2026-158985 (CVSS 8.2)",
-   "cve": "CVE-2026-158985",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-158985",
-   "date": "2026-12-23T18:19:26.363",
-   "summary": "AnQiCMS 3.5.2 before 3.8.1 contains a weak password recovery vulnerability in ApiResetUserPassword that allows unauthenticated attackers to reset passwords by forging reset tokens. Attackers who know the email of a Google sign-in account can compute the token as Md5 of the email, set a new password ",
-   "kind": "vuln",
-   "tags": [
-    "NVD",
-    "CVSS 8.2"
-   ],
-   "source": "nvd",
-   "source_name": "NVD high severity"
-  },
-  {
-   "title": "CVE-2026-158983 (CVSS 8.8)",
-   "cve": "CVE-2026-158983",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-158983",
-   "date": "2026-12-23T18:19:25.960",
-   "summary": "Webmin through 2.680 contains an incorrect authorization vulnerability in miniserv that allows local Unix users without sudo rights to obtain a root Webmin session by bypassing the sudo-rights check. Attackers can log in through /pam_login.cgi with their own password or through localauth without a p",
-   "kind": "vuln",
-   "tags": [
-    "NVD",
-    "CVSS 8.8"
-   ],
-   "source": "nvd",
-   "source_name": "NVD high severity"
-  },
-  {
-   "title": "CVE-2026-158641 (CVSS 7.8)",
-   "cve": "CVE-2026-158641",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-158641",
-   "date": "2026-12-23T18:19:25.310",
-   "summary": "A flaw was found in insights-core due to an incomplete fix for CVE-2026-85041. The validation of executable paths derived from running processes relies on file ownership and permission information that can be manipulated through a user-controlled FUSE filesystem. On systems configured to permit acce",
-   "kind": "vuln",
-   "tags": [
-    "NVD",
-    "CVSS 7.8"
-   ],
-   "source": "nvd",
-   "source_name": "NVD high severity"
-  },
-  {
-   "title": "CVE-2026-158545 (CVSS 9.6)",
-   "cve": "CVE-2026-158545",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-158545",
-   "date": "2026-12-23T18:19:24.157",
-   "summary": "A vulnerability was identified in TOTOLINK A950RG up to 4.1.2cu.5268_B20221104. This affects the function parse_upgserver_info of the file /bin/cloudupdate_check of the component Cloud Updater. The manipulation of the argument magicid/url leads to os command injection. Remote exploitation of the att",
-   "kind": "vuln",
-   "tags": [
-    "NVD",
-    "CVSS 9.6"
-   ],
-   "source": "nvd",
-   "source_name": "NVD high severity"
-  },
-  {
-   "title": "CVE-2026-156610 (CVSS 7.1)",
-   "cve": "CVE-2026-156610",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-156610",
-   "date": "2026-12-23T18:19:21.877",
-   "summary": "SolDevelo Worklogs 1.6.9-jira11 for Jira Data Center allows an authenticated user to request worklogs by issue ID through POST /rest/com.soldevelo.apps.worklogs/1.0/issue/worklogs without a per-issue Browse Projects authorization check. Worklogs from restricted projects may be returned, including co",
-   "kind": "vuln",
-   "tags": [
-    "NVD",
-    "CVSS 7.1"
-   ],
-   "source": "nvd",
-   "source_name": "NVD high severity"
-  },
-  {
-   "title": "CVE-2026-102749 (CVSS 8.4)",
-   "cve": "CVE-2026-102749",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-102749",
-   "date": "2026-12-23T18:19:15.053",
-   "summary": "Tcpreplay is a suite of pcap tools for *NIX and Windows. In versions 4.5.3 and earlier, and version 4.6.0-beta1, the ip6_opt Fragroute module grows IPv6 packets to insert extension headers without checking the packet buffer's remaining capacity. A Fragroute-enabled build processing IPv6 input under ",
-   "kind": "vuln",
-   "tags": [
-    "NVD",
-    "CVSS 8.4"
-   ],
-   "source": "nvd",
-   "source_name": "NVD high severity"
-  },
-  {
-   "title": "CVE-2026-102614 (CVSS 8.4)",
-   "cve": "CVE-2026-102614",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-102614",
-   "date": "2026-12-23T18:19:14.853",
-   "summary": "Tcpreplay is a suite of pcap tools for *NIX and Windows. In versions 4.5.3 and earlier, and version 4.6.0-beta1, Tcprewrite's tcp_opt Fragroute module uses the size of a pointer instead of the packet buffer's capacity when calculating space for TCP options. In a Fragroute-enabled build using that mo",
-   "kind": "vuln",
-   "tags": [
-    "NVD",
-    "CVSS 8.4"
-   ],
-   "source": "nvd",
-   "source_name": "NVD high severity"
-  },
-  {
    "title": "DigiCert, Barnes & Noble sites compromised to steal credit cards",
    "url": "https://www.bleepingcomputer.com/news/security/digicert-barnes-and-noble-sites-compromised-to-steal-credit-cards/",
    "date": "2026-12-23T17:40:49+00:00",
@@ -216,370 +670,6 @@
    "source_name": "BleepingComputer"
   },
   {
-   "title": "CVE-2026-158974 (CVSS 7.7)",
-   "cve": "CVE-2026-158974",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-158974",
-   "date": "2026-12-23T17:18:26.287",
-   "summary": "Coraza WAF before 3.9.0 contains an expected behavior violation vulnerability in its multipart/form-data body processor, which inserts uploaded-file data into the FILES, FILES_NAMES, FILES_SIZES and FILES_TMPNAMES collections using the empty string instead of the field name as the key, causing keyed",
-   "kind": "vuln",
-   "tags": [
-    "NVD",
-    "CVSS 7.7"
-   ],
-   "source": "nvd",
-   "source_name": "NVD high severity"
-  },
-  {
-   "title": "CVE-2026-158961 (CVSS 7.3)",
-   "cve": "CVE-2026-158961",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-158961",
-   "date": "2026-12-23T17:18:26.100",
-   "summary": "Pinry before 2.1.17 contains a stored cross-site scripting vulnerability in ImageManager.create_for_url() that allows authenticated users to store HTML files by naming fetched images after the URL path segment. Attackers can make the server fetch an image/HTML polyglot from a URL ending in .html, se",
-   "kind": "vuln",
-   "tags": [
-    "NVD",
-    "CVSS 7.3"
-   ],
-   "source": "nvd",
-   "source_name": "NVD high severity"
-  },
-  {
-   "title": "CVE-2026-158960 (CVSS 7.3)",
-   "cve": "CVE-2026-158960",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-158960",
-   "date": "2026-12-23T17:18:25.910",
-   "summary": "Pinry before 2.1.17 contains a stored cross-site scripting vulnerability in the niceLinks() helper that fails to escape double quotes in pin description URLs rendered with v-html. Authenticated users, including self-registered accounts, can store a URL that breaks out of the href attribute to inject",
-   "kind": "vuln",
-   "tags": [
-    "NVD",
-    "CVSS 7.3"
-   ],
-   "source": "nvd",
-   "source_name": "NVD high severity"
-  },
-  {
-   "title": "CVE-2026-158959 (CVSS 8.8)",
-   "cve": "CVE-2026-158959",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-158959",
-   "date": "2026-12-23T17:18:25.690",
-   "summary": "Goploy before 1.20.1 contains an incorrect authorization vulnerability in the GetBindUserList, Edit, AddUser and RemoveUser namespace handlers that allows namespace managers to act on namespaces they do not belong to. Attackers holding the manager role in one namespace can supply another namespace i",
-   "kind": "vuln",
-   "tags": [
-    "NVD",
-    "CVSS 8.8"
-   ],
-   "source": "nvd",
-   "source_name": "NVD high severity"
-  },
-  {
-   "title": "CVE-2026-158953 (CVSS 7.8)",
-   "cve": "CVE-2026-158953",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-158953",
-   "date": "2026-12-23T17:18:24.543",
-   "summary": "protoc-gen-validate before 1.3.4 contains a code injection vulnerability in its Python runtime validator that allows attackers to execute Python code via unquoted schema rule values passed to exec(). Attackers can supply a crafted .proto schema with malicious byte rule values or Any type URLs to run",
-   "kind": "vuln",
-   "tags": [
-    "NVD",
-    "CVSS 7.8"
-   ],
-   "source": "nvd",
-   "source_name": "NVD high severity"
-  },
-  {
-   "title": "CVE-2026-158952 (CVSS 7.8)",
-   "cve": "CVE-2026-158952",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-158952",
-   "date": "2026-12-23T17:18:24.353",
-   "summary": "Bufbuild protoc-gen-validate before 1.3.4 contains a code injection vulnerability in its Java code generator that fails to safely quote string rule values and Any type URLs as Java string literals. Attackers supplying a crafted .proto schema can break out of string literals in const, in, pattern, or",
-   "kind": "vuln",
-   "tags": [
-    "NVD",
-    "CVSS 7.8"
-   ],
-   "source": "nvd",
-   "source_name": "NVD high severity"
-  },
-  {
-   "title": "CVE-2026-158951 (CVSS 8.1)",
-   "cve": "CVE-2026-158951",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-158951",
-   "date": "2026-12-23T17:18:24.167",
-   "summary": "Odysseus through 1.0.3 contains an incorrect authorization vulnerability in the legacy /api/email/* routes that allows API token holders to bypass scope restrictions because require_owner() and require_user() skip bearer token scope checks. Attackers holding a chat-scoped API token can call /list, /",
-   "kind": "vuln",
-   "tags": [
-    "NVD",
-    "CVSS 8.1"
-   ],
-   "source": "nvd",
-   "source_name": "NVD high severity"
-  },
-  {
-   "title": "CVE-2026-158950 (CVSS 7.5)",
-   "cve": "CVE-2026-158950",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-158950",
-   "date": "2026-12-23T17:18:23.977",
-   "summary": "smallvec 1.15.0 before 1.16.7 with the impl_bincode feature contains an excessive memory allocation vulnerability in SmallVec Decode::decode and BorrowDecode::borrow_decode implementations. Attackers can supply a nine-byte input encoding a length of u64::MAX or a large length like 1 GiB to trigger c",
-   "kind": "vuln",
-   "tags": [
-    "NVD",
-    "CVSS 7.5"
-   ],
-   "source": "nvd",
-   "source_name": "NVD high severity"
-  },
-  {
-   "title": "CVE-2026-158949 (CVSS 7.5)",
-   "cve": "CVE-2026-158949",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-158949",
-   "date": "2026-12-23T17:18:23.787",
-   "summary": "daily_stock_analysis before 3.14.2 contains a path traversal vulnerability in the serve_spa handler for the /{full_path:path} route in api/app.py that allows unauthenticated attackers to read files outside the static directory. Attackers can send requests with .. or percent-encoded %2e%2e segments t",
-   "kind": "vuln",
-   "tags": [
-    "NVD",
-    "CVSS 7.5"
-   ],
-   "source": "nvd",
-   "source_name": "NVD high severity"
-  },
-  {
-   "title": "CVE-2026-158948 (CVSS 7.5)",
-   "cve": "CVE-2026-158948",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-158948",
-   "date": "2026-12-23T17:18:23.597",
-   "summary": "Rowboat before 0.7.0 contains an incomplete denylist vulnerability in extractCommandNames() in command-executor.ts that allows attackers to bypass the command allowlist using a single & separator. Attackers controlling content the agent reads, such as prompt-injected tool output, can chain commands ",
-   "kind": "vuln",
-   "tags": [
-    "NVD",
-    "CVSS 7.5"
-   ],
-   "source": "nvd",
-   "source_name": "NVD high severity"
-  },
-  {
-   "title": "CVE-2026-158947 (CVSS 8.1)",
-   "cve": "CVE-2026-158947",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-158947",
-   "date": "2026-12-23T17:18:23.407",
-   "summary": "CocoIndex 1.0.0-alpha.7 before 1.0.4 contains an sql injection vulnerability in its Postgres and SQLite target connectors, which quote table, schema and column identifiers without escaping embedded double quotes. Attackers controlling table_name, pg_schema_name or column names passed to table_target",
-   "kind": "vuln",
-   "tags": [
-    "NVD",
-    "CVSS 8.1"
-   ],
-   "source": "nvd",
-   "source_name": "NVD high severity"
-  },
-  {
-   "title": "CVE-2026-158946 (CVSS 7.1)",
-   "cve": "CVE-2026-158946",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-158946",
-   "date": "2026-12-23T17:18:23.213",
-   "summary": "RuView wifi-densepose-sensing-server before 0.3.1 contains an origin validation error that allows remote attackers to perform DNS rebinding because HTTP and WebSocket routers lack Host header validation or CORS. Malicious web pages can rebind to 127.0.0.1 to read pose data and vital signs, and invok",
-   "kind": "vuln",
-   "tags": [
-    "NVD",
-    "CVSS 7.1"
-   ],
-   "source": "nvd",
-   "source_name": "NVD high severity"
-  },
-  {
-   "title": "CVE-2026-158945 (CVSS 7.1)",
-   "cve": "CVE-2026-158945",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-158945",
-   "date": "2026-12-23T17:18:23.013",
-   "summary": "9router before 0.4.30 contains an origin validation error in src/app/callback/page.js that sends OAuth code and state to window.opener via postMessage with a wildcard target origin. Attackers can open a provider authorization popup using 9router's public client_id and localhost callback, capture the",
-   "kind": "vuln",
-   "tags": [
-    "NVD",
-    "CVSS 7.1"
-   ],
-   "source": "nvd",
-   "source_name": "NVD high severity"
-  },
-  {
-   "title": "CVE-2026-158944 (CVSS 8.0)",
-   "cve": "CVE-2026-158944",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-158944",
-   "date": "2026-12-23T17:18:22.817",
-   "summary": "Mercury Agent before 1.1.11 contains an OS command injection vulnerability in PermissionManager.checkShellCommand() that allows attackers to bypass approval checks by chaining shell segments. Attackers influencing tool calls through prompt-injected content can append commands to auto-approved prefix",
-   "kind": "vuln",
-   "tags": [
-    "NVD",
-    "CVSS 8.0"
-   ],
-   "source": "nvd",
-   "source_name": "NVD high severity"
-  },
-  {
-   "title": "CVE-2026-158943 (CVSS 8.1)",
-   "cve": "CVE-2026-158943",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-158943",
-   "date": "2026-12-23T17:18:22.620",
-   "summary": "agentmemory before 0.9.18 contains an origin validation error in the viewer server that allows remote attackers to reach the authenticated REST API proxy by never validating the Host header. Attackers can lure users to a malicious page and use DNS rebinding to point a hostname at 127.0.0.1, reading ",
-   "kind": "vuln",
-   "tags": [
-    "NVD",
-    "CVSS 8.1"
-   ],
-   "source": "nvd",
-   "source_name": "NVD high severity"
-  },
-  {
-   "title": "CVE-2026-158942 (CVSS 8.8)",
-   "cve": "CVE-2026-158942",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-158942",
-   "date": "2026-12-23T17:18:22.430",
-   "summary": "wterm (@wterm/dom) before 0.1.9 contains a command injection vulnerability in handlePaste() that fails to strip ESC bytes from pasted text in bracketed paste mode. Attackers controlling clipboard contents can embed an ESC[201~ sequence and carriage return to end bracketed paste early and execute com",
-   "kind": "vuln",
-   "tags": [
-    "NVD",
-    "CVSS 8.8"
-   ],
-   "source": "nvd",
-   "source_name": "NVD high severity"
-  },
-  {
-   "title": "CVE-2026-158941 (CVSS 8.2)",
-   "cve": "CVE-2026-158941",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-158941",
-   "date": "2026-12-23T17:18:22.227",
-   "summary": "Janus WebRTC Server before 0.16.6 and 1.0.0 before 1.4.6 contains a heap-based buffer overflow in janus_audiobridge_participant_denoise() in the AudioBridge plugin when built with RNNoise. Remote participants joining a sub-48 kHz room with denoise enabled can send a 60 ms or 120 ms Opus packet to wr",
-   "kind": "vuln",
-   "tags": [
-    "NVD",
-    "CVSS 8.2"
-   ],
-   "source": "nvd",
-   "source_name": "NVD high severity"
-  },
-  {
-   "title": "CVE-2026-158933 (CVSS 8.7)",
-   "cve": "CVE-2026-158933",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-158933",
-   "date": "2026-12-23T17:18:20.503",
-   "summary": "Gravitee API Management 4.4.0 before 4.10.44, 4.11.0 before 4.11.41, 4.12.0 before 4.12.35, 4.13.0 before 4.13.13, and 4.14.0 before 4.14.3 contains a stored cross-site scripting vulnerability in the Next Developer Portal that lets API owners inject scripts via AsciiDoc and Markdown pages passed to ",
-   "kind": "vuln",
-   "tags": [
-    "NVD",
-    "CVSS 8.7"
-   ],
-   "source": "nvd",
-   "source_name": "NVD high severity"
-  },
-  {
-   "title": "CVE-2026-158544 (CVSS 9.1)",
-   "cve": "CVE-2026-158544",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-158544",
-   "date": "2026-12-23T17:18:16.777",
-   "summary": "A vulnerability was determined in TOTOLINK A950RG 4.1.2cu.5268_B20221104. The impacted element is the function setWiFiWdsAddConfig of the file /lib/cste_modules/wireless.so. Executing a manipulation of the argument wdsList can lead to stack-based buffer overflow. The attack may be launched remotely.",
-   "kind": "vuln",
-   "tags": [
-    "NVD",
-    "CVSS 9.1"
-   ],
-   "source": "nvd",
-   "source_name": "NVD high severity"
-  },
-  {
-   "title": "CVE-2026-158543 (CVSS 7.5)",
-   "cve": "CVE-2026-158543",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-158543",
-   "date": "2026-12-23T17:18:16.520",
-   "summary": "A vulnerability was found in TOTOLINK X6000R 9.4.0cu.1360_B20241207. The affected element is the function setLanguageCfg of the component shttpd. Performing a manipulation of the argument lang results in stack-based buffer overflow. The attack may be initiated remotely. The exploit has been made pub",
-   "kind": "vuln",
-   "tags": [
-    "NVD",
-    "CVSS 7.5"
-   ],
-   "source": "nvd",
-   "source_name": "NVD high severity"
-  },
-  {
-   "title": "CVE-2026-158540 (CVSS 10.0)",
-   "cve": "CVE-2026-158540",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-158540",
-   "date": "2026-12-23T17:18:16.250",
-   "summary": "A vulnerability was found in Tenda AC8 02.03.01.90_multi. Affected is an unknown function of the file /goform/setWizard. Performing a manipulation of the argument wifiSSID/wifiPwd results in stack-based buffer overflow. Remote exploitation of the attack is possible. The exploit has been made public ",
-   "kind": "vuln",
-   "tags": [
-    "NVD",
-    "CVSS 10.0"
-   ],
-   "source": "nvd",
-   "source_name": "NVD high severity"
-  },
-  {
-   "title": "CVE-2026-158539 (CVSS 10.0)",
-   "cve": "CVE-2026-158539",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-158539",
-   "date": "2026-12-23T17:18:15.987",
-   "summary": "A vulnerability has been found in D-Link DIR-823X 250416. This impacts an unknown function of the file /usr/sbin/goahead. Such manipulation of the argument sessionid leads to missing authentication. The attack may be launched remotely. The exploit has been disclosed to the public and may be used.",
-   "kind": "vuln",
-   "tags": [
-    "NVD",
-    "CVSS 10.0"
-   ],
-   "source": "nvd",
-   "source_name": "NVD high severity"
-  },
-  {
-   "title": "CVE-2026-158196 (CVSS 8.8)",
-   "cve": "CVE-2026-158196",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-158196",
-   "date": "2026-12-23T17:18:15.123",
-   "summary": "A flaw was found in the OpenPERouter operator. Due to improper authorization controls in Custom Resource Definitions (CRDs) aggregated by the Operator Lifecycle Manager (OLM), namespace-level users are automatically granted permissions over privileged cluster resources. An authenticated user with na",
-   "kind": "vuln",
-   "tags": [
-    "NVD",
-    "CVSS 8.8"
-   ],
-   "source": "nvd",
-   "source_name": "NVD high severity"
-  },
-  {
-   "title": "CVE-2026-158195 (CVSS 8.1)",
-   "cve": "CVE-2026-158195",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-158195",
-   "date": "2026-12-23T17:18:14.997",
-   "summary": "Source review identified potential cross-namespace restore access in the VM File Restore component deployed by OADP Operator. Its APIs describe foreign Secret copying and selected destination namespaces that a privileged external controller may honor. A tenant able to submit these resources could ob",
-   "kind": "vuln",
-   "tags": [
-    "NVD",
-    "CVSS 8.1"
-   ],
-   "source": "nvd",
-   "source_name": "NVD high severity"
-  },
-  {
-   "title": "CVE-2026-158191 (CVSS 9.9)",
-   "cve": "CVE-2026-158191",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-158191",
-   "date": "2026-12-23T17:18:14.817",
-   "summary": "A tenant with only namespace-scoped edit can create, edit, or delete PeerPod resources custom resources in their own namespace. Peerpods This gives tenants the ability to delete custom PeerPods that name an arbitrary cloud instance ID and cause the operator to terminate that VM using the cluster's c",
-   "kind": "vuln",
-   "tags": [
-    "NVD",
-    "CVSS 9.9"
-   ],
-   "source": "nvd",
-   "source_name": "NVD high severity"
-  },
-  {
-   "title": "CVE-2025-71506 (CVSS 8.1)",
-   "cve": "CVE-2025-71506",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2025-71506",
-   "date": "2026-12-23T17:18:03.247",
-   "summary": "AI Hedge Fund before 2.1.0, including v2026.5.9 through v2026.7.10, contains a path traversal vulnerability in save_json_file() that allows unauthenticated attackers to write files outside the outputs directory. Attackers can send POST requests to /storage/save-json with ../ sequences or absolute pa",
-   "kind": "vuln",
-   "tags": [
-    "NVD",
-    "CVSS 8.1"
-   ],
-   "source": "nvd",
-   "source_name": "NVD high severity"
-  },
-  {
    "title": "New WA Sync Malware Steals WhatsApp Web Sessions, Browser Cookies, and Saved Passwords",
    "url": "https://thehackernews.com/2026/12/new-wa-sync-malware-steals-whatsapp-web.html",
    "date": "2026-12-23T16:50:51+00:00",
@@ -588,76 +678,6 @@
    "tags": [],
    "source": "thn",
    "source_name": "The Hacker News"
-  },
-  {
-   "title": "CVE-2026-19497 (CVSS 7.1)",
-   "cve": "CVE-2026-19497",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-19497",
-   "date": "2026-12-23T16:19:52.757",
-   "summary": "IBM Security Verify Access 10.0 through 10.0.9.4 Interim Fix 001 and IBM Verify Identity Access 11.0 through 11.0.3.2 Interim Fix 001 Appliance could allow a remote authenticated attacker to obtain sensitive information due to an XML external entity (XXE) injection vulnerability.",
-   "kind": "vuln",
-   "tags": [
-    "NVD",
-    "CVSS 7.1"
-   ],
-   "source": "nvd",
-   "source_name": "NVD high severity"
-  },
-  {
-   "title": "CVE-2026-19495 (CVSS 9.1)",
-   "cve": "CVE-2026-19495",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-19495",
-   "date": "2026-12-23T16:19:52.577",
-   "summary": "IBM Security Verify Access 10.0 through 10.0.9.4 Interim Fix 001 and IBM Verify Identity Access 11.0 through 11.0.3.2 Interim Fix 001 Appliance could allow a remote attacker to forge security tokens due to improper authentication.",
-   "kind": "vuln",
-   "tags": [
-    "NVD",
-    "CVSS 9.1"
-   ],
-   "source": "nvd",
-   "source_name": "NVD high severity"
-  },
-  {
-   "title": "CVE-2026-18820 (CVSS 8.1)",
-   "cve": "CVE-2026-18820",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-18820",
-   "date": "2026-12-23T16:19:51.903",
-   "summary": "IBM Security Verify Access 10.0 through 10.0.9.4 Interim Fix 001 and IBM Verify Identity Access 11.0 through 11.0.3.2 Interim Fix 001 Appliance could allow a remote attacker to perform unauthorized actions due to cross-site request forgery.",
-   "kind": "vuln",
-   "tags": [
-    "NVD",
-    "CVSS 8.1"
-   ],
-   "source": "nvd",
-   "source_name": "NVD high severity"
-  },
-  {
-   "title": "CVE-2026-17205 (CVSS 9.8)",
-   "cve": "CVE-2026-17205",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-17205",
-   "date": "2026-12-23T16:19:51.510",
-   "summary": "IBM Security Verify Access 10.0 through 10.0.9.4 Interim Fix 001 and IBM Verify Identity Access 11.0 through 11.0.3.2 Interim Fix 001 Appliance could allow a remote attacker to bypass authentication due to improper authentication and certificate validation.",
-   "kind": "vuln",
-   "tags": [
-    "NVD",
-    "CVSS 9.8"
-   ],
-   "source": "nvd",
-   "source_name": "NVD high severity"
-  },
-  {
-   "title": "CVE-2026-16995 (CVSS 9.0)",
-   "cve": "CVE-2026-16995",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-16995",
-   "date": "2026-12-23T16:19:51.320",
-   "summary": "IBM Security Verify Access 10.0 through 10.0.9.4 Interim Fix 001 and IBM Verify Identity Access 11.0 through 11.0.3.2 Interim Fix 001 Appliance could allow a remote attacker to execute arbitrary code due to unsafe deserialization of Java objects.",
-   "kind": "vuln",
-   "tags": [
-    "NVD",
-    "CVSS 9.0"
-   ],
-   "source": "nvd",
-   "source_name": "NVD high severity"
   },
   {
    "title": "Critical MongoDB Ops Manager Flaw Lets Unauthenticated Attackers Reset Admin Passwords",
@@ -1006,16 +1026,6 @@
    "source_name": "The Hacker News"
   },
   {
-   "title": "Ivanti shuts down ITSM cloud services after AI-driven cyberattack",
-   "url": "https://www.bleepingcomputer.com/news/security/ivanti-suspends-itsm-cloud-environments-after-ai-powered-cyberattack/",
-   "date": "2026-12-22T11:11:31+00:00",
-   "summary": "Ivanti suspended all IT Service Management (ITSM) cloud environments on Monday to respond to an AI-powered cyberattack that first affected the Washington (WAZ) data center region. [...]",
-   "kind": "news",
-   "tags": [],
-   "source": "bleeping",
-   "source_name": "BleepingComputer"
-  },
-  {
    "title": "OpenWrt Patches 13-Year-Old Router Web Interface Flaw That Can Give Attackers Root Access",
    "url": "https://thehackernews.com/2026/12/openwrt-patches-13-year-old-router-web.html",
    "date": "2026-12-22T08:51:20+00:00",
@@ -1278,16 +1288,6 @@
    "url": "https://thehackernews.com/2026/12/suspected-iranian-hackers-use-fake.html",
    "date": "2026-12-18T11:37:38+00:00",
    "summary": "A suspected Iranian cyber espionage campaign has leveraged fake Atlantic Council and CBS News pages to host macOS and Windows backdoors, according to new findings from Iru. It's assessed that the goal of the campaign is to target think-tank fellows, former officials, and outside experts. First signs",
-   "kind": "news",
-   "tags": [],
-   "source": "thn",
-   "source_name": "The Hacker News"
-  },
-  {
-   "title": "How to Prove Your AI Guardrails Stop Real Attacks",
-   "url": "https://thehackernews.com/2026/12/how-to-prove-your-ai-guardrails-stop.html",
-   "date": "2026-12-18T11:25:19+00:00",
-   "summary": "Security teams test their firewalls, EDR systems, and email gateways on a schedule, because experience has taught them that a configured control is not necessarily an effective one. The controls around AI applications haven't progressed to the same standard yet. Most went into production configured,",
    "kind": "news",
    "tags": [],
    "source": "thn",
