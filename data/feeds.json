@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T17:35:46.399205+00:00",
+ "updated": "2026-12-26T21:37:49.864801+00:00",
  "sources": [
   {
    "id": "kev",
@@ -59,6 +59,118 @@
   }
  ],
  "items": [
+  {
+   "title": "CVE-2026-160333 (CVSS 8.3)",
+   "cve": "CVE-2026-160333",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-160333",
+   "date": "2026-12-26T18:19:00.853",
+   "summary": "Dozzle before 11.6.0 contains a cross-site request forgery vulnerability that allows remote attackers to create webhook dispatchers and notification rules by sending text/plain no-cors POSTs. Attackers can plant persistent rules exfiltrating all container logs and metadata to their server, and stop ",
+   "kind": "vuln",
+   "tags": [
+    "NVD",
+    "CVSS 8.3"
+   ],
+   "source": "nvd",
+   "source_name": "NVD high severity"
+  },
+  {
+   "title": "CVE-2026-160332 (CVSS 7.5)",
+   "cve": "CVE-2026-160332",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-160332",
+   "date": "2026-12-26T18:19:00.657",
+   "summary": "Dozzle before 11.6.0 fails to validate the Host header, allowing remote attackers to reach the container exec websocket through DNS rebinding in no-authentication mode. A victim visiting a malicious page lets attackers read /api/events/stream and, with --enable-shell, run commands in containers via ",
+   "kind": "vuln",
+   "tags": [
+    "NVD",
+    "CVSS 7.5"
+   ],
+   "source": "nvd",
+   "source_name": "NVD high severity"
+  },
+  {
+   "title": "CVE-2026-160330 (CVSS 7.1)",
+   "cve": "CVE-2026-160330",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-160330",
+   "date": "2026-12-26T18:19:00.237",
+   "summary": "Halo before 2.27.2 contains a path traversal vulnerability in spec.template handling that allows post authors to render uploaded attachments as Thymeleaf templates. Attackers can set spec.template to a relative path pointing at an uploaded HTML attachment, evaluating server-side expressions that exp",
+   "kind": "vuln",
+   "tags": [
+    "NVD",
+    "CVSS 7.1"
+   ],
+   "source": "nvd",
+   "source_name": "NVD high severity"
+  },
+  {
+   "title": "CVE-2026-157922 (CVSS 8.6)",
+   "cve": "CVE-2026-157922",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-157922",
+   "date": "2026-12-26T18:18:59.620",
+   "summary": "Joomla Extension - hikashop.com - Privilege escalation to Super User through mass actions in HikaShop extension 1.0.0-6.8.5 - Mass actions did not check the permissions of the user running them or the selected user group, and the group value was used in a database query without being cast to a numbe",
+   "kind": "vuln",
+   "tags": [
+    "NVD",
+    "CVSS 8.6"
+   ],
+   "source": "nvd",
+   "source_name": "NVD high severity"
+  },
+  {
+   "title": "CVE-2026-156700 (CVSS 8.3)",
+   "cve": "CVE-2026-156700",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-156700",
+   "date": "2026-12-26T18:18:59.383",
+   "summary": "Joomla Extension - hikashop.com - Customer account takeover through the PayPal Checkout express flow in HikaShop extension 1.0.0-6.8.5 - After an express payment, the PayPal Checkout payment plugin looked up the shop customer by the e-mail address of the PayPal account and preferred a registered cus",
+   "kind": "vuln",
+   "tags": [
+    "NVD",
+    "CVSS 8.3"
+   ],
+   "source": "nvd",
+   "source_name": "NVD high severity"
+  },
+  {
+   "title": "CVE-2026-156691 (CVSS 9.2)",
+   "cve": "CVE-2026-156691",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-156691",
+   "date": "2026-12-26T18:18:59.147",
+   "summary": "Joomla Extension - joomsky.com - Unauthenticated SQL injection in custom job field filters on PHP below 8.1 in JS Jobs extension 1.0.0-1.5.9 - Values of checkbox and multi-select custom job fields were inserted into the job list query with HTML escaping only, which does not escape single quotes on P",
+   "kind": "vuln",
+   "tags": [
+    "NVD",
+    "CVSS 9.2"
+   ],
+   "source": "nvd",
+   "source_name": "NVD high severity"
+  },
+  {
+   "title": "CVE-2026-156687 (CVSS 8.7)",
+   "cve": "CVE-2026-156687",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-156687",
+   "date": "2026-12-26T18:18:59.027",
+   "summary": "Joomla Extension - joomsky.com - SQL injection in saved job searches in JS Jobs extension 1.0.0-1.5.9 - The duration, latitude, longitude and radius values of a saved job search were inserted into the job list query without sanitization. Registered users can execute arbitrary SQL statements. The iss",
+   "kind": "vuln",
+   "tags": [
+    "NVD",
+    "CVSS 8.7"
+   ],
+   "source": "nvd",
+   "source_name": "NVD high severity"
+  },
+  {
+   "title": "CVE-2026-156685 (CVSS 8.7)",
+   "cve": "CVE-2026-156685",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-156685",
+   "date": "2026-12-26T18:18:58.910",
+   "summary": "Joomla Extension - joomsky.com - Missing ownership check when saving resume sections in JS Jobs extension 1.0.0-1.5.9 - The resume save task stored and removed sections of the resume id submitted with the request without an ownership check for unauthenticated users. Unauthenticated users can change ",
+   "kind": "vuln",
+   "tags": [
+    "NVD",
+    "CVSS 8.7"
+   ],
+   "source": "nvd",
+   "source_name": "NVD high severity"
+  },
   {
    "title": "CVE-2026-156699 (CVSS 8.8)",
    "cve": "CVE-2026-156699",
@@ -533,118 +645,6 @@
    "tags": [
     "NVD",
     "CVSS 7.8"
-   ],
-   "source": "nvd",
-   "source_name": "NVD high severity"
-  },
-  {
-   "title": "CVE-2026-160203 (CVSS 8.8)",
-   "cve": "CVE-2026-160203",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-160203",
-   "date": "2026-12-26T13:18:01.853",
-   "summary": "The Indie Stone Project Zomboid before Build 42.23 contains a path traversal vulnerability in ServerSettings.saveSpawnPointsFile that allows malicious Lua mods to write files outside the server settings folder. Attackers can supply a ../ relative path and newline-injected profession names to write a",
-   "kind": "vuln",
-   "tags": [
-    "NVD",
-    "CVSS 8.8"
-   ],
-   "source": "nvd",
-   "source_name": "NVD high severity"
-  },
-  {
-   "title": "CVE-2026-159325 (CVSS 8.8)",
-   "cve": "CVE-2026-159325",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-159325",
-   "date": "2026-12-26T13:18:00.900",
-   "summary": "Cross-Site Request Forgery (CSRF) vulnerability in BdThemes Smart Admin Assistant smart-admin-assistant allows Cross Site Request Forgery.This issue affects Smart Admin Assistant: from n/a before 2.4.6.",
-   "kind": "vuln",
-   "tags": [
-    "NVD",
-    "CVSS 8.8"
-   ],
-   "source": "nvd",
-   "source_name": "NVD high severity"
-  },
-  {
-   "title": "CVE-2026-160191 (CVSS 9.8)",
-   "cve": "CVE-2026-160191",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-160191",
-   "date": "2026-12-26T12:18:31.300",
-   "summary": "Use of hard-coded cryptographic key vulnerability in PruvaSoft Apinizer API GW allows Authentication Bypass.\n\nThis issue affects Apinizer API GW: before 2027.01.02.",
-   "kind": "vuln",
-   "tags": [
-    "NVD",
-    "CVSS 9.8"
-   ],
-   "source": "nvd",
-   "source_name": "NVD high severity"
-  },
-  {
-   "title": "CVE-2026-160190 (CVSS 9.4)",
-   "cve": "CVE-2026-160190",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-160190",
-   "date": "2026-12-26T12:18:31.133",
-   "summary": "Missing authentication for critical function vulnerability in PruvaSoft Apinizer API GW allows Authentication Bypass.\n\nThis issue affects Apinizer API GW: before 2027.01.02.",
-   "kind": "vuln",
-   "tags": [
-    "NVD",
-    "CVSS 9.4"
-   ],
-   "source": "nvd",
-   "source_name": "NVD high severity"
-  },
-  {
-   "title": "CVE-2026-160189 (CVSS 9.1)",
-   "cve": "CVE-2026-160189",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-160189",
-   "date": "2026-12-26T12:18:30.337",
-   "summary": "Improper verification of cryptographic signature vulnerability in PruvaSoft Apinizer API GW allows Authentication Bypass.\n\nThis issue affects Apinizer API GW: before 2027.01.02.",
-   "kind": "vuln",
-   "tags": [
-    "NVD",
-    "CVSS 9.1"
-   ],
-   "source": "nvd",
-   "source_name": "NVD high severity"
-  },
-  {
-   "title": "CVE-2026-160075 (CVSS 7.3)",
-   "cve": "CVE-2026-160075",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-160075",
-   "date": "2026-12-26T11:17:27.343",
-   "summary": "A vulnerability was detected in ThinkCMF up to 8.0.1. Affected by this vulnerability is the function userInfo of the file cmf-api/src/user/controller/ProfileController.php of the component cmf-api User REST API. Performing a manipulation of the argument __TABLE__.user_type results in incorrect autho",
-   "kind": "vuln",
-   "tags": [
-    "NVD",
-    "CVSS 7.3"
-   ],
-   "source": "nvd",
-   "source_name": "NVD high severity"
-  },
-  {
-   "title": "CVE-2026-157195 (CVSS 7.1)",
-   "cve": "CVE-2026-157195",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-157195",
-   "date": "2026-12-26T11:17:26.780",
-   "summary": "Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting') vulnerability in Stiofan UsersWP userswp allows Stored XSS.This issue affects UsersWP: from n/a before 1.2.88.",
-   "kind": "vuln",
-   "tags": [
-    "NVD",
-    "CVSS 7.1"
-   ],
-   "source": "nvd",
-   "source_name": "NVD high severity"
-  },
-  {
-   "title": "CVE-2026-156663 (CVSS 8.7)",
-   "cve": "CVE-2026-156663",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-156663",
-   "date": "2026-12-26T11:17:26.580",
-   "summary": "Improper Validation of Specified Quantity in Input (CWE-1284) in go-parsesyslog, in rfc5424/rfc5424.go, from 0.3.0 before 0.3.2. A party that supplies an RFC 5425 octet counted frame whose declared length is shorter than the frame's own header stops the parsing goroutine with a runtime panic. The RF",
-   "kind": "vuln",
-   "tags": [
-    "NVD",
-    "CVSS 8.7"
    ],
    "source": "nvd",
    "source_name": "NVD high severity"
