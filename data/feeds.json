@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T23:22:47.755765+00:00",
+ "updated": "2026-12-30T05:54:41.260648+00:00",
  "sources": [
   {
    "id": "kev",
@@ -59,6 +59,138 @@
   }
  ],
  "items": [
+  {
+   "title": "CVE-2026-162324 (CVSS 8.1)",
+   "cve": "CVE-2026-162324",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-162324",
+   "date": "2026-12-30T05:19:38.430",
+   "summary": "musl libc before 1.2.7, when an untrusted regular expression is used with regcomp, has multiple integer overflows, possibly leading to incorrect allocation sizes and out-of-bounds heap writes. NOTE: this issue exists because of an incomplete fix for CVE-2026-107891 that did not consider a certain \"n",
+   "kind": "vuln",
+   "tags": [
+    "NVD",
+    "CVSS 8.1"
+   ],
+   "source": "nvd",
+   "source_name": "NVD high severity"
+  },
+  {
+   "title": "CVE-2026-162035 (CVSS 7.3)",
+   "cve": "CVE-2026-162035",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-162035",
+   "date": "2026-12-30T05:19:38.027",
+   "summary": "A vulnerability was detected in CatchAdmin 1.2.0/1.2.1. This impacts the function install of the file src/Support/ComposerPackageInstaller.php of the component Plugin Installer. The manipulation of the argument Name results in os command injection. The attack may be launched remotely. The exploit is",
+   "kind": "vuln",
+   "tags": [
+    "NVD",
+    "CVSS 7.3"
+   ],
+   "source": "nvd",
+   "source_name": "NVD high severity"
+  },
+  {
+   "title": "CVE-2026-160199 (CVSS 8.6)",
+   "cve": "CVE-2026-160199",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-160199",
+   "date": "2026-12-30T05:19:36.413",
+   "summary": "iTerm2 from 3.5.0beta6 before 3.7.11 accepts SSH Integration connection arguments from terminal output without verifying their origin, and reuses them in a local command without proper quoting. An attacker who can get text printed in the terminal, or who controls an SSH server, can run a command on ",
+   "kind": "vuln",
+   "tags": [
+    "NVD",
+    "CVSS 8.6"
+   ],
+   "source": "nvd",
+   "source_name": "NVD high severity"
+  },
+  {
+   "title": "CISA Flags 4 Actively Exploited Flaws in GLPI, CAREL and Nu.Validator Behind W3C Breach",
+   "url": "https://thehackernews.com/2026/12/cisa-flags-4-actively-exploited-flaws.html",
+   "date": "2026-12-30T05:18:45+00:00",
+   "summary": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Tuesday placed four vulnerabilities affecting Teclib GLPI, pluginsGLPI, CAREL boss supervisors, and Nu.Validator to its Known Exploited Vulnerabilities (KEV) catalog, citing evidence of active exploitation. Details of the flaws are ",
+   "kind": "news",
+   "tags": [],
+   "source": "thn",
+   "source_name": "The Hacker News"
+  },
+  {
+   "title": "Apache Software Foundation Breached via Public Syncope Demo, Exposing Backups and Credentials",
+   "url": "https://thehackernews.com/2026/12/apache-software-foundation-breached-via.html",
+   "date": "2026-12-30T02:38:42+00:00",
+   "summary": "An intruder gained access to some of the Apache Software Foundation's internal systems, backups, and the credentials stored there, the foundation said in a security notice posted last week. The way in was a public demo of Apache Syncope, the foundation's own identity management software, and the int",
+   "kind": "news",
+   "tags": [],
+   "source": "thn",
+   "source_name": "The Hacker News"
+  },
+  {
+   "title": "CVE-2026-162301 (CVSS 7.3)",
+   "cve": "CVE-2026-162301",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-162301",
+   "date": "2026-12-30T01:18:14.330",
+   "summary": "TubeHaus server before 3.1.0 contains an incorrect authorization vulnerability in public_blocked() that allows unauthenticated attackers to reach protected handlers on public-mode instances by avoiding the /api/p/yt/ substring. Attackers can request suffix-routed paths like /yt/dl or /yt/saved, or p",
+   "kind": "vuln",
+   "tags": [
+    "NVD",
+    "CVSS 7.3"
+   ],
+   "source": "nvd",
+   "source_name": "NVD high severity"
+  },
+  {
+   "title": "CVE-2026-161581 (CVSS 10.0)",
+   "cve": "CVE-2026-161581",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-161581",
+   "date": "2026-12-30T00:19:15.360",
+   "summary": "A vulnerability was identified in Mercury B360G 1.0.5 Build 20241220 Rel.16619. Impacted is the function uhttpdSetPassword of the component Dms Web Management Daemon. The manipulation of the argument Password leads to incorrect authorization. Remote exploitation of the attack is possible. The vendor",
+   "kind": "vuln",
+   "tags": [
+    "NVD",
+    "CVSS 10.0"
+   ],
+   "source": "nvd",
+   "source_name": "NVD high severity"
+  },
+  {
+   "title": "CVE-2026-161540 (CVSS 7.3)",
+   "cve": "CVE-2026-161540",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-161540",
+   "date": "2026-12-30T00:19:15.107",
+   "summary": "A vulnerability was found in Xinhu Rainrock RockOA up to 2.7.7. This vulnerability affects the function backAction of the file webmain/task/api/qywxplatAction.php of the component qywxplat WeCom Callback Module. Performing a manipulation of the argument userid results in sql injection. The attack ma",
+   "kind": "vuln",
+   "tags": [
+    "NVD",
+    "CVSS 7.3"
+   ],
+   "source": "nvd",
+   "source_name": "NVD high severity"
+  },
+  {
+   "title": "CVE-2026-161538 (CVSS 10.0)",
+   "cve": "CVE-2026-161538",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-161538",
+   "date": "2026-12-30T00:19:14.583",
+   "summary": "A flaw has been found in Star Micronics TSP100 up to 20261202. Affected by this issue is some unknown functionality of the component Telnet Service/Web Management Interface. This manipulation causes hard-coded credentials. The attack can be initiated remotely. The exploit has been published and may ",
+   "kind": "vuln",
+   "tags": [
+    "NVD",
+    "CVSS 10.0"
+   ],
+   "source": "nvd",
+   "source_name": "NVD high severity"
+  },
+  {
+   "title": "CVE-2023-54432 (CVSS 9.8)",
+   "cve": "CVE-2023-54432",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2023-54432",
+   "date": "2026-12-30T00:19:13.773",
+   "summary": "PGYER CodeFever before commit 21078db contains an authentication bypass vulnerability that allows unauthenticated attackers to reset account passwords by predicting TOTP-based reset codes derived from a default salt. Attackers can compute a valid code offline from an account e-mail such as root@code",
+   "kind": "vuln",
+   "tags": [
+    "NVD",
+    "CVSS 9.8"
+   ],
+   "source": "nvd",
+   "source_name": "NVD high severity"
+  },
   {
    "title": "CVE-2026-87717 (CVSS 7.0)",
    "cve": "CVE-2026-87717",
@@ -513,118 +645,6 @@
    "tags": [
     "NVD",
     "CVSS 8.8"
-   ],
-   "source": "nvd",
-   "source_name": "NVD high severity"
-  },
-  {
-   "title": "CVE-2026-65691 (CVSS 9.8)",
-   "cve": "CVE-2026-65691",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-65691",
-   "date": "2026-12-29T21:18:49.560",
-   "summary": "Microweber CMS before 2.0.21 contains an unsafe reflection vulnerability in the /api/{all} route handled by ApiController::api() that allows unauthenticated attackers to invoke methods of arbitrary already-loaded PHP classes. The route is in the public.web middleware group with no authentication or ",
-   "kind": "vuln",
-   "tags": [
-    "NVD",
-    "CVSS 9.8"
-   ],
-   "source": "nvd",
-   "source_name": "NVD high severity"
-  },
-  {
-   "title": "CVE-2026-61522 (CVSS 9.8)",
-   "cve": "CVE-2026-61522",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-61522",
-   "date": "2026-12-29T21:18:49.303",
-   "summary": "cohere-terrarium through 1.0.1 contains a sandbox escape vulnerability in its Pyodide-based Python sandbox that allows attackers who can submit code for execution to run arbitrary code on the host. The ctypes module is not blocked, so sandboxed code can call ctypes.CDLL(None) to load the main progra",
-   "kind": "vuln",
-   "tags": [
-    "NVD",
-    "CVSS 9.8"
-   ],
-   "source": "nvd",
-   "source_name": "NVD high severity"
-  },
-  {
-   "title": "CVE-2026-34418 (CVSS 7.5)",
-   "cve": "CVE-2026-34418",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-34418",
-   "date": "2026-12-29T21:18:47.383",
-   "summary": "MikoPBX Core from 2026.1.223 before 2026.6.34 contains a missing authorization vulnerability in the public cdr:playback and cdr:download REST endpoints that allows unauthenticated attackers to download call recordings. The endpoints are meant to serve a recording only for a short-lived token mapped ",
-   "kind": "vuln",
-   "tags": [
-    "NVD",
-    "CVSS 7.5"
-   ],
-   "source": "nvd",
-   "source_name": "NVD high severity"
-  },
-  {
-   "title": "CVE-2026-162180 (CVSS 7.8)",
-   "cve": "CVE-2026-162180",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-162180",
-   "date": "2026-12-29T21:18:46.030",
-   "summary": "Vite+ is a unified toolchain and entry point for web development. From 1.2.0 until 1.11.1, the global vp CLI used a project's .npmrc registry while resolving and downloading the package manager named by the project's packageManager field. Because both an optional integrity suffix and registry metada",
-   "kind": "vuln",
-   "tags": [
-    "NVD",
-    "CVSS 7.8"
-   ],
-   "source": "nvd",
-   "source_name": "NVD high severity"
-  },
-  {
-   "title": "CVE-2026-162169 (CVSS 7.8)",
-   "cve": "CVE-2026-162169",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-162169",
-   "date": "2026-12-29T21:18:45.870",
-   "summary": "Vite+ is a unified toolchain and entry point for web development. From 0.1.15 until 1.11.1, dynamic completion for vp run and vpr launched the project-local vite-plus CLI to obtain task names. An attacker-controlled repository could include node_modules/vite-plus/package.json and node_modules/vite-p",
-   "kind": "vuln",
-   "tags": [
-    "NVD",
-    "CVSS 7.8"
-   ],
-   "source": "nvd",
-   "source_name": "NVD high severity"
-  },
-  {
-   "title": "CVE-2026-162142 (CVSS 7.8)",
-   "cve": "CVE-2026-162142",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-162142",
-   "date": "2026-12-29T21:18:45.507",
-   "summary": "Vite+ is a unified toolchain and entry point for web development. From 0.1.0 until 1.11.1, Vite+ stored package-manager installations without a pinned version in a shared directory keyed only by version, without binding the cache key to the registry the package came from. A malicious repository coul",
-   "kind": "vuln",
-   "tags": [
-    "NVD",
-    "CVSS 7.8"
-   ],
-   "source": "nvd",
-   "source_name": "NVD high severity"
-  },
-  {
-   "title": "CVE-2026-162119 (CVSS 7.8)",
-   "cve": "CVE-2026-162119",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-162119",
-   "date": "2026-12-29T21:18:45.330",
-   "summary": "Vite+ is a unified toolchain and entry point for web development. From 0.2.2 until 1.11.1, detectPackageMetadata() in packages/cli/src/utils/package.ts searched the project directory and its ancestors for .pnp.cjs when Node package resolution failed, then loaded the discovered file through createReq",
-   "kind": "vuln",
-   "tags": [
-    "NVD",
-    "CVSS 7.8"
-   ],
-   "source": "nvd",
-   "source_name": "NVD high severity"
-  },
-  {
-   "title": "CVE-2026-162118 (CVSS 7.0)",
-   "cve": "CVE-2026-162118",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-162118",
-   "date": "2026-12-29T21:18:45.160",
-   "summary": "Vite+ is a unified toolchain and entry point for web development. From 0.1.0 until 1.12.0, npm could forward an untrusted project's registry settings through environment variables when launching Vite+, and Vite+ trusted those settings while resolving and downloading a managed package manager. If the",
-   "kind": "vuln",
-   "tags": [
-    "NVD",
-    "CVSS 7.0"
    ],
    "source": "nvd",
    "source_name": "NVD high severity"
@@ -1272,26 +1292,6 @@
    "url": "https://thehackernews.com/2026/12/hackers-plant-card-skimming-loaders-on.html",
    "date": "2026-12-24T14:09:37+00:00",
    "summary": "The card stealer that was discovered last month on dozens of U.S. newspaper checkout pages has been identified as a single deployment that's part of a much broader operation that spans more than 300 payment pages in eight countries. Guardio Labs, which shared its findings with The Hacker News ahead ",
-   "kind": "news",
-   "tags": [],
-   "source": "thn",
-   "source_name": "The Hacker News"
-  },
-  {
-   "title": "ThreatsDay: Signal Tip Line Hijack, Malicious AI Model Repo, 83-Country Botnet and 17 More Stories",
-   "url": "https://thehackernews.com/2026/12/threatsday-signal-tip-line-hijack.html",
-   "date": "2026-12-24T14:06:20+00:00",
-   "summary": "A few government websites in Australia are getting Christmas off. Some even have a date and time to be back at work. The people suspected of hijacking a newsroom's confidential tip line seem to have kept regular office hours, too. For several weeks, researchers were able to get a pretty good idea of",
-   "kind": "news",
-   "tags": [],
-   "source": "thn",
-   "source_name": "The Hacker News"
-  },
-  {
-   "title": "Researchers Uncover 40+ Hugging Face Repositories Used to Test Attacks on AI Infrastructure",
-   "url": "https://thehackernews.com/2026/12/researchers-uncover-40-hugging-face.html",
-   "date": "2026-12-24T09:24:19+00:00",
-   "summary": "Cybersecurity researchers have disclosed details of a coordinated campaign that's abusing Hugging Face repositories to devise various ways to target artificial intelligence (AI) model infrastructure. According to JFrog, the campaign involves more than 40 systematically named repositories featuring m",
    "kind": "news",
    "tags": [],
    "source": "thn",
