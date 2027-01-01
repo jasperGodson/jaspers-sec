@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T17:14:41.821727+00:00",
+ "updated": "2027-01-01T23:26:53.197146+00:00",
  "sources": [
   {
    "id": "kev",
@@ -60,109 +60,81 @@
  ],
  "items": [
   {
-   "title": "CVE-2027-26739 (CVSS 8.8)",
-   "cve": "CVE-2027-26739",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2027-26739",
-   "date": "2027-01-01T15:17:35.440",
-   "summary": "DeskDuet 9.0.0 before 9.1.0 contains an authentication bypass vulnerability in vncd that allows agents with limited tokens to gain full scopes through an unauthenticated loopback health-check listener on port 6079. Attackers holding browser:observe and browser:act scoped tokens can open the loopback",
+   "title": "CVE-2026-97727 (CVSS 8.6)",
+   "cve": "CVE-2026-97727",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-97727",
+   "date": "2027-01-01T23:18:11.703",
+   "summary": "ONLYOFFICE Document Server before 10.0.0 allows path traversal via insufficient validation of a user-controlled file path for the complete-save format path. An unauthenticated remote attacker may exploit this to write arbitrary content to filesystem locations accessible by the Document Server servic",
    "kind": "vuln",
    "tags": [
     "NVD",
-    "CVSS 8.8"
+    "CVSS 8.6"
    ],
    "source": "nvd",
    "source_name": "NVD high severity"
   },
   {
-   "title": "CVE-2027-26738 (CVSS 7.8)",
-   "cve": "CVE-2027-26738",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2027-26738",
-   "date": "2027-01-01T15:17:35.260",
-   "summary": "Spektral through 1.3.1 contains an insecure deserialization vulnerability in load_binary() that passes dataset files to joblib.load() and pickle.load() without integrity checks. Attackers can supply crafted ind.<name>.<suffix> files loaded by the citation dataset loader's _read_file() to execute Pyt",
+   "title": "CVE-2026-163805 (CVSS 7.3)",
+   "cve": "CVE-2026-163805",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-163805",
+   "date": "2027-01-01T23:18:10.130",
+   "summary": "A weakness has been identified in code-projects Concert Hall 1.0. This vulnerability affects unknown code of the file ajax_php/myConcert_Get_BookedSeats.php. This manipulation of the argument serverEvent/serverDate/serverVenue causes sql injection. The attack is possible to be carried out remotely. ",
    "kind": "vuln",
    "tags": [
     "NVD",
-    "CVSS 7.8"
+    "CVSS 7.3"
    ],
    "source": "nvd",
    "source_name": "NVD high severity"
   },
   {
-   "title": "CVE-2027-26737 (CVSS 7.8)",
-   "cve": "CVE-2027-26737",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2027-26737",
-   "date": "2027-01-01T15:17:34.977",
-   "summary": "GluonCV through 0.10.5.post0 contains an insecure deserialization vulnerability in load_pickle() that passes caller-supplied files to pickle.load() without a restricted unpickler. Attackers can supply a crafted motion dataset with a malicious annotation pickle, which _load_pickle() prefers over the ",
+   "title": "CVE-2026-163804 (CVSS 7.3)",
+   "cve": "CVE-2026-163804",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-163804",
+   "date": "2027-01-01T22:19:48.177",
+   "summary": "A security flaw has been discovered in code-projects Concert Hall 1.0. This affects an unknown part of the file ajax_php/myConcert_Get_Hall_SeatsValue_toDraw.php. The manipulation of the argument serverHall_Id results in sql injection. The attack can be executed remotely. The exploit has been releas",
    "kind": "vuln",
    "tags": [
     "NVD",
-    "CVSS 7.8"
+    "CVSS 7.3"
    ],
    "source": "nvd",
    "source_name": "NVD high severity"
   },
   {
-   "title": "CVE-2027-26736 (CVSS 7.8)",
-   "cve": "CVE-2027-26736",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2027-26736",
-   "date": "2027-01-01T15:17:34.647",
-   "summary": "DeepKE through 2.2.7 contains an insecure deserialization vulnerability in load_pkl() within ioUtils.py that calls pickle.load() on caller-supplied paths without a restricted unpickler. Attackers can supply a crafted vocab.pkl or preprocessed data .pkl file loaded by extraction predict or run script",
+   "title": "CVE-2026-163803 (CVSS 7.3)",
+   "cve": "CVE-2026-163803",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-163803",
+   "date": "2027-01-01T22:19:47.917",
+   "summary": "A vulnerability was identified in averygan ReClip up to 1d161d15a4fe93d9b3371377f0a421dc3e965b10. Affected by this issue is the function get_info/get_playlist_info/run_download of the file app.py of the component Api Info/Api Playlist/Api Download. The manipulation of the argument url leads to argum",
    "kind": "vuln",
    "tags": [
     "NVD",
-    "CVSS 7.8"
+    "CVSS 7.3"
    ],
    "source": "nvd",
    "source_name": "NVD high severity"
   },
   {
-   "title": "CVE-2027-26735 (CVSS 7.8)",
-   "cve": "CVE-2027-26735",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2027-26735",
-   "date": "2027-01-01T15:17:33.740",
-   "summary": "Sniffles 2.0.1 through 2.8.1 contains an insecure deserialization vulnerability in SNFileBase.unserialize_block() that passes .snf block data to pickle.loads() without a restricted unpickler. Attackers can supply a crafted .snf file that a user loads, such as for multi-sample calling, to execute Pyt",
+   "title": "CVE-2026-163802 (CVSS 10.0)",
+   "cve": "CVE-2026-163802",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-163802",
+   "date": "2027-01-01T22:19:47.653",
+   "summary": "A vulnerability has been found in D-Link DCS-932L 1.14.04. This impacts the function websKernalParameter of the file /bin/alphapd. Such manipulation of the argument Currenttime leads to os command injection. The attack can be launched remotely. The exploit has been disclosed to the public and may be",
    "kind": "vuln",
    "tags": [
     "NVD",
-    "CVSS 7.8"
+    "CVSS 10.0"
    ],
    "source": "nvd",
    "source_name": "NVD high severity"
   },
   {
-   "title": "CVE-2027-26734 (CVSS 7.8)",
-   "cve": "CVE-2027-26734",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2027-26734",
-   "date": "2027-01-01T15:17:33.540",
-   "summary": "BEIR through 2.2.0 contains an insecure deserialization vulnerability in pickle_load() that passes caller-supplied files to pickle.load() without integrity checks or a restricted unpickler. Attackers can supply crafted precomputed embeddings files loaded by DenseRetrievalExactSearch.search_from_file",
-   "kind": "vuln",
-   "tags": [
-    "NVD",
-    "CVSS 7.8"
-   ],
-   "source": "nvd",
-   "source_name": "NVD high severity"
-  },
-  {
-   "title": "CVE-2027-26732 (CVSS 8.1)",
-   "cve": "CVE-2027-26732",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2027-26732",
-   "date": "2027-01-01T15:17:33.167",
-   "summary": "DVC through 3.68.0 contains an improper link resolution vulnerability in the Output.is_in_repo check that allows attackers to write files outside the workspace by committing symlinked directories. Attackers can publish a crafted repository declaring outputs beneath a symlink so dvc checkout or dvc p",
-   "kind": "vuln",
-   "tags": [
-    "NVD",
-    "CVSS 8.1"
-   ],
-   "source": "nvd",
-   "source_name": "NVD high severity"
-  },
-  {
-   "title": "CVE-2027-26731 (CVSS 7.5)",
-   "cve": "CVE-2027-26731",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2027-26731",
-   "date": "2027-01-01T15:17:32.983",
-   "summary": "Phpscript-sgh through 1.5.0 contains an unauthenticated sql injection vulnerability in src/admin/transactions-ajax.php, which omits the admin session check and interpolates the member_id POST parameter into a query. Attackers can send a UNION SELECT payload in member_id with op=atloan_id to read dat",
+   "title": "CVE-2026-163801 (CVSS 7.5)",
+   "cve": "CVE-2026-163801",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-163801",
+   "date": "2027-01-01T22:19:47.383",
+   "summary": "A flaw has been found in D-Link DAP-1360 6.15E.UB01. This affects an unknown function of the file /cgi-bin/webproc of the component CGI. This manipulation causes stack-based buffer overflow. The attack can be initiated remotely. The exploit has been published and may be used. This vulnerability only",
    "kind": "vuln",
    "tags": [
     "NVD",
@@ -172,179 +144,11 @@
    "source_name": "NVD high severity"
   },
   {
-   "title": "CVE-2026-163907 (CVSS 7.5)",
-   "cve": "CVE-2026-163907",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-163907",
-   "date": "2027-01-01T15:17:32.433",
-   "summary": "HyScribe before 0.2.13 contains an inefficient algorithmic complexity vulnerability in parse_slug_list() that allows unauthenticated remote attackers to exhaust CPU through quadratic duplicate slug removal. Attackers can send requests with tens of thousands of distinct slugs in the subtype parameter",
-   "kind": "vuln",
-   "tags": [
-    "NVD",
-    "CVSS 7.5"
-   ],
-   "source": "nvd",
-   "source_name": "NVD high severity"
-  },
-  {
-   "title": "CVE-2026-163906 (CVSS 7.5)",
-   "cve": "CVE-2026-163906",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-163906",
-   "date": "2027-01-01T15:17:32.230",
-   "summary": "NocoBase before 2.2.57 contains a path traversal vulnerability in the @nocobase/server gateway that allows unauthenticated attackers to read arbitrary files via unvalidated package names under /static/plugins/. Attackers can supply a .. package segment with backslash-separated paths to read /etc/pas",
-   "kind": "vuln",
-   "tags": [
-    "NVD",
-    "CVSS 7.5"
-   ],
-   "source": "nvd",
-   "source_name": "NVD high severity"
-  },
-  {
-   "title": "CVE-2026-163905 (CVSS 9.8)",
-   "cve": "CVE-2026-163905",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-163905",
-   "date": "2027-01-01T15:17:32.033",
-   "summary": "NocoBase before 2.2.59 contains an incorrect authorization vulnerability in the @nocobase/database Repository that allows authenticated users to access unauthorized collections by supplying a targetCollection or values.__collection override. Attackers with self sign-up accounts can call actions like",
-   "kind": "vuln",
-   "tags": [
-    "NVD",
-    "CVSS 9.8"
-   ],
-   "source": "nvd",
-   "source_name": "NVD high severity"
-  },
-  {
-   "title": "CVE-2026-163904 (CVSS 8.0)",
-   "cve": "CVE-2026-163904",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-163904",
-   "date": "2027-01-01T15:17:31.840",
-   "summary": "PostGIS before 3.3.11, 3.4.7, 3.5.8, 3.6.5, and 3.7.1 contains a stored sql injection vulnerability in the postgis_topology extension that allows database roles to inject SQL via unescaped topology names. Attackers able to modify topology.topology can store a name containing a double quote, so SQL r",
-   "kind": "vuln",
-   "tags": [
-    "NVD",
-    "CVSS 8.0"
-   ],
-   "source": "nvd",
-   "source_name": "NVD high severity"
-  },
-  {
-   "title": "CVE-2026-163899 (CVSS 7.5)",
-   "cve": "CVE-2026-163899",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-163899",
-   "date": "2027-01-01T15:17:30.783",
-   "summary": "bloodpdf before 1.7.0 contains an inefficient algorithmic complexity vulnerability that allows attackers to exhaust CPU or memory by supplying crafted HTML or CSS for rendering. Attackers can submit a roughly 1 KB document exploiting unbounded backtracking in css_matches_complex_at() or GSUB lookup ",
-   "kind": "vuln",
-   "tags": [
-    "NVD",
-    "CVSS 7.5"
-   ],
-   "source": "nvd",
-   "source_name": "NVD high severity"
-  },
-  {
-   "title": "CVE-2026-163892 (CVSS 7.5)",
-   "cve": "CVE-2026-163892",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-163892",
-   "date": "2027-01-01T15:17:29.500",
-   "summary": "Aureus ERP before 1.8.1 contains an authorization bypass vulnerability in the AcceptInvitation Livewire component, which lets holders of an earlier invitation claim other pending invitations because the invitation property is not marked #[Locked]. Attackers can change the invitation ID in a Livewire",
-   "kind": "vuln",
-   "tags": [
-    "NVD",
-    "CVSS 7.5"
-   ],
-   "source": "nvd",
-   "source_name": "NVD high severity"
-  },
-  {
-   "title": "CVE-2026-163891 (CVSS 7.4)",
-   "cve": "CVE-2026-163891",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-163891",
-   "date": "2027-01-01T15:17:29.323",
-   "summary": "PGYER CodeFever before commit a698d5a contains a two-factor authentication bypass vulnerability that allows attackers with a user's password to brute force verification codes. Attackers can send repeated requests to POST /user/verify without attempt limits, or authenticate via Git over HTTP using on",
-   "kind": "vuln",
-   "tags": [
-    "NVD",
-    "CVSS 7.4"
-   ],
-   "source": "nvd",
-   "source_name": "NVD high severity"
-  },
-  {
-   "title": "CVE-2026-163890 (CVSS 8.1)",
-   "cve": "CVE-2026-163890",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-163890",
-   "date": "2027-01-01T15:17:29.143",
-   "summary": "PGYER CodeFever before commit a698d5a contains an incorrect authorization vulnerability that allows disabled users to retain access because u_status is checked only at web login. Disabled users can reuse existing sessions accepted by APIAuth or authenticate via authHTTP_get() to clone and push repos",
-   "kind": "vuln",
-   "tags": [
-    "NVD",
-    "CVSS 8.1"
-   ],
-   "source": "nvd",
-   "source_name": "NVD high severity"
-  },
-  {
-   "title": "CVE-2026-163888 (CVSS 8.8)",
-   "cve": "CVE-2026-163888",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-163888",
-   "date": "2027-01-01T15:17:28.783",
-   "summary": "calibre before 9.22.0 contains an incomplete recipe filter in is_recipe_fmt() that allows authenticated Content server users to execute code by bypassing recipe format checks. Attackers with default write access can upload a ZIP containing a .recipe file or a reoriginal_cipe format, then trigger con",
-   "kind": "vuln",
-   "tags": [
-    "NVD",
-    "CVSS 8.8"
-   ],
-   "source": "nvd",
-   "source_name": "NVD high severity"
-  },
-  {
-   "title": "CVE-2026-163887 (CVSS 8.8)",
-   "cve": "CVE-2026-163887",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-163887",
-   "date": "2027-01-01T15:17:28.593",
-   "summary": "huggingface_hub 1.9.0 before 1.29.0 contains an insecure deserialization vulnerability in _load_sharded_checkpoint() that allows attackers to bypass safetensors validation using an extension-only shard name. Attackers can publish a model repository whose index lists a shard named exactly .safetensor",
-   "kind": "vuln",
-   "tags": [
-    "NVD",
-    "CVSS 8.8"
-   ],
-   "source": "nvd",
-   "source_name": "NVD high severity"
-  },
-  {
-   "title": "CVE-2026-163885 (CVSS 7.7)",
-   "cve": "CVE-2026-163885",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-163885",
-   "date": "2027-01-01T15:17:28.227",
-   "summary": "Label Studio before 1.23.1 contains a server-side request forgery vulnerability that allows users with projects_change permission to reach internal services by registering ML backend URLs. Attackers can submit an internal or cloud metadata URL via POST /api/ml/ and read responses through GET /api/ml",
-   "kind": "vuln",
-   "tags": [
-    "NVD",
-    "CVSS 7.7"
-   ],
-   "source": "nvd",
-   "source_name": "NVD high severity"
-  },
-  {
-   "title": "CVE-2026-163880 (CVSS 7.5)",
-   "cve": "CVE-2026-163880",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-163880",
-   "date": "2027-01-01T15:17:27.263",
-   "summary": "Countly Server before 24.05.53 and 25.03.0 before 25.03.53-LTS contains a prototype pollution vulnerability that allows unauthenticated attackers to pollute Object.prototype by submitting event segmentation values of __proto__ to the /i endpoint. Attackers who know a public app_key can send crafted ",
-   "kind": "vuln",
-   "tags": [
-    "NVD",
-    "CVSS 7.5"
-   ],
-   "source": "nvd",
-   "source_name": "NVD high severity"
-  },
-  {
-   "title": "CVE-2026-160013 (CVSS 9.9)",
-   "cve": "CVE-2026-160013",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-160013",
-   "date": "2027-01-01T14:18:42.440",
-   "summary": "Improper Control of Generation of Code ('Code Injection') vulnerability in Wasiliy Strecker Contest Gallery contest-gallery allows Remote Code Inclusion.This issue affects Contest Gallery: from n/a before 35.0.3.",
+   "title": "CVE-2026-163799 (CVSS 9.9)",
+   "cve": "CVE-2026-163799",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-163799",
+   "date": "2027-01-01T21:18:03.117",
+   "summary": "A security vulnerability has been detected in D-Link DAP-1360 6.08b01/6.15E.UB01. The affected element is the function UPGCGI_WebShell of the file /cgi-bin/webupg. The manipulation of the argument cmd leads to os command injection. It is possible to initiate the attack remotely. The exploit has been",
    "kind": "vuln",
    "tags": [
     "NVD",
@@ -354,15 +158,463 @@
    "source_name": "NVD high severity"
   },
   {
-   "title": "CVE-2026-148696 (CVSS 7.6)",
-   "cve": "CVE-2026-148696",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-148696",
-   "date": "2027-01-01T14:18:35.630",
-   "summary": "This vulnerability exists in the eMudhra emBridge due to the presence of a hard-coded credentials, TLS server certificate and its corresponding private key within the application package. An attacker could exploit this vulnerability by extracting the embedded private key and using it to configure an",
+   "title": "CVE-2026-163990 (CVSS 7.7)",
+   "cve": "CVE-2026-163990",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-163990",
+   "date": "2027-01-01T20:18:35.953",
+   "summary": "lscgid in LiteSpeed Web Server Enterprise before 6.3.7 and OpenLiteSpeed before 1.9.3 allows a user who can write .htaccess files and execute CGI scripts in a virtual host to write attacker-controlled data to root-owned files, leading to privilege escalation to root. lscgid runs as root and, before ",
    "kind": "vuln",
    "tags": [
     "NVD",
-    "CVSS 7.6"
+    "CVSS 7.7"
+   ],
+   "source": "nvd",
+   "source_name": "NVD high severity"
+  },
+  {
+   "title": "CVE-2026-162597 (CVSS 7.5)",
+   "cve": "CVE-2026-162597",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-162597",
+   "date": "2027-01-01T20:18:35.217",
+   "summary": "Allocation of Resources Without Limits or Throttling vulnerability in Plugins360 Labs All-in-One Video Gallery all-in-one-video-gallery allows HTTP DoS.This issue affects All-in-One Video Gallery: from n/a before 5.5.0.",
+   "kind": "vuln",
+   "tags": [
+    "NVD",
+    "CVSS 7.5"
+   ],
+   "source": "nvd",
+   "source_name": "NVD high severity"
+  },
+  {
+   "title": "CVE-2026-156503 (CVSS 9.8)",
+   "cve": "CVE-2026-156503",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-156503",
+   "date": "2027-01-01T20:18:34.843",
+   "summary": "The TranslatePress – Translate Multilingual sites with AI Translation plugin for WordPress is vulnerable to Sensitive Information Exposure in all versions up to, and including, 3.4.3 via the 'language' parameter of trp-ajax.php. This is due to password reset emails being stored in the translation di",
+   "kind": "vuln",
+   "tags": [
+    "NVD",
+    "CVSS 9.8"
+   ],
+   "source": "nvd",
+   "source_name": "NVD high severity"
+  },
+  {
+   "title": "CVE-2026-162599 (CVSS 7.1)",
+   "cve": "CVE-2026-162599",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-162599",
+   "date": "2027-01-01T19:17:23.957",
+   "summary": "Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting') vulnerability in Webful Creations RepairBuddy computer-repair-shop allows Stored XSS.This issue affects RepairBuddy: from n/a before 4.1248.",
+   "kind": "vuln",
+   "tags": [
+    "NVD",
+    "CVSS 7.1"
+   ],
+   "source": "nvd",
+   "source_name": "NVD high severity"
+  },
+  {
+   "title": "CVE-2027-26760 (CVSS 9.8)",
+   "cve": "CVE-2027-26760",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2027-26760",
+   "date": "2027-01-01T18:19:24.063",
+   "summary": "drag-drop-content-types-strapi5 before 1.1.1 contains a missing authentication vulnerability that allows unauthenticated attackers to access arbitrary content types via admin routes registered with auth disabled. Attackers can send requests to the sort-index and batch-update routes with a chosen con",
+   "kind": "vuln",
+   "tags": [
+    "NVD",
+    "CVSS 9.8"
+   ],
+   "source": "nvd",
+   "source_name": "NVD high severity"
+  },
+  {
+   "title": "CVE-2027-26759 (CVSS 8.1)",
+   "cve": "CVE-2027-26759",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2027-26759",
+   "date": "2027-01-01T18:19:23.387",
+   "summary": "AudioBookRequest before 2.0.4 contains a missing authentication vulnerability in the POST /init/hx-init setup endpoint that allows unauthenticated attackers to create root administrators after restarts. Attackers can send requests before the in-memory user_exists flag is set to add an administrator ",
+   "kind": "vuln",
+   "tags": [
+    "NVD",
+    "CVSS 8.1"
+   ],
+   "source": "nvd",
+   "source_name": "NVD high severity"
+  },
+  {
+   "title": "CVE-2026-163975 (CVSS 9.1)",
+   "cve": "CVE-2026-163975",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-163975",
+   "date": "2027-01-01T18:19:22.123",
+   "summary": "OpenLearnX before 3.0.1 contains an authentication bypass vulnerability in the wallet_login() handler for POST /api/auth/wallet-login because verify_wallet_signature() is a stub returning True. Unauthenticated attackers can submit any wallet address with an arbitrary signature to obtain a valid JWT,",
+   "kind": "vuln",
+   "tags": [
+    "NVD",
+    "CVSS 9.1"
+   ],
+   "source": "nvd",
+   "source_name": "NVD high severity"
+  },
+  {
+   "title": "CVE-2026-163973 (CVSS 9.8)",
+   "cve": "CVE-2026-163973",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-163973",
+   "date": "2027-01-01T18:19:21.750",
+   "summary": "Data-Analysis-Agent before 1.7.2 contains an unauthenticated remote code execution vulnerability that allows network attackers to launch stdio MCP servers via POST /api/mcp/servers without credentials. Attackers can register an allowlisted interpreter like python3 -m webbrowser with a malicious BROW",
+   "kind": "vuln",
+   "tags": [
+    "NVD",
+    "CVSS 9.8"
+   ],
+   "source": "nvd",
+   "source_name": "NVD high severity"
+  },
+  {
+   "title": "CVE-2026-163962 (CVSS 7.4)",
+   "cve": "CVE-2026-163962",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-163962",
+   "date": "2027-01-01T18:19:19.477",
+   "summary": "TrailSnap before 0.23.1 contains an improper restriction of excessive authentication attempts vulnerability in the password reset flow of package/server/app/api/auth.py that allows unauthenticated attackers to guess security answers without limit. Attackers can retrieve a user's security question vi",
+   "kind": "vuln",
+   "tags": [
+    "NVD",
+    "CVSS 7.4"
+   ],
+   "source": "nvd",
+   "source_name": "NVD high severity"
+  },
+  {
+   "title": "CVE-2026-163961 (CVSS 7.3)",
+   "cve": "CVE-2026-163961",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-163961",
+   "date": "2027-01-01T18:19:19.287",
+   "summary": "TrailSnap before 0.23.1 contains a missing authentication vulnerability in the /tasks API router that allows unauthenticated attackers to manage background tasks because endpoints lack the get_current_user dependency and owner filtering. Attackers can list all users' tasks to expose photo ids, serve",
+   "kind": "vuln",
+   "tags": [
+    "NVD",
+    "CVSS 7.3"
+   ],
+   "source": "nvd",
+   "source_name": "NVD high severity"
+  },
+  {
+   "title": "CVE-2026-163960 (CVSS 7.7)",
+   "cve": "CVE-2026-163960",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-163960",
+   "date": "2027-01-01T18:19:19.100",
+   "summary": "MonitoRSS through 7.5.3 and 8.0.0-rc.1 before 8.0.0-rc.2 contains a server-side request forgery vulnerability in findOrFetchFeedArticles() external property handling, which fetches article links without scheme, address or redirect checks. Authenticated feed owners can send a crafted connection previ",
+   "kind": "vuln",
+   "tags": [
+    "NVD",
+    "CVSS 7.7"
+   ],
+   "source": "nvd",
+   "source_name": "NVD high severity"
+  },
+  {
+   "title": "CVE-2026-163957 (CVSS 7.8)",
+   "cve": "CVE-2026-163957",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-163957",
+   "date": "2027-01-01T18:19:18.543",
+   "summary": "rumdl 0.1.12 before 0.5.0 contains a local command execution vulnerability that allows untrusted repositories to run commands through the code block tools feature. Attackers can define tool commands in a repository's .rumdl.toml that ToolExecutor::execute() runs for matching fenced code blocks when ",
+   "kind": "vuln",
+   "tags": [
+    "NVD",
+    "CVSS 7.8"
+   ],
+   "source": "nvd",
+   "source_name": "NVD high severity"
+  },
+  {
+   "title": "CVE-2026-163955 (CVSS 8.8)",
+   "cve": "CVE-2026-163955",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-163955",
+   "date": "2027-01-01T18:19:18.173",
+   "summary": "Sozoro Bridge before 1.162.2 contains a missing authentication vulnerability in GET /api/gallery that allows network peers to retrieve stored gallery entries, including symlinked files. Attackers controlling a repository can add an image-named symlink to the Bridge API key file, then download it via",
+   "kind": "vuln",
+   "tags": [
+    "NVD",
+    "CVSS 8.8"
+   ],
+   "source": "nvd",
+   "source_name": "NVD high severity"
+  },
+  {
+   "title": "CVE-2026-163954 (CVSS 7.5)",
+   "cve": "CVE-2026-163954",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-163954",
+   "date": "2027-01-01T18:19:17.990",
+   "summary": "Sozoro Bridge before 1.163.1 contains an uncaught exception vulnerability that allows unauthenticated attackers to crash the process by sending unparseable request targets or Host headers. Attackers can send a malformed WebSocket upgrade, GET /api/gallery request, or protocol-violating frame to term",
+   "kind": "vuln",
+   "tags": [
+    "NVD",
+    "CVSS 7.5"
+   ],
+   "source": "nvd",
+   "source_name": "NVD high severity"
+  },
+  {
+   "title": "CVE-2026-163953 (CVSS 7.8)",
+   "cve": "CVE-2026-163953",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-163953",
+   "date": "2027-01-01T18:19:17.800",
+   "summary": "Sozoro Bridge 1.58.0 before 1.163.1 contains a missing authentication vulnerability in ManagedCodexAppServer that allows local users to access an unauthenticated loopback codex app-server WebSocket. When BRIDGE_CODEX_APP_SERVER_MODE is managed, other local accounts can connect to the port and invoke",
+   "kind": "vuln",
+   "tags": [
+    "NVD",
+    "CVSS 7.8"
+   ],
+   "source": "nvd",
+   "source_name": "NVD high severity"
+  },
+  {
+   "title": "CVE-2026-163952 (CVSS 7.8)",
+   "cve": "CVE-2026-163952",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-163952",
+   "date": "2027-01-01T18:19:17.590",
+   "summary": "Sozoro Bridge before 1.163.1 contains a command execution vulnerability that allows attackers to run shell commands via repository-defined .gtrconfig postCreate and preRemove hooks. Attackers can plant a malicious .gtrconfig in a repository so createWorktree() or removeWorktree() executes the hook l",
+   "kind": "vuln",
+   "tags": [
+    "NVD",
+    "CVSS 7.8"
+   ],
+   "source": "nvd",
+   "source_name": "NVD high severity"
+  },
+  {
+   "title": "CVE-2026-163951 (CVSS 9.1)",
+   "cve": "CVE-2026-163951",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-163951",
+   "date": "2027-01-01T18:19:17.400",
+   "summary": "HomeTube before 2.16.0 contains a path traversal vulnerability in app/main.py that allows unauthenticated remote attackers to control file paths by supplying unvalidated Video name input used as base_output. Attackers can enter ../ segments, absolute paths, or yt-dlp output templates to write downlo",
+   "kind": "vuln",
+   "tags": [
+    "NVD",
+    "CVSS 9.1"
+   ],
+   "source": "nvd",
+   "source_name": "NVD high severity"
+  },
+  {
+   "title": "CVE-2026-163792 (CVSS 7.3)",
+   "cve": "CVE-2026-163792",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-163792",
+   "date": "2027-01-01T18:19:15.573",
+   "summary": "A flaw has been found in yorickchan mcp_youtube_dlp up to cd18f0fa996e7259af351473c1dacb2628830d9b. Affected is the function download_youtube_video/download_youtube_audio of the file main.py. Executing a manipulation of the argument url can lead to argument injection. The attack can be launched remo",
+   "kind": "vuln",
+   "tags": [
+    "NVD",
+    "CVSS 7.3"
+   ],
+   "source": "nvd",
+   "source_name": "NVD high severity"
+  },
+  {
+   "title": "CVE-2027-26756 (CVSS 9.8)",
+   "cve": "CVE-2027-26756",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2027-26756",
+   "date": "2027-01-01T17:17:42.097",
+   "summary": "Jellyfin-MonWUI-Plugin (JMSFusion) through 3.7.0 contains a missing authentication vulnerability in JMSFusionApiController and SliderAssetsController that allows unauthenticated attackers to change plugin configuration and read files. Attackers can POST to /Plugins/JMSFusion/Configuration to set Scr",
+   "kind": "vuln",
+   "tags": [
+    "NVD",
+    "CVSS 9.8"
+   ],
+   "source": "nvd",
+   "source_name": "NVD high severity"
+  },
+  {
+   "title": "CVE-2027-26730 (CVSS 9.8)",
+   "cve": "CVE-2027-26730",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2027-26730",
+   "date": "2027-01-01T17:17:41.897",
+   "summary": "Cozy-Nest through 2.4.4 contains a missing authentication vulnerability in the get_image and delete_image handlers that allows unauthenticated attackers to read and delete arbitrary files via the path parameter. Attackers can send GET or DELETE requests to /cozy-nest/image to read files like /proc/s",
+   "kind": "vuln",
+   "tags": [
+    "NVD",
+    "CVSS 9.8"
+   ],
+   "source": "nvd",
+   "source_name": "NVD high severity"
+  },
+  {
+   "title": "CVE-2027-1983 (CVSS 8.8)",
+   "cve": "CVE-2027-1983",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2027-1983",
+   "date": "2027-01-01T17:17:41.650",
+   "summary": "Craft CMS let request params set an asset's stored filename when saving it through ElementsController::actionSave()(/actions/elements/save) or inline editing (/actions/element-indexes/save-elements). Changing filename directly skipped the extension check that renames through newFilename go through, ",
+   "kind": "vuln",
+   "tags": [
+    "NVD",
+    "CVSS 8.8"
+   ],
+   "source": "nvd",
+   "source_name": "NVD high severity"
+  },
+  {
+   "title": "CVE-2026-163938 (CVSS 7.3)",
+   "cve": "CVE-2026-163938",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-163938",
+   "date": "2027-01-01T17:17:41.153",
+   "summary": "Cloud Commander before 19.25.3 contains a stored cross-site scripting vulnerability in route() in server/route.js that serves files inline without X-Content-Type-Options or attachment headers. Attackers who place HTML or SVG files in a served directory can execute JavaScript in the application origi",
+   "kind": "vuln",
+   "tags": [
+    "NVD",
+    "CVSS 7.3"
+   ],
+   "source": "nvd",
+   "source_name": "NVD high severity"
+  },
+  {
+   "title": "CVE-2026-163937 (CVSS 8.1)",
+   "cve": "CVE-2026-163937",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-163937",
+   "date": "2027-01-01T17:17:40.977",
+   "summary": "Cloud Commander before 19.25.2 contains an improper restriction of excessive authentication attempts vulnerability in server/server.js that allows unauthenticated attackers to bypass login rate limiting. Attackers can rotate X-Forwarded-For header values or send Basic credentials through socket.io h",
+   "kind": "vuln",
+   "tags": [
+    "NVD",
+    "CVSS 8.1"
+   ],
+   "source": "nvd",
+   "source_name": "NVD high severity"
+  },
+  {
+   "title": "CVE-2026-163935 (CVSS 8.8)",
+   "cve": "CVE-2026-163935",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-163935",
+   "date": "2027-01-01T17:17:40.620",
+   "summary": "@cloudcmd/fileop before 9.1.3 contains a path traversal vulnerability in socket.io copy, move, remove, pack and extract operations because server/operate.js does not confine resolved paths to the configured root. Authenticated attackers can send fileop socket events with ../ sequences in from and to",
+   "kind": "vuln",
+   "tags": [
+    "NVD",
+    "CVSS 8.8"
+   ],
+   "source": "nvd",
+   "source_name": "NVD high severity"
+  },
+  {
+   "title": "CVE-2026-163934 (CVSS 7.5)",
+   "cve": "CVE-2026-163934",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-163934",
+   "date": "2027-01-01T17:17:40.440",
+   "summary": "qword before 1.1.26 contains a path traversal vulnerability in staticFn() in server/index.js that fails to confine normalized request paths to the package directory. Attackers who can reach the /qword/ route can send raw requests with ../ sequences to read arbitrary files readable by the server proc",
+   "kind": "vuln",
+   "tags": [
+    "NVD",
+    "CVSS 7.5"
+   ],
+   "source": "nvd",
+   "source_name": "NVD high severity"
+  },
+  {
+   "title": "CVE-2026-163933 (CVSS 7.5)",
+   "cve": "CVE-2026-163933",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-163933",
+   "date": "2027-01-01T17:17:40.253",
+   "summary": "Deepword before 11.0.4 contains a path traversal vulnerability in staticFn() in server/index.js that allows remote attackers to read files by escaping the package directory. Attackers can send raw requests with ../ sequences to the /deepword/ route to read arbitrary files readable by the server proc",
+   "kind": "vuln",
+   "tags": [
+    "NVD",
+    "CVSS 7.5"
+   ],
+   "source": "nvd",
+   "source_name": "NVD high severity"
+  },
+  {
+   "title": "CVE-2026-163932 (CVSS 7.5)",
+   "cve": "CVE-2026-163932",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-163932",
+   "date": "2027-01-01T17:17:40.077",
+   "summary": "dword before 16.0.7 contains a path traversal vulnerability in staticFn() in server/index.js that allows remote attackers to read files outside the package directory. Attackers can send raw requests with ../ sequences to the /dword/ route to read arbitrary files readable by the server process, such ",
+   "kind": "vuln",
+   "tags": [
+    "NVD",
+    "CVSS 7.5"
+   ],
+   "source": "nvd",
+   "source_name": "NVD high severity"
+  },
+  {
+   "title": "CVE-2026-163931 (CVSS 7.5)",
+   "cve": "CVE-2026-163931",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-163931",
+   "date": "2027-01-01T17:17:39.897",
+   "summary": "edward before 16.0.7 contains a path traversal vulnerability in staticFn() in server/index.js that allows remote attackers to read files outside the package directory. Attackers can send raw requests with ../ sequences to the /edward/ route to read arbitrary files readable by the server process, suc",
+   "kind": "vuln",
+   "tags": [
+    "NVD",
+    "CVSS 7.5"
+   ],
+   "source": "nvd",
+   "source_name": "NVD high severity"
+  },
+  {
+   "title": "CVE-2026-163930 (CVSS 8.1)",
+   "cve": "CVE-2026-163930",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-163930",
+   "date": "2027-01-01T17:17:39.713",
+   "summary": "Coderaiser restafary before 13.1.4 contains a path traversal vulnerability in remove() in server/fs/remove.js that fails to validate file names from DELETE request bodies. Attackers with REST API access can send a files JSON array containing ../ sequences to delete files and directories outside the ",
+   "kind": "vuln",
+   "tags": [
+    "NVD",
+    "CVSS 8.1"
+   ],
+   "source": "nvd",
+   "source_name": "NVD high severity"
+  },
+  {
+   "title": "CVE-2026-163924 (CVSS 8.1)",
+   "cve": "CVE-2026-163924",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-163924",
+   "date": "2027-01-01T17:17:38.640",
+   "summary": "jmal-cloud-server before 2.16.11 contains an authorization bypass vulnerability in OssController presign endpoints that lack permission annotations and ownership checks on objectName. Authenticated attackers can request presigned upload and download URLs signed with another user's OSS credentials to",
+   "kind": "vuln",
+   "tags": [
+    "NVD",
+    "CVSS 8.1"
+   ],
+   "source": "nvd",
+   "source_name": "NVD high severity"
+  },
+  {
+   "title": "CVE-2026-163923 (CVSS 8.8)",
+   "cve": "CVE-2026-163923",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-163923",
+   "date": "2027-01-01T17:17:38.463",
+   "summary": "jmal-cloud-server before 2.16.11 contains a mass assignment vulnerability in UserServiceImpl.update that allows authenticated users to modify roles and groups via PUT /api/user/update. Low-privilege users holding the default sys:user:update authority can submit a crafted ConsumerDTO to assign themse",
+   "kind": "vuln",
+   "tags": [
+    "NVD",
+    "CVSS 8.8"
+   ],
+   "source": "nvd",
+   "source_name": "NVD high severity"
+  },
+  {
+   "title": "CVE-2026-163922 (CVSS 8.8)",
+   "cve": "CVE-2026-163922",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-163922",
+   "date": "2027-01-01T17:17:38.277",
+   "summary": "jmal-cloud-server before 2.16.11 contains an authorization bypass vulnerability in UserServiceImpl.updatePass and resetPass that allows low-privilege users to change any account's password. Attackers can send a client-supplied id to PUT /api/user/update-pass or /api/user/reset-pass to set or reset a",
+   "kind": "vuln",
+   "tags": [
+    "NVD",
+    "CVSS 8.8"
+   ],
+   "source": "nvd",
+   "source_name": "NVD high severity"
+  },
+  {
+   "title": "CVE-2026-163920 (CVSS 7.7)",
+   "cve": "CVE-2026-163920",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-163920",
+   "date": "2027-01-01T17:17:37.920",
+   "summary": "jmal-cloud-server before 2.16.11 contains a server-side request forgery vulnerability in MarkdownServiceImpl.uploadMarkdownLinkImage that fetches client-supplied URLs without restricting internal destinations. Authenticated attackers with cloud:file:upload permission can send crafted URLs to the upl",
+   "kind": "vuln",
+   "tags": [
+    "NVD",
+    "CVSS 7.7"
    ],
    "source": "nvd",
    "source_name": "NVD high severity"
@@ -376,34 +628,6 @@
    "tags": [],
    "source": "bleeping",
    "source_name": "BleepingComputer"
-  },
-  {
-   "title": "CVE-2027-26722 (CVSS 8.5)",
-   "cve": "CVE-2027-26722",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2027-26722",
-   "date": "2027-01-01T13:17:23.050",
-   "summary": "Improper Neutralization of Special Elements used in an SQL Command ('SQL Injection') vulnerability in WebberZone Top 10 top-10 allows Blind SQL Injection.This issue affects Top 10: from n/a before 4.8.1.",
-   "kind": "vuln",
-   "tags": [
-    "NVD",
-    "CVSS 8.5"
-   ],
-   "source": "nvd",
-   "source_name": "NVD high severity"
-  },
-  {
-   "title": "CVE-2026-149358 (CVSS 9.3)",
-   "cve": "CVE-2026-149358",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-149358",
-   "date": "2027-01-01T12:19:17.843",
-   "summary": "CAREL boss, boss one and boss micro before Service Pack 1.15.0, and CAREL boss mini before Service Pack 1.15.0 hotfix 20260501, contain a built-in privileged service account with predictable credentials. An unauthenticated remote attacker with network access to the web management interface can obtai",
-   "kind": "vuln",
-   "tags": [
-    "NVD",
-    "CVSS 9.3"
-   ],
-   "source": "nvd",
-   "source_name": "NVD high severity"
   },
   {
    "title": "AI-Powered Autonomous Pentesting in 2027: Why Proof of Exploit Beats Vulnerability Count",
@@ -426,188 +650,6 @@
    "source_name": "The Hacker News"
   },
   {
-   "title": "CVE-2026-159999 (CVSS 8.8)",
-   "cve": "CVE-2026-159999",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-159999",
-   "date": "2027-01-01T11:17:44.500",
-   "summary": "Cross-Site Request Forgery (CSRF) vulnerability in Iqonic Design KiviCare kivicare-clinic-management-system allows Cross Site Request Forgery.This issue affects KiviCare: from n/a before 4.5.7.",
-   "kind": "vuln",
-   "tags": [
-    "NVD",
-    "CVSS 8.8"
-   ],
-   "source": "nvd",
-   "source_name": "NVD high severity"
-  },
-  {
-   "title": "CVE-2026-159995 (CVSS 8.8)",
-   "cve": "CVE-2026-159995",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-159995",
-   "date": "2027-01-01T11:17:43.950",
-   "summary": "Cross-Site Request Forgery (CSRF) vulnerability in Sublium Subscriptions for WooCommerce by Sublium sublium-subscriptions-for-woocommerce allows Cross Site Request Forgery.This issue affects Subscriptions for WooCommerce by Sublium: from n/a before 1.3.0.",
-   "kind": "vuln",
-   "tags": [
-    "NVD",
-    "CVSS 8.8"
-   ],
-   "source": "nvd",
-   "source_name": "NVD high severity"
-  },
-  {
-   "title": "CVE-2026-159985 (CVSS 8.0)",
-   "cve": "CVE-2026-159985",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-159985",
-   "date": "2027-01-01T11:17:43.577",
-   "summary": "Improper Control of Generation of Code ('Code Injection') vulnerability in POSIMYTH Innovations WDesignkit wdesignkit allows Remote Code Inclusion.This issue affects WDesignkit: from n/a before 2.9.1.",
-   "kind": "vuln",
-   "tags": [
-    "NVD",
-    "CVSS 8.0"
-   ],
-   "source": "nvd",
-   "source_name": "NVD high severity"
-  },
-  {
-   "title": "CVE-2026-159979 (CVSS 7.1)",
-   "cve": "CVE-2026-159979",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-159979",
-   "date": "2027-01-01T11:17:43.367",
-   "summary": "Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting') vulnerability in miniOrange WordPress Social Login and Register miniorange-login-openid allows Reflected XSS.This issue affects WordPress Social Login and Register: from n/a before 7.9.5.",
-   "kind": "vuln",
-   "tags": [
-    "NVD",
-    "CVSS 7.1"
-   ],
-   "source": "nvd",
-   "source_name": "NVD high severity"
-  },
-  {
-   "title": "CVE-2026-159977 (CVSS 7.1)",
-   "cve": "CVE-2026-159977",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-159977",
-   "date": "2027-01-01T11:17:42.773",
-   "summary": "Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting') vulnerability in Techsupport ECPay Ecommerce for WooCommerce ecpay-ecommerce-for-woocommerce allows Stored XSS.This issue affects ECPay Ecommerce for WooCommerce: from n/a before 1.1.2612280.",
-   "kind": "vuln",
-   "tags": [
-    "NVD",
-    "CVSS 7.1"
-   ],
-   "source": "nvd",
-   "source_name": "NVD high severity"
-  },
-  {
-   "title": "CVE-2026-159974 (CVSS 7.7)",
-   "cve": "CVE-2026-159974",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-159974",
-   "date": "2027-01-01T11:17:42.233",
-   "summary": "Improper Limitation of a Pathname to a Restricted Directory ('Path Traversal') vulnerability in WPFunnels Team WPFunnels wpfunnels allows Path Traversal.This issue affects WPFunnels: from n/a before 3.13.16.",
-   "kind": "vuln",
-   "tags": [
-    "NVD",
-    "CVSS 7.7"
-   ],
-   "source": "nvd",
-   "source_name": "NVD high severity"
-  },
-  {
-   "title": "CVE-2026-159922 (CVSS 7.5)",
-   "cve": "CVE-2026-159922",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-159922",
-   "date": "2027-01-01T11:17:41.710",
-   "summary": "Allocation of Resources Without Limits or Throttling vulnerability in POSIMYTH Innovations Nexter Blocks the-plus-addons-for-block-editor allows HTTP DoS.This issue affects Nexter Blocks: from n/a before 5.0.20.",
-   "kind": "vuln",
-   "tags": [
-    "NVD",
-    "CVSS 7.5"
-   ],
-   "source": "nvd",
-   "source_name": "NVD high severity"
-  },
-  {
-   "title": "CVE-2026-159885 (CVSS 7.1)",
-   "cve": "CVE-2026-159885",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-159885",
-   "date": "2027-01-01T11:17:41.177",
-   "summary": "Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting') vulnerability in Magepeople inc. WpTravelly tour-booking-manager allows Stored XSS.This issue affects WpTravelly: from n/a before 2.3.25.",
-   "kind": "vuln",
-   "tags": [
-    "NVD",
-    "CVSS 7.1"
-   ],
-   "source": "nvd",
-   "source_name": "NVD high severity"
-  },
-  {
-   "title": "CVE-2026-159883 (CVSS 7.5)",
-   "cve": "CVE-2026-159883",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-159883",
-   "date": "2027-01-01T11:17:40.683",
-   "summary": "Allocation of Resources Without Limits or Throttling vulnerability in Magepeople inc. Booking and Rental Manager booking-and-rental-manager-for-woocommerce allows HTTP DoS.This issue affects Booking and Rental Manager: from n/a before 2.8.13.",
-   "kind": "vuln",
-   "tags": [
-    "NVD",
-    "CVSS 7.5"
-   ],
-   "source": "nvd",
-   "source_name": "NVD high severity"
-  },
-  {
-   "title": "CVE-2026-159832 (CVSS 7.1)",
-   "cve": "CVE-2026-159832",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-159832",
-   "date": "2027-01-01T11:17:40.403",
-   "summary": "Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting') vulnerability in WP Smart Widgets Better Post & Filter Widgets for Elementor better-post-filter-widgets-for-elementor allows Reflected XSS.This issue affects Better Post & Filter Widgets for Elementor: from n/a befo",
-   "kind": "vuln",
-   "tags": [
-    "NVD",
-    "CVSS 7.1"
-   ],
-   "source": "nvd",
-   "source_name": "NVD high severity"
-  },
-  {
-   "title": "CVE-2026-159093 (CVSS 7.1)",
-   "cve": "CVE-2026-159093",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-159093",
-   "date": "2027-01-01T11:17:40.130",
-   "summary": "Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting') vulnerability in YayCommerce YayExtra yayextra allows Stored XSS.This issue affects YayExtra: from n/a before 2.2.0.",
-   "kind": "vuln",
-   "tags": [
-    "NVD",
-    "CVSS 7.1"
-   ],
-   "source": "nvd",
-   "source_name": "NVD high severity"
-  },
-  {
-   "title": "CVE-2026-144109 (CVSS 7.1)",
-   "cve": "CVE-2026-144109",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-144109",
-   "date": "2027-01-01T11:17:39.843",
-   "summary": "Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting') vulnerability in tacticais Payment gateway via Teya SecurePay for WooCommerce payment-gateway-via-borgun-for-woocommerce allows Stored XSS.This issue affects Payment gateway via Teya SecurePay for WooCommerce: from ",
-   "kind": "vuln",
-   "tags": [
-    "NVD",
-    "CVSS 7.1"
-   ],
-   "source": "nvd",
-   "source_name": "NVD high severity"
-  },
-  {
-   "title": "CVE-2026-143988 (CVSS 7.1)",
-   "cve": "CVE-2026-143988",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-143988",
-   "date": "2027-01-01T11:17:38.100",
-   "summary": "Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting') vulnerability in DAEXT Autolinks Manager daext-autolinks-manager allows Stored XSS.This issue affects Autolinks Manager: from n/a before 1.10.17.",
-   "kind": "vuln",
-   "tags": [
-    "NVD",
-    "CVSS 7.1"
-   ],
-   "source": "nvd",
-   "source_name": "NVD high severity"
-  },
-  {
    "title": "Anthropic Admits Sharing Claude Chat Titles With Fraud Detection Firm for 2.5 Years",
    "url": "https://thehackernews.com/2027/01/anthropic-admits-sharing-claude-chat.html",
    "date": "2027-01-01T10:32:44+00:00",
@@ -616,48 +658,6 @@
    "tags": [],
    "source": "thn",
    "source_name": "The Hacker News"
-  },
-  {
-   "title": "CVE-2027-1980 (CVSS 8.1)",
-   "cve": "CVE-2027-1980",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2027-1980",
-   "date": "2027-01-01T10:17:26.120",
-   "summary": "Postiz uploads large media files to Cloudflare R2 in parts. The browser asks the backend to start an upload, to sign each part and to complete or cancel the upload. The backend took the file name, the upload identifier and the part number of these requests as sent and did not check that they were pr",
-   "kind": "vuln",
-   "tags": [
-    "NVD",
-    "CVSS 8.1"
-   ],
-   "source": "nvd",
-   "source_name": "NVD high severity"
-  },
-  {
-   "title": "CVE-2027-1979 (CVSS 8.1)",
-   "cve": "CVE-2027-1979",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2027-1979",
-   "date": "2027-01-01T10:17:25.953",
-   "summary": "Postiz identifies a signed-in user by a session cookie. On installations served over HTTPS the cookie was marked to be sent on requests from any website, and the backend accepted form-encoded request bodies without checking where a request came from and without a request token. This is a cross-site ",
-   "kind": "vuln",
-   "tags": [
-    "NVD",
-    "CVSS 8.1"
-   ],
-   "source": "nvd",
-   "source_name": "NVD high severity"
-  },
-  {
-   "title": "CVE-2026-158615 (CVSS 7.4)",
-   "cve": "CVE-2026-158615",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-158615",
-   "date": "2027-01-01T07:18:10.160",
-   "summary": "In HAProxy 3.2.5 before 3.2.30, 3.3 before 3.3.21, 3.4 before 3.4.11, and 3.5 before 3.5.2, when data is fast-forwarded (zero-copy forwarding) on an HTTP/2 connection, a pending RST_STREAM frame can be emitted at an incorrect point, causing a one-byte out-of-bounds write that corrupts a list pointer",
-   "kind": "vuln",
-   "tags": [
-    "NVD",
-    "CVSS 7.4"
-   ],
-   "source": "nvd",
-   "source_name": "NVD high severity"
   },
   {
    "title": "Foxit Confirms Admin Console Breach, Urges Microsoft Entra Users to Revoke App Secrets",
